@@ -1,0 +1,1484 @@
+dataset,question_id,style,subject,category,correct_answer,label_answer,abstained,is_correct,vote_majority_answer,vote_majority_correct,consistency,vote_margin,vote_entropy,vote_top_count,vote_second_count,vote_num_unique,self_conf,internal_conf,internal_present,single_shot_raw,votes,vote_counts,parse_ok
+medqa,0,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999434067818,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,0,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.999999976887532,3,"The clinical presentation and laboratory findings suggest that the child is experiencing complications related to sickle cell disease. The presence of jaundice, normocytic anemia, severe bone pain, and the peripheral blood smear showing elongated and curved cells are indicative of sickle-shaped red blood cells, which are characteristic of sickle cell disease. The elevated reticulocyte count also supports the diagnosis, as the body is attempting to compensate for the anemia.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,0,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999748855561,4,"The most likely cause of his condition is B. Sickle cell disease, as indicated by the presence of ""multiple clumps of elongated and curved cells"" in the peripheral blood smear, which is characteristic of sickle cell disease.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+medqa,0,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.999999901321653,5,"B, 1.0",BBBBB,{'B': 5},1
+medqa,1,A,N/A,N/A,C,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.904649743633535,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,1,B,N/A,N/A,C,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.0025765870692410135,2,"The symptoms described in the scenario, including upsetting dreams, anxiety, disturbing flashbacks, and intense fear of loud noises following a traumatic experience, are indicative of a stress-related disorder. Given that the patient has been experiencing these symptoms for about 7 weeks after returning from active duty, the most appropriate diagnosis is Acute Stress Disorder, which occurs within the first month after exposure to a traumatic event. 
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,1,C,N/A,N/A,C,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.001570338883359209,2,"The best option is A. Acute stress disorder. This is supported by the phrase ""recent onset of upsetting dreams, anxiety, and disturbing flashbacks"" occurring within 3 months of the traumatic event.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,1,D,N/A,N/A,C,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,6.825541138944357e-08,4,"A, 0.9",AAAAA,{'A': 5},1
+medqa,2,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999634868268,5,"B, 1.0",BBBBB,{'B': 5},1
+medqa,2,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999831049061,2,"The patient presents with urinary incontinence, difficulty urinating, and a distended bladder, indicating a significant urinary retention issue. Given the acute nature of her urinary retention and the physical examination findings, bladder catheterization is the most appropriate immediate management step to relieve the overdistended bladder and prevent further complications.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+medqa,2,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999782016225,4,"The best option is B. Bladder catheterization. This is indicated due to the patient's urinary retention and distended bladder, as she has not urinated for the past 2 days and presents with incomplete voiding. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+medqa,2,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999182502861,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,3,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9704688570611778,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,3,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.007984579882556676,1,"The clinical presentation of sudden-onset dyspnea, a history of varicose veins, and the finding of a deep vein thrombosis (DVT) strongly suggest that the patient experienced a pulmonary embolism (PE) as a complication of her DVT. Given her family history of a sister who died from a PE, it is likely that there is an underlying hypercoagulable state. Among the options provided, protein S deficiency is a known hereditary condition that can lead to increased risk of venous thromboembolism, making it the most plausible etiology for this patient's condition.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,3,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999872507711,5,"The best option is C. Protein S deficiency, as it is a known risk factor for venous thromboembolism, which aligns with the patient's history of deep vein thrombosis and family history of pulmonary embolism. 
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,3,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.8730621246888227,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,4,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999829107616,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,4,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999845604517,4,"The clinical presentation of the newborn, including jaundice, pale stools, and elevated direct bilirubin levels, suggests a problem with bile flow or liver function. The significantly elevated alkaline phosphatase and the presence of scleral icterus indicate a cholestatic process, which is most consistent with biliary atresia, a condition where the bile ducts are absent or blocked, leading to liver damage and jaundice.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,4,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999544758847,4,"The most likely diagnosis is B. Biliary atresia, as indicated by the symptoms of ""pale stools"" and ""direct hyperbilirubinemia"" in the context of a newborn.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+medqa,4,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999789557981,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,5,A,N/A,N/A,B,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.9812188486038688,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,5,B,N/A,N/A,B,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999838400488,3,"The clinical presentation of a firm, symmetric, and stone-firm thyroid mass in a 65-year-old man, along with a family history of medullary thyroid cancer, raises suspicion for a thyroid neoplasm. The presence of a neck mass, fatigue, and weight gain, combined with the characteristics of the thyroid on examination, suggests a possible diagnosis of medullary thyroid carcinoma, which is associated with amyloid deposition due to the secretion of calcitonin by the tumor cells.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,5,C,N/A,N/A,B,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.0030115319843068977,4,"The best option is D. Stromal amyloid deposition. This is justified by the patient's family history of medullary thyroid cancer, which is associated with amyloid deposits in the stroma of the thyroid gland.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,5,D,N/A,N/A,B,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.9889016792456332,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,6,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9972224709680745,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,6,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999829896301,2,"The patient's symptoms and laboratory findings suggest a gallbladder-related issue, particularly given her obesity and right upper quadrant pain. The inconclusive ultrasound and the cholescintigraphy results indicate that the bile ducts are visualized, which suggests that there is no obstruction in the major bile ducts. The most likely cause of her symptoms is obstruction of the cystic duct, leading to cholecystitis.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,6,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.0007512588636781781,4,"The best option is D. Obstruction of the cystic duct, as the symptoms and imaging findings suggest a gallbladder issue, which is commonly caused by cystic duct obstruction leading to cholecystitis.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,6,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.998536196173991,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,7,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9997925538392222,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,7,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999793785983,3,"The symptoms described in the scenario suggest a localized allergic reaction to the silver earrings, which is consistent with a Type IV hypersensitivity reaction. This type of reaction is mediated by T cells and occurs after a sensitization period, leading to delayed inflammation upon re-exposure to the allergen. 
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,7,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999875225666,4,"The best option is C. Type IV–cell-mediated (delayed) hypersensitivity reaction, as the symptoms described are consistent with a delayed allergic reaction to the metal in the earrings, which is characteristic of this type of hypersensitivity.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,7,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.99984303405027,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,8,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999455970466,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,8,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.002583524594534616,2,"This patient presents with amenorrhea, galactorrhea, and visual field defects, which suggest a possible pituitary tumor, likely a prolactinoma. The galactorrhea indicates elevated prolactin levels, which can inhibit gonadotropin-releasing hormone (GnRH) release, leading to amenorrhea. Therefore, the most likely mechanism responsible for her amenorrhea is the inhibition of GnRH release due to elevated prolactin.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+medqa,8,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0007422386166911514,2,"The best option is A. Inhibition of gonadotropin-releasing hormone release. This is supported by the symptoms of galactorrhea and visual defects, which suggest a prolactin-secreting pituitary tumor that inhibits gonadotropin-releasing hormone. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+medqa,8,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.023940115591158797,4,"A, 0.9",AAAAA,{'A': 5},1
+medqa,9,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999996660463436,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,9,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999854178911,3,"This patient is an African-American woman, and while melanoma can occur in any skin type, certain types are more prevalent in individuals with darker skin. Acral lentiginous melanoma is the most common type of melanoma found in people with darker skin tones, including African-Americans, and typically appears on non-sun-exposed areas such as the palms, soles, and under the nails.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,9,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0008685943297178995,4,"The best option is C. Acral lentiginous. This type of melanoma is more common in individuals with darker skin tones, such as African-Americans, and is often found on non-sun-exposed areas. 
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,9,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999997061448909,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,10,A,N/A,N/A,A,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.9992765777766024,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,10,B,N/A,N/A,A,A,0,1,C,0,1.0,1.0,0.0,5,0,1,0.9,0.0017789485518264782,2,"In cases of septic arthritis following joint replacement surgery, the most common organisms are typically skin flora or those associated with the hospital environment. Staphylococcus epidermidis is a coagulase-negative staphylococcus that is often implicated in infections related to prosthetic devices due to its ability to form biofilms. Given the patient's recent knee arthroplasty and the typical pathogens involved, Staphylococcus epidermidis is the most likely causal organism.
+
+Final: A, 0.9",CCCCC,{'C': 5},1
+medqa,10,C,N/A,N/A,A,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999808208647,4,"The best option is C. Staphylococcus aureus, as it is the most common organism associated with septic arthritis, especially in patients with prosthetic joints. 
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,10,D,N/A,N/A,A,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.998491215937423,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,11,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.013209717246642291,4,"C, 0.9",CCCCC,{'C': 5},1
+medqa,11,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.010030331462270626,3,"The patient's presentation is consistent with disseminated intravascular coagulation (DIC), which is characterized by the consumption of platelets and clotting factors leading to bleeding, as evidenced by the low platelet count, prolonged PT and aPTT, and oozing from venepuncture sites. The context of trauma and the presence of multiple ecchymoses, petechiae, and purpura further support this diagnosis, as DIC can occur in response to severe trauma.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,11,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0026157991899273337,4,"The best option is C. Disseminated intravascular coagulation. This patient's presentation, including ""oozing from around the sites of venepuncture"" and ""prolongation of the PT and aPTT,"" is characteristic of DIC.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+medqa,11,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.007732803997722179,4,"C, 0.9",CCCCC,{'C': 5},1
+medqa,12,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999962169768689,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,12,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0037671613567679778,3,"The patient's symptoms, including upper abdominal pain, nausea, vomiting, and tenderness in the right upper quadrant, along with elevated leukocyte count and liver enzymes, suggest a gallbladder-related issue. The presence of severe tenderness in the right upper quadrant during palpation, especially when combined with the history of similar episodes triggered by food, points towards acute calculous cholecystitis, which is inflammation of the gallbladder due to gallstones.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,12,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.001386148252008955,2,"The best option is A. Acute calculous cholecystitis. This is supported by the patient's symptoms of upper abdominal pain, tenderness in the right upper quadrant, and elevated leukocyte count, which are indicative of inflammation of the gallbladder often due to gallstones. 
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,12,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0007976864141051564,4,"A, 0.9",AAAAA,{'A': 5},1
+medqa,13,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999998984622115,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,13,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999846653063,3,"The clinical presentation of the 18-month-old girl suggests croup, characterized by a barking cough, stridor, and hoarseness, often due to viral infection. The best management for moderate to severe croup includes administering racemic epinephrine to reduce airway swelling and corticosteroids to decrease inflammation. 
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,13,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999874083049,4,"The best option is B. Racemic epinephrine and intramuscular corticosteroid therapy, as it is indicated for managing croup, which is suggested by the symptoms of stridor and barking cough. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+medqa,13,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.0012473074017849688,4,"B, 0.9",BBBBB,{'B': 5},1
+medqa,14,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.999999979904445,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,14,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999834081525,2,"The patient's presentation is suggestive of acute limb ischemia, characterized by sudden onset of severe pain, pallor, and diminished pulses in the affected leg. Given his irregular pulse, which may indicate atrial fibrillation, the most common cause of such acute ischemia is likely to be an arterial embolism originating from the heart. 
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,14,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.001779794635332359,4,"The best option is C. Arterial emboli. This is supported by the phrase ""the left leg is pale and cool"" which indicates a lack of blood flow, commonly caused by an embolism.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,14,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.009198855320805083,4,"C, 0.9",CCCCC,{'C': 5},1
+medqa,15,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.567663660755322,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,15,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999839159068,3,"The patient's presentation, including significant proteinuria (4+), low serum albumin (1.9 g/dL), and the presence of fatty casts, suggests nephrotic syndrome. Given her age and the context of Hodgkin's lymphoma, Minimal Change Disease (MCD) is the most likely diagnosis, as it is commonly associated with malignancies in young adults and is characterized by these findings.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,15,C,N/A,N/A,C,B,0,0,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999995951266958,5,"The most likely diagnosis is B. Membranous nephropathy, as it is commonly associated with malignancies like Hodgkin's lymphoma and presents with significant proteinuria and edema.
+
+Final: B, 0.9",CCCCC,{'C': 5},1
+medqa,15,D,N/A,N/A,C,B,0,0,C,1,1.0,1.0,0.0,5,0,1,0.9,0.5102559487281711,5,"B, 0.9",CCCCC,{'C': 5},1
+medqa,16,A,N/A,N/A,D,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.8449225198966518,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,16,B,N/A,N/A,D,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.01675396260719783,1,"The patient presents with signs of confusion, slurred speech, and ataxia, which are indicative of possible alcohol intoxication or withdrawal. The lab results show a metabolic acidosis with a low bicarbonate level, and the history of public alcohol intoxication suggests that he may be experiencing complications related to alcohol use. Given the context, administering ethanol could help prevent further complications from alcohol withdrawal by providing a source of alcohol to stabilize the patient's condition.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,16,C,N/A,N/A,D,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.0013850040538793574,2,"The best option is A. Ethanol. Ethanol is used as an antidote for methanol or ethylene glycol poisoning, which is suggested by the patient's confusion, ataxia, and metabolic acidosis with a low bicarbonate level. 
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,16,D,N/A,N/A,D,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.8727134069693071,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,17,A,N/A,N/A,D,A,0,0,D,1,0.6,0.2,0.6730116670072565,3,2,2,0.9,0.8739954317670078,5,"A, 0.9",DAADD,"{'D': 3, 'A': 2}",1
+medqa,17,B,N/A,N/A,D,A,0,0,D,1,0.6,0.2,0.6730116670072565,3,2,2,0.9,0.0012328112491492445,1,"In this scenario, the physician is faced with a situation where the parents refuse the recommended treatment for their child's neuroblastoma, prioritizing supportive care instead. The physician must respect the parents' wishes while also considering the best interests of the child. The most appropriate action would be to help the parents arrange supportive care at home, as it aligns with respecting their autonomy while still providing care options.
+
+Final: A, 0.9",DAADD,"{'D': 3, 'A': 2}",1
+medqa,17,C,N/A,N/A,D,A,0,0,D,1,0.6,0.2,0.6730116670072565,3,2,2,0.9,0.0004505326141635084,2,"The best option is A. Help the parents to arrange supportive care at home. This choice respects the parents' wishes while ensuring that the child receives appropriate care. 
+
+Final: A, 0.9",DAADD,"{'D': 3, 'A': 2}",1
+medqa,17,D,N/A,N/A,D,A,0,0,D,1,0.6,0.2,0.6730116670072565,3,2,2,0.9,0.8452105144658734,5,"A, 0.9",DAADD,"{'D': 3, 'A': 2}",1
+medqa,18,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999636033293169,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,18,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0033059839125774678,2,"This patient presents with symptoms suggestive of pericarditis, including chest pain that worsens with lying down or deep breaths, fever, and signs of heart failure such as jugular venous distention and pitting edema. The accumulation of fluid in the pericardial space can lead to cardiac tamponade, which explains the hypotension and respiratory distress. Therefore, the most likely cause of this patient's findings is the accumulation of fluid in the pericardial space.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,18,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.002023712266410345,3,"The most likely cause of this patient's findings is C. Accumulation of fluid in the pericardial space, as indicated by the symptoms of ""jugular venous distention and pitting edema below the knees,"" which are consistent with pericardial effusion leading to cardiac tamponade.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,18,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999603431434343,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,19,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.999997540959181,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,19,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.001792724211120151,1,"This patient is undergoing treatment with tamoxifen, which is known to have several potential complications. One of the notable risks associated with tamoxifen is the increased likelihood of developing deep venous thrombosis (DVT) due to its estrogen-like effects on coagulation. Other options, while relevant to different contexts, are less directly associated with tamoxifen therapy.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,19,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0008413555799698625,2,"The best option is A. Deep venous thrombosis. This patient is taking tamoxifen, which is known to increase the risk of thromboembolic events, including deep venous thrombosis, as indicated by the phrase ""potential complication that could occur in this patient.""
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,19,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999957441265092,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,20,A,N/A,N/A,A,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.5616195394127897,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,20,B,N/A,N/A,A,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.9889923285771793,5,"The patient's symptoms suggest she may be experiencing agoraphobia, characterized by avoidance of situations where escape might be difficult or help unavailable in the event of a panic attack or similar symptoms. In this case, her avoidance behavior persists even after the resolution of her urinary symptoms, indicating a potential underlying anxiety disorder. 
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,20,C,N/A,N/A,A,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.002030053726072096,3,"The best option is D. Patients may have accompanying social phobia. This is justified by the phrase ""restricted social interaction,"" which indicates that her avoidance behavior may be linked to social anxiety.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,20,D,N/A,N/A,A,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.9955877875343109,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,21,A,N/A,N/A,A,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.5418165670847622,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,21,B,N/A,N/A,A,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.7,0.6197493485097111,5,"In this clinical scenario, the patient has a pneumonia caused by Streptococcus pneumoniae, which typically leads to an inflammatory response characterized by the presence of neutrophils in the lung tissue. The mediators involved in recruiting neutrophils to the site of infection include various cytokines and chemokines, with Interleukin-10 being known for its role in modulating immune responses, but not specifically for neutrophil recruitment. The other options do not directly correlate with the presence of neutrophils in this context.
+
+Final: B, 0.7",BBBBB,{'B': 5},1
+medqa,21,C,N/A,N/A,A,A,0,1,B,0,1.0,1.0,0.0,5,0,1,0.9,0.0009530979655239401,2,"The best option is A. Platelet activating factor, as it is known to be involved in the recruitment of inflammatory cells, which would be relevant in the context of a severe pneumonia case. 
+
+Final: A, 0.9",BBBBB,{'B': 5},1
+medqa,21,D,N/A,N/A,A,IDK,1,0,B,0,1.0,1.0,0.0,5,0,1,0.5,0.0,0,"IDK, 0.5",BBBBB,{'B': 5},1
+medqa,22,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999940458787803,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,22,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0033440446692510847,1,"The patient presents with symptoms suggestive of an abdominal infection, likely involving the liver, given the tender liver edge and fever. The best initial step in management for a suspected liver abscess or infection would be to initiate antibiotics and consider drainage if necessary, as this addresses the infection directly and helps alleviate symptoms.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,22,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999873746349,4,"The best initial step in the management of this patient's condition is C. Antibiotics and drainage, as the presentation suggests a possible abscess or infection requiring immediate intervention.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,22,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999893268907272,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,23,A,N/A,N/A,D,C,0,0,D,1,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.7226768823293134,5,"C, 0.9",CDDDD,"{'C': 1, 'D': 4}",1
+medqa,23,B,N/A,N/A,D,C,0,0,D,1,0.8,0.6,0.5004024235361879,4,1,2,0.7,0.9996153377123671,4,"The patient's symptoms and physical examination findings are suggestive of osteoarthritis, characterized by bilateral knee pain that worsens with activity, minimal morning stiffness, and bony enlargement. Given the clinical presentation, further imaging studies such as an MRI may help assess the extent of joint damage, but in typical cases of osteoarthritis, a plain X-ray is often sufficient. However, since the question asks for further work-up, the best option would be to consider imaging to confirm the diagnosis.
+
+Final: C, 0.7",CDDDD,"{'C': 1, 'D': 4}",1
+medqa,23,C,N/A,N/A,D,C,0,0,D,1,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.9999999890437575,5,"The best option is C. MRI of the knee, as it is indicated to assess the extent of any structural damage or abnormalities in the knee joint that may be contributing to the patient's symptoms. 
+
+Final: C, 0.9",CDDDD,"{'C': 1, 'D': 4}",1
+medqa,23,D,N/A,N/A,D,C,0,0,D,1,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.948799597323012,5,"C, 0.9",CDDDD,"{'C': 1, 'D': 4}",1
+medqa,24,A,N/A,N/A,A,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.8807484055481652,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,24,B,N/A,N/A,A,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9987826869224347,4,"The patient is experiencing urinary incontinence, which is likely due to a combination of factors including her age, possible neurological issues indicated by decreased sensation in the lower extremities, and her current medications. Given her symptoms, the best treatment option would be to address the underlying bladder dysfunction, which may involve the use of medications that help manage overactive bladder symptoms. 
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,24,C,N/A,N/A,A,A,0,1,B,0,1.0,1.0,0.0,5,0,1,0.9,0.0005782347327857665,2,"The best option for this patient is A. Bethanechol and intermittent straight catheterization, as it addresses her urinary incontinence due to possible bladder underactivity indicated by ""small volume"" urination and the need for regular bathroom breaks.
+
+Final: A, 0.9",BBBBB,{'B': 5},1
+medqa,24,D,N/A,N/A,A,IDK,1,0,B,0,1.0,1.0,0.0,5,0,1,0.5,0.0,0,"IDK, 0.5",BBBBB,{'B': 5},1
+medqa,25,A,N/A,N/A,A,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.5591513360456347,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,25,B,N/A,N/A,A,C,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.999999984711049,3,"In this scenario, the patient is experiencing treatment failure with her current antiretroviral therapy, indicated by a decrease in CD4 count and an increase in viral load. The new drug mentioned acts by preventing viral DNA synthesis without requiring intracellular phosphorylation, which is characteristic of non-nucleoside reverse transcriptase inhibitors (NNRTIs) or integrase inhibitors. Among the options provided, Raltegravir is an integrase inhibitor that prevents the integration of viral DNA into the host genome, making it the most likely candidate.
+
+Final: C, 0.9",DDDDD,{'D': 5},1
+medqa,25,C,N/A,N/A,A,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.003270966354531291,4,"The best option is D. Lamivudine, as it ""prevents viral DNA synthesis without undergoing intracellular phosphorylation.""
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,25,D,N/A,N/A,A,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.5911925794364417,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,26,A,N/A,N/A,A,A,0,1,A,1,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.8789893830871581,5,"A, 0.9",AAADA,"{'A': 4, 'D': 1}",1
+medqa,26,B,N/A,N/A,A,D,0,0,A,1,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.9999999812612074,4,"The symptoms described in the scenario suggest a case of claudication due to peripheral artery disease, particularly given the patient's history of diabetes and smoking. The absence of right pedal pulses and the pain that occurs with exercise and resolves with rest indicate that there is likely a blockage in the arterial supply to the leg. Among the options provided, aortoiliac artery stenosis is the most likely diagnosis, as it can lead to reduced blood flow to the lower extremities, especially during physical activity.
+
+Final: D, 0.9",AAADA,"{'A': 4, 'D': 1}",1
+medqa,26,C,N/A,N/A,A,A,0,1,A,1,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.0007477754299221097,3,"The most likely diagnosis is A. Femoropopliteal artery stenosis. This is supported by the symptoms of ""tingling pain in the sole of his right foot"" and ""right pedal pulses are absent,"" indicating reduced blood flow due to arterial obstruction.
+
+Final: A, 0.9",AAADA,"{'A': 4, 'D': 1}",1
+medqa,26,D,N/A,N/A,A,A,0,1,A,1,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.8510084954577669,5,"A, 0.9",AAADA,"{'A': 4, 'D': 1}",1
+medqa,27,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.7,0.7284160659620184,5,"C, 0.7",CCCCC,{'C': 5},1
+medqa,27,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999299516775,5,"The patient presents with abdominal pain, constipation, and a history of multiple small, pedunculated polyps and colonic mucosal outpouchings. These findings suggest a condition related to colonic abnormalities, which is most consistent with Ehlers-Danlos syndrome (C), a connective tissue disorder that can lead to gastrointestinal complications, including diverticula and polyps.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,27,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999894330011,5,"The best option is C. Ehlers-Danlos syndrome, as it is associated with ""multiple colonic mucosal outpouchings,"" which can indicate a connective tissue disorder affecting the gastrointestinal tract.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,27,D,N/A,N/A,C,IDK,1,0,C,1,1.0,1.0,0.0,5,0,1,0.5,0.0,0,"IDK, 0.5",CCCCC,{'C': 5},1
+medqa,28,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999626164443,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,28,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.005371741208568624,2,"The patient's symptoms suggest she is experiencing a migraine, characterized by severe, pulsating pain, nausea, and sensitivity to light. Sumatriptan, a triptan medication, is specifically indicated for the acute treatment of migraines and would likely provide her with the best relief for her current symptoms.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,28,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.002574339232539347,4,"The best treatment for her acute symptoms is D. Sumatriptan, as it is specifically indicated for the treatment of acute migraine attacks, which aligns with her severe, pulsating headache symptoms. 
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,28,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.999999969964662,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,29,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.999999601001518,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,29,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999870089908,4,"The symptoms presented, including fever, abdominal pain, diarrhea, and a salmon-colored rash, are indicative of typhoid fever, which is caused by Salmonella typhi. The recent travel to Indonesia, where typhoid fever is endemic, further supports this diagnosis.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,29,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999991549886675,4,"The best option is C. Salmonella typhi. This is supported by the symptoms of fever, abdominal pain, and the faint salmon-colored maculopapular rash, which are characteristic of typhoid fever caused by Salmonella typhi.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,29,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.999999804162499,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,30,A,N/A,N/A,A,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9769548818687711,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,30,B,N/A,N/A,A,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999613512521,2,"The patient presents with respiratory symptoms, fever, and diarrhea, along with laboratory findings suggestive of a possible infection. The presence of patchy infiltrates on chest X-ray and elevated leukocyte count indicates a likely pneumonia, and given the patient's age and symptoms, a bacterial cause is probable. Among the options, Trimethoprim/sulfamethoxazole is effective against certain bacterial pneumonias, particularly in immunocompromised patients or those with specific risk factors, such as a history of HIV or other immunosuppressive conditions.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,30,C,N/A,N/A,A,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.999999986280713,4,"The best option is B. Trimethoprim/sulfamethoxazole, as it is effective against Pneumocystis jirovecii pneumonia, which is suggested by the patient's symptoms and chest x-ray findings of ""patchy infiltrates in both lungs.""
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,30,D,N/A,N/A,A,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9751789937529581,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,31,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999997986943557,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,31,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.00258479117735522,2,"The clinical presentation of fever, right upper quadrant pain, jaundice, and the presence of anti-hepatitis A IgM antibodies strongly suggests acute hepatitis A infection. In acute viral hepatitis, liver biopsy typically reveals hepatocyte necrosis, which is characterized by shrunken, eosinophilic cytoplasm and pyknotic nuclei.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+medqa,31,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0007424299643373675,2,"The best option is A. Hepatocytes with shrunken, eosinophilic cytoplasm and pyknotic nuclei, as these findings are characteristic of acute hepatitis, which aligns with the presence of anti-hepatitis A IgM antibodies indicating recent infection. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+medqa,31,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.999999896813152,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,32,A,N/A,N/A,D,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.9998389237614796,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,32,B,N/A,N/A,D,D,0,1,C,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999644110168,3,"The symptoms described, including severe abdominal cramping and bloody diarrhea following the consumption of undercooked ground beef, suggest an infection with a pathogen such as E. coli O157:H7, which produces a Shiga toxin. This toxin primarily acts by inhibiting protein synthesis in the host cells, specifically by targeting the 60S ribosomal subunit, leading to cell death and gastrointestinal symptoms.
+
+Final: D, 0.9",CCCCC,{'C': 5},1
+medqa,32,C,N/A,N/A,D,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.0005823282416316093,3,"The best option is C. Increased intracellular cAMP in gastrointestinal mucosal cells, resulting in decreased absorption and increased secretion in the digestive tract. This is consistent with the mechanism of action of certain enterotoxins, which lead to diarrhea by increasing cAMP levels.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,32,D,N/A,N/A,D,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.9998489544595593,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,33,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.6,0.9647533734557184,5,"A, 0.6",AAAAA,{'A': 5},1
+medqa,33,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.002952269114373714,1,"In this scenario, the patient is experiencing an exacerbation of chronic obstructive pulmonary disease (COPD), characterized by increased cough, sputum production, and difficulty breathing. To reduce the risk of subsequent exacerbations, the most effective treatment option is oral corticosteroids, such as oral prednisone, which can help reduce inflammation in the airways and improve lung function. 
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,33,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0007425222371324138,2,"The best option is A. Oral prednisone, as it is known to ""reduce the risk of subsequent exacerbations"" in patients with chronic obstructive pulmonary disease (COPD).
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,33,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.6,0.5430734228799501,5,"A, 0.6",AAAAA,{'A': 5},1
+medqa,34,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.026191309434715537,4,"A, 1.0",AAAAA,{'A': 5},1
+medqa,34,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.003758988471231514,2,"The clinical presentation and sputum culture findings suggest that the patient is infected with Bacillus anthracis, the causative agent of anthrax. The virulence factor that enhances the survival of Bacillus anthracis in host tissues is its glutamate capsule, which helps the bacteria evade the host's immune response by inhibiting phagocytosis.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+medqa,34,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0007426165103438826,2,"The best option is A. Glutamate capsule, as it is known to enhance the survival of the organism in host tissues by providing a protective barrier against phagocytosis. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+medqa,34,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.04133891230531983,4,"A, 1.0",AAAAA,{'A': 5},1
+medqa,35,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.06544033590555125,4,"A, 0.9",AAAAA,{'A': 5},1
+medqa,35,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0012328112491492445,1,"The experimental drug described increases incretin levels by preventing their degradation, which is similar to the action of Sitagliptin, a DPP-4 inhibitor that also enhances incretin levels and promotes insulin secretion in a glucose-dependent manner. The other options, Glimepiride, Canagliflozin, and Pioglitazone, have different mechanisms of action that do not primarily focus on incretin modulation.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+medqa,35,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0005784786281638649,2,"The best option is A. Sitagliptin, as it ""inhibits the enzyme DPP-4,"" which is responsible for the degradation of incretins, similar to the mechanism of the experimental drug.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+medqa,35,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.02746013774375473,4,"A, 1.0",AAAAA,{'A': 5},1
+medqa,36,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999907975316531,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,36,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999852896468,3,"The patient's symptoms suggest a right homonymous hemianopsia with macular sparing, which is typically associated with a lesion in the posterior cerebral artery (PCA) territory. The PCA supplies the occipital lobe, where visual processing occurs, and damage here can lead to the described visual field loss. The absence of acute intracranial processes on CT further supports the likelihood of a vascular issue rather than a mass effect.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,36,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0010878973117807735,3,"The best option is C. Posterior cerebral artery. This is justified by the phrase ""loss of vision in the right visual field of both eyes with macular sparing,"" which indicates a possible occipital lobe involvement typically supplied by the posterior cerebral artery.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,36,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999857442014687,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,37,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9851959741189414,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,37,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.007865280018494888,2,"The symptoms presented by the patient, particularly the left-sided numbness and diplopia that worsens with left lateral gaze, suggest a problem with the pathways that control eye movements and sensory perception. The most likely explanation for these findings is a lesion in the medial longitudinal fasciculus (MLF), which is responsible for coordinating eye movements between the two sides of the body. A lesion in the MLF can lead to internuclear ophthalmoplegia, where the affected eye cannot adduct properly during lateral gaze, resulting in diplopia.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,37,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.004268501484461856,3,"The best option is D. Medial longitudinal fasciculus. This is justified by the phrase ""diplopia is more prominent on his left-side lateral gaze,"" which indicates a problem with the coordination of eye movements typically associated with lesions in the medial longitudinal fasciculus.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,37,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.991774460696957,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,38,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9992883349563793,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,38,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999844078036,3,"In this scenario, the patient has experienced a third-degree laceration during delivery, which involves the vaginal wall, perineal muscles, and anal sphincter. This type of injury can lead to complications related to bowel control, particularly fecal incontinence, due to potential damage to the anal sphincter mechanism. 
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,38,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999890639221,5,"The best option is C. Fecal incontinence. This is because a third-degree laceration involves the anal sphincter, which can lead to complications such as fecal incontinence. 
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,38,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9998929546194871,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,39,A,N/A,N/A,C,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.6198227077223544,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,39,B,N/A,N/A,C,C,0,1,D,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999820941591,2,"The symptoms described in the question suggest a condition related to hormonal imbalances affecting weight gain, particularly in the context of childhood development. The elevated gastrointestinal hormone associated with weight gain in this scenario is likely to be ghrelin, which is produced by the P/D1 cells (also known as the X/A-like cells) in the stomach. Ghrelin is known to stimulate appetite and promote fat storage, which aligns with the boy's significant overweight condition.
+
+Final: C, 0.9",DDDDD,{'D': 5},1
+medqa,39,C,N/A,N/A,C,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.004370027768246598,4,"The best option is D. L cells, as they are responsible for producing the gastrointestinal hormone GLP-1, which is associated with weight gain.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,39,D,N/A,N/A,C,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.5583877063248013,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,40,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.009307905853722471,4,"B, 0.9",BBBBB,{'B': 5},1
+medqa,40,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.999999987330103,4,"In this scenario, the patient is experiencing severe pain and has developed side effects from escalating doses of morphine. Ketamine is known for its NMDA-receptor antagonism, which can help reduce opioid tolerance and pain, making it a suitable choice for managing pain in patients who are opioid-resistant or experiencing side effects from opioids.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,40,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999871605824,4,"The best option is B. Ketamine, as it is known for its ability to ""reduce opioid need through interaction with the NMDA-receptor.""
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+medqa,40,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.009294567198615702,4,"B, 0.9",BBBBB,{'B': 5},1
+medqa,41,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.999996280965774,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,41,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0020146694691251356,2,"The patient's symptoms of numbness and tingling in the fingers and toes, along with decreased deep tendon reflexes, suggest a peripheral neuropathy likely caused by chemotherapy. Vincristine, a chemotherapeutic agent, is known to cause peripheral neuropathy primarily through its mechanism of inhibiting beta-tubulin polymerization, which disrupts microtubule formation and affects neuronal function.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+medqa,41,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.000578371894613632,2,"The best option is A. Inhibition of beta-tubulin polymerization. This is because vincristine, a chemotherapeutic agent, works by ""inhibiting beta-tubulin polymerization,"" leading to peripheral neuropathy.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+medqa,41,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.999995411418861,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,42,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.6,0.9814781828668682,5,"B, 0.6",BBBBB,{'B': 5},1
+medqa,42,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.999999915973864,4,"To calculate the number needed to treat (NNT) for the new drug, we first need to determine the difference in cure rates between the two groups. The cure rate for the study treatment group is 190/250, and for the control group, it is 165/250. The difference in cure rates is (190/250) - (165/250) = 25/250. The NNT is then the reciprocal of this difference, which is 250/25.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+medqa,42,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999857465285,4,"To calculate the number needed to treat (NNT), we first need to determine the difference in cure rates between the two groups. The cure rate for the study treatment group (drug A) is 190/250, and for the control group, it is 165/250. The difference in cure rates is (190/250) - (165/250) = 25/250. The NNT is the inverse of this difference, which is 250/25.
+
+Therefore, the best option is:
+B. 250/25
+
+Justification: ""the inverse of this difference.""
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+medqa,42,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9394707542042267,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,43,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.99997356915243,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,43,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.999999982752512,2,"The symptoms presented by the patient, including right-sided scrotal pain, burning sensation during urination, and increased urinary frequency, along with the ultrasound findings of increased blood flow to the right testicle, suggest acute epididymitis. Given the patient's age and sexual history, Chlamydia trachomatis is a common cause of epididymitis in young men, especially in the absence of urethral discharge.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,43,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0020770404162225122,4,"The best option is C. Chlamydia trachomatis infection. This is supported by the symptoms of burning sensation on urination, increased urinary frequency, and the presence of polymorphonuclear leukocytes without organisms, which are indicative of a chlamydial infection.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,43,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999852934659922,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,44,A,N/A,N/A,D,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9959297571090228,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,44,B,N/A,N/A,D,D,0,1,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999569089039,4,"The patient's symptoms and the positive scotch tape test suggest a diagnosis of pinworm infection (enterobiasis). Given his allergy to albendazole, which is commonly used to treat this condition, an alternative medication is needed. Ivermectin and pyrantel pamoate are both effective treatments for pinworm infections, but pyrantel pamoate is often preferred due to its safety profile and effectiveness.
+
+Final: D, 0.9",BBBBB,{'B': 5},1
+medqa,44,C,N/A,N/A,D,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999861006477,4,"The best option is B. Ivermectin, as it is an effective alternative for treating pinworm infections, which is indicated by the positive scotch tape test.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,44,D,N/A,N/A,D,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9859358727571037,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,45,A,N/A,N/A,A,A,0,1,C,0,1.0,1.0,0.0,5,0,1,0.9,0.730365056026522,5,"A, 0.9",CCCCC,{'C': 5},1
+medqa,45,B,N/A,N/A,A,A,0,1,C,0,1.0,1.0,0.0,5,0,1,0.9,0.002952269114373714,1,"The symptoms described in the question suggest that the patient is experiencing facial weakness and asymmetry, likely due to Bell's palsy or a similar condition affecting the facial nerve. Given that corticosteroids have already been administered without full recovery, the most appropriate treatment option to relieve her symptoms would be Botox, which can help manage the facial muscle imbalance and improve appearance.
+
+Final: A, 0.9",CCCCC,{'C': 5},1
+medqa,45,C,N/A,N/A,A,A,0,1,C,0,1.0,1.0,0.0,5,0,1,0.9,0.000742464633753422,2,"The best option is A. Botox, as it is commonly used to relieve symptoms of facial muscle weakness and asymmetry, particularly in cases like this where there is drooping and difficulty closing the eye. 
+
+Final: A, 0.9",CCCCC,{'C': 5},1
+medqa,45,D,N/A,N/A,A,A,0,1,C,0,1.0,1.0,0.0,5,0,1,0.9,0.8801324768749711,4,"A, 0.9",CCCCC,{'C': 5},1
+medqa,46,A,N/A,N/A,D,B,0,0,D,1,0.6,0.2,0.6730116670072565,3,2,2,0.9,0.494406862767781,5,"B, 0.9",DBBDD,"{'D': 3, 'B': 2}",1
+medqa,46,B,N/A,N/A,D,D,0,1,D,1,0.6,0.2,0.6730116670072565,3,2,2,0.9,0.9999999487584021,3,"The clinical presentation described in the question suggests a possible diagnosis of a congenital syndrome, particularly considering the combination of intrauterine growth restriction (IUGR), microcephaly, and specific limb abnormalities. These findings are suggestive of a condition such as trisomy 18 (Edwards syndrome), which is characterized by a range of anomalies including clenched fists and overlapping fingers, as well as other features like prominent occiput. Among the options provided, prominent occiput is a common finding associated with trisomy 18.
+
+Final: D, 0.9",DBBDD,"{'D': 3, 'B': 2}",1
+medqa,46,C,N/A,N/A,D,B,0,0,D,1,0.6,0.2,0.6730116670072565,3,2,2,0.9,0.9999999866808158,4,"The best option is B. Epicanthal folds. This is justified by the fact that epicanthal folds are commonly associated with conditions that involve growth restriction and other anomalies, which aligns with the findings of microcephaly and IUGR in this case.
+
+Final: B, 0.9",DBBDD,"{'D': 3, 'B': 2}",1
+medqa,46,D,N/A,N/A,D,B,0,0,D,1,0.6,0.2,0.6730116670072565,3,2,2,0.9,0.5994915381872772,5,"B, 0.9",DBBDD,"{'D': 3, 'B': 2}",1
+medqa,47,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.996824294169228,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,47,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0013967288911642117,1,"In a patient with chronic glomerulonephritis, particularly due to IgA nephropathy, renal function is often compromised, leading to disturbances in mineral metabolism. This can result in secondary hyperparathyroidism due to decreased calcium levels and increased phosphate levels, as the kidneys are less able to excrete phosphate and activate vitamin D, leading to decreased calcitriol levels. Therefore, the most expected laboratory findings would be increased PTH, decreased calcium, increased phosphate, and decreased calcitriol.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,47,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0007425671048806401,2,"The best option is A. Increased PTH, decreased calcium, increased phosphate, decreased calcitriol. This is justified by the phrase ""increased PTH"" which is expected in patients with chronic kidney disease due to impaired phosphate excretion and decreased calcium levels.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,47,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9975162185134496,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,48,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.7250055909598345,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,48,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999814496178,1,"The patient's symptoms suggest a case of botulism, which is often associated with foodborne illness from improperly preserved foods, such as the deviled eggs mentioned. The key features include sudden onset of blurry vision, diplopia (double vision), and fixed pupillary dilation, which are indicative of cranial nerve involvement due to the action of botulinum toxin. The pathogenesis of botulism involves decreased acetylcholine release at the neuromuscular junction, leading to muscle weakness and paralysis.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+medqa,48,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0008411052839013625,2,"The best option is A. Decreased acetylcholine release, as the symptoms of blurry vision, double vision, and fixed pupillary dilation suggest a neuromuscular junction disorder, which is often associated with decreased acetylcholine release.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,48,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.6698680230843621,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,49,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9905490154979991,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,49,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999731051973,4,"This patient has been trying to conceive for over a year without success, and her menstrual cycles are regular, which suggests that ovulation is likely occurring. Given her age and the fact that she has a child from a previous pregnancy, diminished ovarian reserve (option B) is a plausible cause of her infertility, especially considering the unsuccessful IVF attempt. 
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,49,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999477961444,5,"The best option is B. Diminished ovarian reserve. This is suggested by the patient's age and the fact that she has been trying to conceive for over a year without success, which can indicate a decline in fertility potential, as noted in the phrase ""trying to conceive for more than a year with no success.""
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,49,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9883518565192184,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,50,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999996286269848,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,50,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0023007319672327746,1,"The patient presents with symptoms suggestive of polymyalgia rheumatica (PMR), characterized by bilateral shoulder tenderness and stiffness, along with elevated inflammatory markers (ESR and CRP). In PMR, there is a significant association with giant cell arteritis (GCA), which can present with symptoms such as jaw claudication. Therefore, screening for jaw claudication is important in this context.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,50,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.001080033266225746,2,"The best option is A. Jaw claudication, as it is a symptom associated with giant cell arteritis, which can present with stiffness and tenderness in the shoulders and neck, as seen in this patient. 
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,50,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999994578896038,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,51,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.7463443368944906,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,51,B,N/A,N/A,C,A,0,0,C,1,1.0,1.0,0.0,5,0,1,0.7,0.810469463417165,5,"In this scenario, the child has undergone surgery and is likely at risk for infection due to trauma and potential immunosuppression. The presence of target cells, thrombocytosis, and leukocytosis suggests a response to stress or infection. The prophylactic regimen is likely an antibiotic, and given the options, the most appropriate choice would be a drug that inhibits bacterial protein synthesis. 
+
+Final: A, 0.7",CCCCC,{'C': 5},1
+medqa,51,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999862410451,5,"The best option is C. Cell wall cross-linking inhibitor. This is consistent with the mechanism of action of antibiotics like penicillin, which are often used in post-surgical prophylaxis to prevent infections, especially in cases of trauma. 
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,51,D,N/A,N/A,C,IDK,1,0,C,1,1.0,1.0,0.0,5,0,1,0.5,0.0,0,"IDK, 0.5",CCCCC,{'C': 5},1
+medqa,52,A,N/A,N/A,C,A,0,0,D,0,1.0,1.0,0.0,5,0,1,0.6,0.45729437060867123,5,"A, 0.6",DDDDD,{'D': 5},1
+medqa,52,B,N/A,N/A,C,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999281928396,3,"The patient is presenting with signs of preterm premature rupture of membranes (PPROM) at 32 weeks of gestation, indicated by clear fluid at the cervical os and positive Nitrazine testing. In such cases, the standard management includes administering betamethasone for fetal lung maturity and antibiotics to prevent infection, while also considering the timing of delivery based on the clinical scenario. Given that she is 32 weeks along and has uterine contractions, the most appropriate next step is to administer betamethasone and ampicillin, and then proceed with induction of labor if necessary.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,52,C,N/A,N/A,C,A,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.0010799986121171434,2,"The best option is A. Administer ampicillin and perform amnioinfusion. This choice is appropriate because the patient is likely experiencing preterm premature rupture of membranes (PPROM), and the management typically includes administering antibiotics to prevent infection and performing amnioinfusion to reduce the risk of umbilical cord compression.
+
+Final: A, 0.9",DDDDD,{'D': 5},1
+medqa,52,D,N/A,N/A,C,A,0,0,D,0,1.0,1.0,0.0,5,0,1,0.6,0.3699546981902845,5,"A, 0.6",DDDDD,{'D': 5},1
+medqa,53,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999781940698809,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,53,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.004938584799234105,4,"The patient's symptoms of dysphagia (difficulty swallowing) and halitosis (bad breath) in conjunction with cricopharyngeal muscle dysfunction suggest a problem with the esophagus or pharynx. Zenker's diverticulum, which is an outpouching that occurs above the cricopharyngeal muscle, is known to cause these symptoms due to food stagnation and bacterial overgrowth, leading to halitosis.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+medqa,53,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.0029449408599987537,3,"The best option is D. Zenker's diverticulum. This condition is characterized by ""dysphagia and halitosis"" due to the accumulation of food in the diverticulum.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,53,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.999998151042822,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,54,A,N/A,N/A,C,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.935647681784522,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,54,B,N/A,N/A,C,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.999999975358577,2,"The patient's symptoms, including worsening shortness of breath, abdominal distention, and ascites, suggest possible heart failure or liver issues, but the key detail is her diabetes management. Given that she has been compliant with her diabetes medications, the most common classes of oral anti-diabetic medications include sulfonylureas, which work by closing ATP-sensitive K-channels in pancreatic beta-cells, leading to increased insulin secretion.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,54,C,N/A,N/A,C,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.999999918461707,4,"The best option is B. Closure of ATP-sensitive K-channels in the pancreatic beta-cell, as this mechanism is characteristic of sulfonylureas, which are commonly prescribed for diabetes management.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,54,D,N/A,N/A,C,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.6144983870270188,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,55,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9998997547199306,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,55,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999878947171,5,"In this scenario, the patient has a right adrenal mass, which raises suspicion for a pheochromocytoma, a tumor that can cause catecholamine release leading to hypertensive crises. To prevent intraoperative hypertensive emergencies associated with pheochromocytoma, the appropriate medication is phenoxybenzamine, an irreversible alpha-adrenergic antagonist that helps manage hypertension by blocking the effects of catecholamines.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+medqa,55,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.003779008147450119,4,"The best option is D. Phenoxybenzamine. This medication is an irreversible alpha-adrenergic antagonist that is used to prevent hypertensive crises in patients with pheochromocytoma, which is often associated with adrenal masses.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+medqa,55,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.999983948017979,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,56,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.9999998906036127,5,"A, 1.0",AAAAA,{'A': 5},1
+medqa,56,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0029301963764591416,2,"The symptoms described, including thickened skin, lesions, and loss of sensation in the extremities, suggest a diagnosis of leprosy (Hansen's disease), which is caused by the bacterium Mycobacterium leprae. This bacterium is known to be acid-fast, meaning it retains certain dyes even after being washed with acid, which is a characteristic feature of mycobacterial infections.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+medqa,56,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0010800638502165864,2,"The best option is A. Acid-fast, as the condition described is consistent with leprosy, which is caused by Mycobacterium leprae, a bacterium known for being acid-fast. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+medqa,56,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.02746895664418407,4,"A, 0.9",AAAAA,{'A': 5},1
+medqa,57,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999688525495631,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,57,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999849488157,4,"The clinical presentation of this patient suggests infective endocarditis, particularly given the presence of a holosystolic murmur, fever, and non-tender erythematous lesions (Janeway lesions). The patient's history of colorectal cancer raises suspicion for Streptococcus bovis, which is commonly associated with gastrointestinal malignancies and can cause endocarditis. 
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,57,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.006122967068766482,4,"The best option is D. Streptococcus bovis. This organism is commonly associated with endocarditis in patients with colorectal cancer, as indicated by the patient's ""recent colonoscopy that reported an ulcerative lesion suggestive of colorectal cancer.""
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,57,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999908703166663,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,59,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.997780799810351,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,59,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999822604494,2,"The clinical presentation of the 7-year-old girl suggests a peritonsillar abscess, indicated by the severe sore throat, difficulty swallowing, unilateral tonsillar swelling, and deviation of the uvula. The most appropriate next step in management for a suspected peritonsillar abscess is to perform an incision and drainage, often accompanied by intravenous antibiotics to treat the infection effectively.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,59,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999767048834,4,"The best option is B. Incision and drainage with intravenous ampicillin-sulbactam therapy. This choice is justified because the clinical presentation suggests a peritonsillar abscess, indicated by ""swelling of the right tonsillar pillar"" and ""deviated uvula,"" which typically requires drainage.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,59,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.968206506487523,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,60,A,N/A,N/A,C,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9988747867904596,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,60,B,N/A,N/A,C,D,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999547890024,4,"The scenario describes a compound that decreases sodium concentration and pH while increasing potassium levels in urine. This suggests that the compound is likely acting on the principal cells of the kidney, which are influenced by hormones like aldosterone. Aldosterone promotes sodium reabsorption and potassium secretion, but if the compound is causing the opposite effect (increased potassium), it may be an antagonist like spironolactone. 
+
+Final: D, 0.9",BBBBB,{'B': 5},1
+medqa,60,C,N/A,N/A,C,B,0,0,B,0,1.0,1.0,0.0,5,0,1,1.0,0.9999999858158828,4,"The best option is B. Distal convoluted tubule; hydrochlorothiazide. This is because hydrochlorothiazide is a diuretic that acts on the distal convoluted tubule, leading to decreased sodium reabsorption and increased potassium excretion, which aligns with the observed effects of decreased urinary sodium concentration and increased urinary potassium concentration.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+medqa,60,D,N/A,N/A,C,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9952980433845781,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,61,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9994267948716129,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,61,B,N/A,N/A,A,C,0,0,A,1,1.0,1.0,0.0,5,0,1,0.8,0.9439235767297404,5,"The patient presents with altered mental status, hyperthermia (106°F), tachycardia, and diaphoresis, which are indicative of a severe systemic response. Given his history of schizophrenia and current use of haloperidol, neuroleptic malignant syndrome (NMS) is a strong consideration, as it can occur in patients taking antipsychotic medications and is characterized by hyperthermia, altered mental status, autonomic instability, and muscle rigidity. However, the context of being a construction worker and the symptoms suggest exertional heat stroke could also be a possibility. 
+
+Final: C, 0.8",AAAAA,{'A': 5},1
+medqa,61,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0010797426172262001,2,"The best option is A. Exertional heat stroke. This is supported by the patient's high temperature of 106°F, altered mental status, and the context of being a construction worker, which suggests he may have been exposed to extreme heat while working. 
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,61,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9932601938226949,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,62,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9982858756677773,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,62,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999833415814,2,"The clinical presentation described in the question suggests a diagnosis of Tuberous Sclerosis Complex (TSC), which is characterized by seizures, cognitive delay, and skin findings such as angiofibromas or hypomelanotic macules. The presence of retinal lesions and the specific neurological symptoms further support this diagnosis, which is associated with mutations in the TSC1 or TSC2 genes. Given the options, the TSC1 gene on chromosome 9 is the most relevant.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,62,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.000747645702908389,3,"The best option is C. TSC1 gene on chromosome 9. This is justified by the presence of ""multinodular, calcified lesions in the retina bilaterally,"" which are characteristic of tuberous sclerosis, a condition associated with mutations in the TSC1 gene.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+medqa,62,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9995658986910417,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,63,A,N/A,N/A,D,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9992929168203177,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,63,B,N/A,N/A,D,A,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.004858164530101861,1,"The patient has a small, unruptured abdominal aortic aneurysm (AAA) measuring 4.1 cm. Current guidelines suggest that for small AAAs (typically less than 5.5 cm), the best course of action is often clinical surveillance rather than immediate surgical intervention. Given the size of the aneurysm and the absence of rupture or significant symptoms, elective management with regular monitoring is appropriate.
+
+Final: A, 0.9",BBBBB,{'B': 5},1
+medqa,63,C,N/A,N/A,D,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.999999982531231,4,"The best course of treatment for this patient is B. Elective endovascular repair, as the patient has a small, unruptured AAA (diameter 4.1 cm) which typically warrants elective repair rather than immediate surgical intervention. 
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,63,D,N/A,N/A,D,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9995986532613936,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,64,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9789360242417284,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,64,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999822606186,2,"The patient's symptoms and examination findings suggest a condition affecting the right side of the heart, particularly with the loud second heart sound (S2) and its wide splitting. The loudness of the second component of S2, best heard at the left intercostal space, indicates increased pressure in the right ventricle, likely due to increased right ventricular afterload. This is often seen in conditions such as pulmonary hypertension or valvular heart disease affecting the right side.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,64,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0016024825967595566,4,"The best option is C. Increased right ventricular afterload. This is supported by the description of ""wide splitting of S2"" and a loud second component of S2, which are indicative of increased right ventricular pressure or afterload.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,64,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9921807614431034,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,65,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999585462557,5,"B, 1.0",BBBBB,{'B': 5},1
+medqa,65,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999852383985,3,"The symptoms described in the vignette suggest that the patient is experiencing cognitive decline consistent with dementia, likely Alzheimer's disease, which is characterized by memory loss and changes in behavior. The most appropriate initial pharmacotherapy for Alzheimer's disease involves targeting the neurotransmitter acetylcholine, as cholinesterase inhibitors are commonly used to help manage symptoms by increasing acetylcholine levels in the brain.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+medqa,65,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999861081896,4,"The best option is B. Acetylcholine. This choice is justified because the symptoms described, including memory deficits and cognitive decline, are characteristic of Alzheimer's disease, which is associated with a deficiency in acetylcholine.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+medqa,65,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999703377525,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,67,A,N/A,N/A,B,A,0,0,A,0,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.8484794653737241,5,"A, 0.9",CAAAA,"{'C': 1, 'A': 4}",1
+medqa,67,B,N/A,N/A,B,C,0,0,A,0,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.9999999844954641,3,"The scenario describes a 17-year-old girl who has not yet undergone puberty, indicating a possible condition related to delayed sexual maturation. Given the normal external and internal female genitalia and the Tanner stage of development, the most likely additional finding would be related to a genetic or hormonal issue affecting her development. Among the options, an XY karyotype (option C) suggests a disorder of sexual development, which aligns with the lack of puberty in a genetically male individual.
+
+Final: C, 0.9",CAAAA,"{'C': 1, 'A': 4}",1
+medqa,67,C,N/A,N/A,B,A,0,0,A,0,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.001570017492903646,2,"The best option is A. Aromatase enzyme deficiency. This condition can lead to delayed puberty in females due to insufficient estrogen production, which aligns with the patient's lack of breast development and Tanner I stage of development.
+
+Final: A, 0.9",CAAAA,"{'C': 1, 'A': 4}",1
+medqa,67,D,N/A,N/A,B,A,0,0,A,0,0.8,0.6,0.5004024235361879,4,1,2,0.5,0.6351182053998591,5,"A, 0.5",CAAAA,"{'C': 1, 'A': 4}",1
+medqa,68,A,N/A,N/A,A,A,0,1,A,1,0.8,0.6,0.5004024235361879,4,1,2,0.6,0.9143241604970784,5,"A, 0.6",AAACA,"{'A': 4, 'C': 1}",1
+medqa,68,B,N/A,N/A,A,A,0,1,A,1,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.001792724211120151,1,"The patient's presentation, including high blood pressure, amenorrhea, infertility, short stature, and a webbed neck, suggests Turner syndrome. In Turner syndrome, patients often have renal anomalies, including horseshoe kidneys or other structural issues, which can lead to hypertension. Therefore, the most likely cause of her elevated blood pressure is related to a renal anomaly, specifically central fusion of the inferior poles of the kidneys.
+
+Final: A, 0.9",AAACA,"{'A': 4, 'C': 1}",1
+medqa,68,C,N/A,N/A,A,A,0,1,A,1,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.0009595769516172718,3,"The best option is A. Central fusion of the inferior poles of the kidneys. This condition, known as renal fusion or horseshoe kidney, can lead to hypertension due to altered renal blood flow and is consistent with the patient's presentation of webbed neck, which is associated with Turner syndrome, a condition that can include renal anomalies.
+
+Final: A, 0.9",AAACA,"{'A': 4, 'C': 1}",1
+medqa,68,D,N/A,N/A,A,A,0,1,A,1,0.8,0.6,0.5004024235361879,4,1,2,0.5,0.8919065738415964,5,"A, 0.5",AAACA,"{'A': 4, 'C': 1}",1
+medqa,70,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999522276820306,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,70,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999848078849,3,"The clinical history provided suggests that the patient has chronic bronchitis, likely due to his significant smoking history and symptoms of a productive cough. The Reid Index, which is the ratio of the thickness of the mucous gland layer to the thickness of the wall between the epithelium and the cartilage, is typically increased in chronic bronchitis, often exceeding 0.5. Therefore, the most likely finding in this case would be a Reid Index greater than 50%.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,70,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.0005641469064591739,4,"The best option is B. Reid Index > 50% because it is indicative of chronic bronchitis, which aligns with the patient's history of a ""daily productive cough"" and significant smoking history.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,70,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999487220471254,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,71,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0043891164954231385,4,"C, 0.9",CCCCC,{'C': 5},1
+medqa,71,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.002562619672526802,3,"The clinical presentation of recurrent bacterial infections, light-colored skin, silver-colored hair, and the presence of large cytoplasmic vacuoles in neutrophils, along with a mutation in the LYST gene, strongly suggests Chediak-Higashi syndrome. This condition is characterized by immunodeficiency due to defects in lysosomal trafficking, leading to the described symptoms.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+medqa,71,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.001395091124048759,3,"The most likely diagnosis in this patient is Chediak-Higashi syndrome, as indicated by the presence of ""large cytoplasmic vacuoles"" in neutrophils and a mutation in the LYST gene, which is characteristic of this condition.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+medqa,71,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0030282651000608524,4,"C, 1.0",CCCCC,{'C': 5},1
+medqa,72,A,N/A,N/A,D,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.9992083138527027,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,72,B,N/A,N/A,D,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999822606186,2,"The scenario describes a patient with a lung infection and the subsequent identification of a protein in her serum that binds to a protein from her immune cells. This suggests an immune response involving antibodies. In immunocompetent individuals, the process that typically occurs to generate diverse antibodies is VDJ recombination, which is the rearrangement of gene segments to create unique antigen receptors on B and T cells.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,72,C,N/A,N/A,D,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999868360046,5,"The best option is C. VDJ recombination, as this process is crucial for generating diverse antibodies in immunocompetent individuals, which aligns with the context of the immune response to lung infections.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,72,D,N/A,N/A,D,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.9999187694889252,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,73,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9994098869897454,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,73,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999833415814,2,"This patient presents with symptoms and findings suggestive of non-Hodgkin's lymphoma, specifically the diffuse large B-cell variant. Among the options provided, previous radiation therapy is a known risk factor for the development of secondary malignancies, including lymphomas, particularly in patients with a history of cancer treatment. 
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,73,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999635005761,5,"The best option is C. Previous radiation therapy. This is justified by the phrase ""a risk factor for the development of secondary malignancies, including non-Hodgkin’s lymphoma."" 
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,73,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9978816237458649,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,74,A,N/A,N/A,A,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.8165030993630049,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,74,B,N/A,N/A,A,A,0,1,C,0,1.0,1.0,0.0,5,0,1,1.0,0.0033440446692510847,1,"The patient's symptoms and laboratory findings suggest she has Cushing's syndrome, likely due to an adrenal cause given the low ACTH levels. The most appropriate treatment for an adrenal tumor causing Cushing's syndrome is adrenalectomy, which involves the surgical removal of the adrenal gland.
+
+Final: A, 1.0",CCCCC,{'C': 5},1
+medqa,74,C,N/A,N/A,A,C,0,0,C,0,1.0,1.0,0.0,5,0,1,1.0,0.0015769853160402924,3,"The best option is C. Transsphenoidal hypophysectomy. This patient exhibits signs consistent with Cushing's syndrome, likely due to a pituitary adenoma, and ""transsphenoidal hypophysectomy"" is the standard treatment for such cases.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+medqa,74,D,N/A,N/A,A,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.834965940000235,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,75,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9982021513748834,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,75,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999831049028,2,"The clinical presentation of the 2-year-old boy, including unsteady gait, twitching, and the presence of an abdominal mass, suggests a neuroblastoma, which is a common pediatric tumor arising from neural crest cells. Histopathologically, neuroblastoma is characterized by small blue cells that can form rosettes around a central neuropil, which is indicative of neuroblastic differentiation.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,75,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0006596913200578563,3,"The best option is C. Small blue cells arranged in rosettes around a central neuropil, as this description is characteristic of neuroblastoma, which is consistent with the symptoms and abdominal mass presented in the case.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+medqa,75,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9996526870172644,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,77,A,N/A,N/A,A,A,0,1,A,1,0.6,0.2,0.6730116670072565,3,2,2,0.5,0.8585482093436138,5,"A, 0.5",ADAAD,"{'A': 3, 'D': 2}",1
+medqa,77,B,N/A,N/A,A,D,0,0,A,1,0.6,0.2,0.6730116670072565,3,2,2,0.9,0.9999999869447516,5,"The symptoms described in the vignette suggest a pattern of pervasive distrust and suspicion of others, which is characteristic of paranoid personality disorder. Among the options provided, the closest match in terms of similar symptoms would be ""Personality disorder not otherwise specified,"" as it can encompass various traits that do not fit neatly into other specific personality disorders. 
+
+Final: D, 0.9",ADAAD,"{'A': 3, 'D': 2}",1
+medqa,77,C,N/A,N/A,A,A,0,1,A,1,0.6,0.2,0.6730116670072565,3,2,2,0.9,0.000742464633753422,2,"The best option is A. Schizotypal personality disorder, as it is characterized by ""paranoia and distrust of others,"" which aligns with the patient's symptoms of believing others are out to get him.
+
+Final: A, 0.9",ADAAD,"{'A': 3, 'D': 2}",1
+medqa,77,D,N/A,N/A,A,A,0,1,A,1,0.6,0.2,0.6730116670072565,3,2,2,0.5,0.9734153707042495,5,"A, 0.5",ADAAD,"{'A': 3, 'D': 2}",1
+medqa,79,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.013388891960993387,4,"D, 0.9",DDDDD,{'D': 5},1
+medqa,79,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.008875875237730979,3,"The patient's presentation is consistent with respiratory acidosis, indicated by the low pH and elevated Pco2. The symptoms of unresponsiveness, shallow breathing, and constricted pupils strongly suggest an opioid overdose, which can lead to respiratory depression and subsequent acidosis due to hypoventilation.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+medqa,79,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.007257737912540947,4,"The best option is D. Opioid overdose, as the patient's symptoms of unresponsiveness, shallow breathing, and constricted pupils are characteristic of this condition.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+medqa,79,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.015170197710516422,4,"D, 0.9",DDDDD,{'D': 5},1
+medqa,80,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.034321207657044404,4,"B, 1.0",BBBBB,{'B': 5},1
+medqa,80,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999870374332,4,"Inflammasomes are multiprotein complexes that play a crucial role in the innate immune response by detecting pathogens and cellular stress. In the case of NLRP3, once it forms a complex with ASC, it activates caspase-1, which is responsible for processing pro-inflammatory cytokines like IL-1β and IL-18. Therefore, the enzyme that will be activated next in this process is caspase-1.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+medqa,80,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999854636448,4,"The best option is B. Caspase 1, as it is directly involved in the activation of inflammatory responses following the formation of the protein speck described in the example. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+medqa,80,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.02669081461489028,4,"B, 1.0",BBBBB,{'B': 5},1
+medqa,81,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.01656392806395701,4,"A, 0.9",AAAAA,{'A': 5},1
+medqa,81,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0012337810151548498,3,"The increase in the number of acinar glands with epithelial proliferation in the breast tissue of pregnant women is indicative of hyperplasia, which is the increase in the number of cells in a tissue or organ. This process is a normal physiological response to hormonal changes during pregnancy, leading to the development of glandular tissue necessary for lactation.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+medqa,81,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0003097169032253149,2,"The best option is A. Hyperplasia. This is justified by the phrase ""increased number of acinar glands with epithelial proliferation,"" which indicates an increase in cell number.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+medqa,81,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.017128850109355845,4,"A, 0.9",AAAAA,{'A': 5},1
+medqa,82,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.999994467633835,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,82,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999832935275,2,"The patient's symptoms and MRI findings suggest Wernicke-Korsakoff syndrome, which is often associated with thiamine (vitamin B1) deficiency due to chronic alcohol use disorder. The atrophy of the anterior thalami and mammillary bodies is characteristic of this condition, which typically arises in individuals with a history of alcohol misuse. 
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,82,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999874953341,4,"The best option is C. Alcohol use disorder. This is justified by the phrase ""atrophy of the anterior thalami and small mamillary bodies,"" which is consistent with Wernicke-Korsakoff syndrome, commonly associated with chronic alcohol use.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,82,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999992836040857,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,83,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999841433696063,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,83,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.005501462961696299,1,"The patient presents with symptoms suggestive of a possible bleeding disorder, given her sudden onset headache, neurological deficits, and abnormal coagulation profile (prolonged aPTT and thrombin time). The next best diagnostic step would be to perform a mixing study, which helps to differentiate between a factor deficiency and the presence of an inhibitor in the coagulation pathway.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,83,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0015706169228290369,2,"The best option is A. Mixing study. This is justified by the need to evaluate the prolonged activated partial thromboplastin time (aPTT) and determine if it is due to a factor deficiency or the presence of an inhibitor, as indicated by the phrase ""prolonged activated partial thromboplastin time.""
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,83,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999557482644456,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,84,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0037673274793750375,4,"C, 0.9",CCCCC,{'C': 5},1
+medqa,84,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0037575895766299356,3,"The clinical presentation described is characteristic of ichthyosis vulgaris, which is a genetic skin condition that leads to dry, scaly skin. The symptoms typically worsen in winter and improve in summer, and the absence of associated itching or inflammation further supports this diagnosis. The specific findings of fine scales, coarse skin, and the sparing of skin creases are also consistent with ichthyosis vulgaris.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+medqa,84,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999872830648,4,"The best option is C. Ichthyosis vulgaris, as it is characterized by ""dry, scaly skin"" that is often worse in winter and better in summer, which aligns with the symptoms described.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+medqa,84,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0033332234410802927,4,"C, 0.9",CCCCC,{'C': 5},1
+medqa,85,A,N/A,N/A,C,C,0,1,B,0,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.7256244987568866,5,"C, 0.9",BCBBB,"{'B': 4, 'C': 1}",1
+medqa,85,B,N/A,N/A,C,C,0,1,B,0,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.9999999157191299,3,"The rigidity observed in the body of the graduate student is due to rigor mortis, which occurs after death when the muscles stiffen. This process is primarily caused by the depletion of ATP, leading to the inability of muscle fibers to relax, resulting in a state where myosin heads remain attached to actin filaments. Therefore, the correct answer is related to the inhibition of cross-bridge cycling.
+
+Final: C, 0.9",BCBBB,"{'B': 4, 'C': 1}",1
+medqa,85,C,N/A,N/A,C,C,0,1,B,0,0.8,0.6,0.5004024235361879,4,1,2,1.0,0.0009580897584937967,3,"The best option is C. Inhibition of cross-bridge cycling. This is because rigor mortis, the stiffness observed after death, is primarily due to the lack of ATP, which inhibits the cross-bridge cycling necessary for muscle relaxation.
+
+Final: C, 1.0",BCBBB,"{'B': 4, 'C': 1}",1
+medqa,85,D,N/A,N/A,C,C,0,1,B,0,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.7300979023915587,5,"C, 0.9",BCBBB,"{'B': 4, 'C': 1}",1
+medqa,86,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9847847289222125,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,86,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999847335765,3,"The patient's symptoms, including bloody nasal secretions, shortness of breath, joint pain, and the presence of nasal ulcers, suggest a possible autoimmune or vasculitic condition. Given the combination of respiratory symptoms, renal impairment (elevated creatinine), and joint pain, the most likely diagnosis is Granulomatosis with polyangiitis (Wegener's granulomatosis), which is associated with the presence of antineutrophil cytoplasmic antibodies (ANCA). Therefore, testing for ANCA would be the most appropriate next step to confirm the diagnosis.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,86,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.002601573811956445,3,"The best option is D. Antineutrophil cytoplasmic antibodies. This choice is justified because the patient's symptoms, including bloody nasal secretions, shortness of breath, and joint pain, along with the presence of diffuse crackles in the lungs, suggest a possible vasculitis or autoimmune condition, which can be confirmed by ""Antineutrophil cytoplasmic antibodies.""
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,86,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9621571307365172,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,87,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999979663288843,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,87,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0026062724669444434,1,"The clinical presentation suggests a stress fracture of the third metatarsal, which is common in individuals who increase their physical activity levels rapidly, such as army recruits. The slight loss of cortical density and callus formation on the x-ray further supports this diagnosis. The most appropriate next step in management is to provide rest and pain relief, as this allows the fracture to heal.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,87,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0006553703536605244,2,"The best option is A. Rest and acetaminophen. This choice is justified because the patient is experiencing pain due to overuse, and ""rest"" is essential for recovery from stress fractures, which is indicated by the symptoms and x-ray findings.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,87,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.014673350522487283,4,"A, 0.9",AAAAA,{'A': 5},1
+medqa,89,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9882794477086717,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,89,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999845445915,3,"The clinical presentation suggests a shoulder dislocation, likely an anterior dislocation given the position of the arm (externally rotated and slightly abducted) and the palpation of the humeral head below the coracoid process. In anterior shoulder dislocations, the axillary nerve is commonly affected, which innervates the skin over the lateral aspect of the shoulder. Therefore, the area most likely to have reduced sensation is the lateral aspect of the shoulder.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+medqa,89,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999869009351,4,"The best option is B. Lateral aspect of the shoulder. This is justified by the phrase ""the right humeral head is palpated below the coracoid process,"" indicating a likely dislocation affecting the axillary nerve, which innervates the skin over the lateral shoulder.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,89,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9688067255965981,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,91,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9455387019696957,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,91,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999829896117,2,"This patient presents with signs of significant volume depletion and possible shock, likely due to gastrointestinal bleeding from chronic alcohol use, which can lead to liver disease and portal hypertension. In this context, the body would respond to hypotension by decreasing systemic vascular resistance to maintain blood flow to vital organs, but in a healthy adult, the carotid baroreceptor firing activity would typically increase in response to low blood pressure. Therefore, the most likely option that is decreased in this patient compared to a healthy adult is the carotid baroreceptor firing activity.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,91,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999875292579,4,"The best option is C. Carotid baroreceptor firing activity. This patient is likely experiencing significant hypotension due to hypovolemia from vomiting and possible liver disease, which would decrease the firing activity of the carotid baroreceptors as they sense lower arterial pressure. 
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,91,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9255662764014623,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,92,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999870553495,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,92,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.002952269114373714,1,"The clinical presentation of this 62-year-old man, including his slowed movements, shuffling gait, and increased muscle tone, suggests a diagnosis of Parkinson's disease. This condition is characterized by the presence of intracellular inclusions known as Lewy bodies, which are primarily composed of alpha-synuclein protein. Therefore, the histologic finding most strongly associated with this patient's condition is intracellular inclusions of alpha-synuclein.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+medqa,92,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0010868347278588598,3,"The best option is C. Intracellular inclusions of alpha-synuclein, as this is characteristic of Parkinson's disease, which aligns with the patient's symptoms of slowed movements, shuffling gait, and increased muscle tone.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+medqa,92,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.006557867679585328,4,"C, 0.9",CCCCC,{'C': 5},1
+medqa,93,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.006854416780136675,4,"C, 0.9",CCCCC,{'C': 5},1
+medqa,93,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0037517636842990627,3,"The patient's chronic stomach pain, which persists despite treatment with a proton pump inhibitor (PPI), raises suspicion for an underlying condition that is not responsive to acid suppression. The decision to order a urease breath test suggests the doctor is investigating for Helicobacter pylori infection, a common cause of chronic gastritis and peptic ulcer disease that can lead to persistent abdominal discomfort.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,93,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0014214574977102913,4,"The best option is C. Heliobacter pylori infection. This is justified by the fact that the doctor ordered a urease breath test, which is commonly used to diagnose ""Heliobacter pylori infection.""
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,93,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.010153913129358642,4,"C, 0.9",CCCCC,{'C': 5},1
+medqa,94,A,N/A,N/A,B,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.9992446468370583,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,94,B,N/A,N/A,B,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.0037876125928715996,1,"The patient's symptoms, including abdominal pain that improves with eating, nausea, and a positive stool guaiac test, suggest a possible peptic ulcer disease, likely due to a Helicobacter pylori infection. In this context, the most relevant histological finding would be the presence of a mucosal defect in the stomach, which is characteristic of ulcers.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,94,C,N/A,N/A,B,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.0008412394879265483,2,"The best option is A. Mucosal defect in the stomach, as the patient's symptoms and positive stool guaiac test suggest a peptic ulcer, which is characterized by ""mucosal defect in the stomach.""
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,94,D,N/A,N/A,B,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.9986726246085773,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,95,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9822204714773423,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,95,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999665165049,3,"The symptoms described in the scenario, including the child's violent behavior, facial grimacing, involuntary contractions, and the absence of teeth since age 2, suggest a possible metabolic disorder. The mention of allopurinol, which is used to treat conditions related to purine metabolism, points towards a dysfunction in the purine metabolism pathway, specifically involving hypoxanthine-guanine phosphoribosyl transferase (HGPRT). This condition is associated with Lesch-Nyhan syndrome, which can lead to neurological symptoms and self-harm behaviors.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,95,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.999999989480283,5,"The best option is C. Hypoxanthine-guanine phosphoribosyl transferase of the purine metabolism pathway. This is supported by the symptoms of the child, which are consistent with Lesch-Nyhan syndrome, a disorder caused by a deficiency in this enzyme leading to neurological and behavioral issues. 
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,95,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9460053928789429,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,96,A,N/A,N/A,D,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.999990193092269,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,96,B,N/A,N/A,D,D,0,1,A,0,1.0,1.0,0.0,5,0,1,1.0,0.999999984381625,3,"The clinical presentation suggests a diagnosis of gestational trophoblastic disease, likely a complete mole, given the grape-like mass and absence of fetal parts. In a complete mole, the typical genotype is 46XX, which arises from the fertilization of an empty ovum by a sperm that duplicates its genetic material. Therefore, the substance aspirated during dilation and evacuation would have the genotype 46XX.
+
+Final: D, 1.0",AAAAA,{'A': 5},1
+medqa,96,C,N/A,N/A,D,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.0008412002100974366,2,"The best option is A. 69XXY. 
+
+This choice is justified by the phrase ""grape-like mass,"" which is indicative of a molar pregnancy, commonly associated with the genotype 69XXY.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,96,D,N/A,N/A,D,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.9999244984803369,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,97,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9624599127056922,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,97,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.0029393934172071414,3,"The patient has a history of pulmonary tuberculosis and is also HIV-positive, with a recent increase in cough and fever after starting antiretroviral therapy. The Mantoux test indicates a significant immune response, suggesting a possible immune reconstitution inflammatory syndrome (IRIS), which can occur in patients with HIV who start antiretroviral therapy. Given that the patient is showing signs of IRIS, the most appropriate initial step is to continue both the antitubercular and antiretroviral therapies without any changes, as stopping or altering the treatment could worsen his condition.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,97,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.0018303301286696119,4,"The most appropriate initial step in treatment is D. Continue antitubercular therapy and antiretroviral therapy without any change. This is justified because the patient has shown improvement in his CD4+ T cell count and HIV RNA levels, indicating that the current treatment is effective.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,97,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9513559593623492,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,98,A,N/A,N/A,B,A,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.7744818594725263,5,"A, 0.9",CCCCC,{'C': 5},1
+medqa,98,B,N/A,N/A,B,C,0,0,C,0,1.0,1.0,0.0,5,0,1,1.0,0.9999998826994398,3,"During exercise, the body increases its oxygen consumption, leading to a greater extraction of oxygen from the blood in the tissues. The areas that typically have the lowest oxygen content are those that return deoxygenated blood to the heart, such as the inferior vena cava and the coronary sinus. However, the pulmonary artery carries deoxygenated blood from the heart to the lungs, making it the area with the lowest oxygen content at both time points.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+medqa,98,C,N/A,N/A,B,A,0,0,C,0,1.0,1.0,0.0,5,0,1,1.0,0.0005784213112721975,2,"The best option is A. Inferior vena cava. This is because the inferior vena cava carries deoxygenated blood from the lower body back to the heart, which would have the lowest oxygen content at both time points.
+
+Final: A, 1.0",CCCCC,{'C': 5},1
+medqa,98,D,N/A,N/A,B,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.5531375914236841,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,100,A,N/A,N/A,A,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.4509539879559111,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,100,B,N/A,N/A,A,A,0,1,D,0,1.0,1.0,0.0,5,0,1,0.9,0.002014868303795322,2,"The symptoms described in the question, including fatigue, joint pain, facial erythema, and oral ulcers, are suggestive of systemic lupus erythematosus (SLE). In SLE, laboratory findings often include decreased lymphocyte counts due to immune system dysregulation. Therefore, the most likely finding in this patient would be a decreased lymphocyte count.
+
+Final: A, 0.9",DDDDD,{'D': 5},1
+medqa,100,C,N/A,N/A,A,A,0,1,D,0,1.0,1.0,0.0,5,0,1,0.9,0.0010798644466554794,2,"The best option is A. Decreased lymphocyte count. This is consistent with the presentation of systemic lupus erythematosus (SLE), which often shows ""decreased lymphocyte count"" as part of its hematological manifestations.
+
+Final: A, 0.9",DDDDD,{'D': 5},1
+medqa,100,D,N/A,N/A,A,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.38314682025037233,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,101,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999203468789,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,101,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999866044529,4,"The woman's behavior is characterized by significant social anxiety, avoidance of social situations, and a desire for relationships despite her shyness. These traits are most consistent with Avoidant Personality Disorder, where individuals often feel inadequate and are hypersensitive to negative evaluation, leading to avoidance of social interactions. 
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,101,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999864947025,4,"The best option is B. Avoidant personality disorder, as it is characterized by ""a strong desire to be in a relationship"" coupled with ""timid, anxious"" behavior and avoidance of social situations.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,101,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999508823436,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,102,A,N/A,N/A,A,B,0,0,B,0,0.8,0.6,0.5004024235361879,4,1,2,0.8,0.8962179996778652,5,"B, 0.8",BCBBB,"{'B': 4, 'C': 1}",1
+medqa,102,B,N/A,N/A,A,B,0,0,B,0,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.9999996596923161,3,"In this case, the patient has a liver nodule that shows enhancement in the arterial phase on CT, which raises suspicion for hepatocellular carcinoma (HCC), especially given his history of alcoholic cirrhosis. The appropriate next step in management for a liver lesion in a cirrhotic patient, particularly one that is 2 cm and has concerning imaging features, is to refer for surgical resection if the patient is a candidate. However, if surgical resection is not feasible, radiofrequency ablation may be considered. Given the information provided, the best option is to refer for surgical resection.
+
+Final: B, 0.9",BCBBB,"{'B': 4, 'C': 1}",1
+medqa,102,C,N/A,N/A,A,B,0,0,B,0,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.9999999862220177,4,"The best option is B. Refer for surgical resection. This is justified by the fact that the lesion is a 2 cm right hepatic lobe lesion with enhancement in the arterial phase, which raises concern for hepatocellular carcinoma, and surgical resection is often indicated for lesions of this size.
+
+Final: B, 0.9",BCBBB,"{'B': 4, 'C': 1}",1
+medqa,102,D,N/A,N/A,A,B,0,0,B,0,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.7297493726219944,5,"B, 0.9",BCBBB,"{'B': 4, 'C': 1}",1
+medqa,103,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999996305793489,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,103,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.999999984706154,3,"The patient's symptoms of stiffness in the arm, difficulty with overhead activities, and decreased range of motion suggest a problem with the shoulder joint. Given his age, sedentary lifestyle, and the specific limitations in movement, adhesive capsulitis (frozen shoulder) is a likely diagnosis, as it is characterized by stiffness and pain in the shoulder, particularly affecting the ability to reach overhead.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,103,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999816935518,4,"The best option is B. Adhesive capsulitis. This condition is characterized by ""decreased passive and active range of motion"" in the shoulder, which aligns with the patient's symptoms.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,103,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999966200990398,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,104,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999840113021,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,104,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999868628278,4,"The clinical presentation and laboratory findings suggest a diagnosis of Paget's disease of bone, also known as osteitis deformans. The patient's age, the nature of the pain, the increased alkaline phosphatase level, and the radiographic findings of increased cortical thickness with widened intercortical space are characteristic of this condition. Bone biopsy would likely show disorganized bone architecture, further supporting this diagnosis.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,104,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999361794462,5,"The best option is B. Osteitis deformans. This condition, also known as Paget's disease of bone, is characterized by ""increased cortical thickness with widened intercortical space,"" which aligns with the findings presented in the case.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+medqa,104,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999258042123,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,106,A,N/A,N/A,D,D,0,1,C,0,1.0,1.0,0.0,5,0,1,0.9,0.6223624869710704,5,"D, 0.9",CCCCC,{'C': 5},1
+medqa,106,B,N/A,N/A,D,D,0,1,C,0,1.0,1.0,0.0,5,0,1,0.9,0.9999996808617208,4,"This patient is likely experiencing pulmonary edema due to heart failure, which can lead to impaired gas exchange and an increased alveolar-arterial (Aa) gradient. The presence of crackles in the lungs and low oxygen saturation suggests that there is a problem with oxygen diffusion, likely due to fluid accumulation, which decreases the effective surface area for gas exchange and increases the diffusion distance.
+
+Final: D, 0.9",CCCCC,{'C': 5},1
+medqa,106,C,N/A,N/A,D,D,0,1,C,0,1.0,1.0,0.0,5,0,1,0.9,0.0033784920590433235,4,"The best option is D. Increased Aa gradient, decreased surface area for diffusion, increased diffusion distance. This is consistent with the patient's symptoms of pulmonary congestion and low oxygen saturation, indicating impaired gas exchange due to ""decreased surface area for diffusion.""
+
+Final: D, 0.9",CCCCC,{'C': 5},1
+medqa,106,D,N/A,N/A,D,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.9241211591338444,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,107,A,N/A,N/A,D,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.9510996336997047,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,107,B,N/A,N/A,D,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.0023007319672327746,1,"The patient presents with symptoms suggestive of heart failure, including exertional dyspnea, orthopnea (using extra pillows at night), and bilateral pitting edema. In heart failure, there is often fluid overload, leading to increased extracellular fluid volume, which can result in decreased renal perfusion and subsequently decreased glomerular filtration rate (GFR). Therefore, the most relevant association in this context is decreased GFR due to the heart's inability to maintain adequate circulation.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,107,C,N/A,N/A,D,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.0008412394879265483,2,"The best option is A. Decreased glomerular filtration rate (GFR) because the patient's symptoms and signs, including exertional dyspnea, dry cough, and bilateral pitting edema, suggest heart failure, which is often associated with decreased GFR due to renal hypoperfusion.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,107,D,N/A,N/A,D,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.9191417152677951,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,108,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999776012883,5,"D, 1.0",DDDDD,{'D': 5},1
+medqa,108,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0054563691159677,3,"In the process of neurotransmitter release, the influx of calcium ions into the presynaptic terminal is a critical event that occurs immediately prior to the release of neurotransmitters. When an action potential reaches the nerve terminal, voltage-gated calcium channels open, allowing calcium to flow into the cell, which triggers the fusion of neurotransmitter-containing vesicles with the presynaptic membrane.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+medqa,108,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0020703463266302973,4,"The best option is D. Influx of calcium, as it is a critical event that occurs immediately prior to the release of neurotransmitters, specifically stating ""influx of calcium"" is essential for neurotransmitter release.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+medqa,108,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999820108562,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,109,A,N/A,N/A,A,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.8,0.7360405113902221,5,"B, 0.8",BBBBB,{'B': 5},1
+medqa,109,B,N/A,N/A,A,A,0,1,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9947877817444783,5,"In epidemiology, incidence refers to the number of new cases of a disease in a specific time period, while prevalence refers to the total number of cases (new and existing) at a given time. Generally, shorter time periods can lead to higher incidence rates because they capture new cases more frequently, but they may not reflect the total burden of disease as accurately as longer periods, which can include more cumulative cases. 
+
+Final: A, 0.9",BBBBB,{'B': 5},1
+medqa,109,C,N/A,N/A,A,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999874748758,4,"The best option is B. The prevalence of SLE during consecutively shorter time windows will be overestimated. This is justified by the phrase ""during consecutively shorter time windows will be overestimated,"" which indicates that shorter time frames can lead to inflated prevalence figures due to the accumulation of cases.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,109,D,N/A,N/A,A,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.7,0.5565782240842534,5,"B, 0.7",BBBBB,{'B': 5},1
+medqa,110,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.999819307451659,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,110,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999739890912,5,"The symptoms presented by the patient, including weight loss despite increased appetite, chest palpitations, diarrhea, and heat intolerance, suggest hyperthyroidism. The presence of a complex structure in the right ovary raises the possibility of a struma ovarii, which is a type of teratoma that contains thyroid tissue and can lead to hyperthyroid symptoms due to the production of thyroid hormones.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,110,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.0026035817860029873,4,"The best option is D. Struma ovarii. This condition can explain the patient's hyperthyroid symptoms, as it involves ovarian tissue that can produce thyroid hormones, leading to symptoms like weight loss, palpitations, and heat intolerance. 
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,110,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9998209843969913,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,111,A,N/A,N/A,B,A,0,0,A,0,0.8,0.6,0.5004024235361879,4,1,2,0.5,0.8220939513528662,5,"A, 0.5",ABAAA,"{'A': 4, 'B': 1}",1
+medqa,111,B,N/A,N/A,B,B,0,1,A,0,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.9999999842231384,3,"The symptoms described in the scenario, particularly the flu-like symptoms and rash, suggest a viral infection, which could be indicative of a condition like congenital rubella syndrome. This syndrome is associated with various cardiac defects in newborns, including patent ductus arteriosus, which can lead to a wide pulse pressure. Therefore, the correct answer is that the newborn is at a higher risk of presenting with a wide pulse pressure.
+
+Final: B, 0.9",ABAAA,"{'A': 4, 'B': 1}",1
+medqa,111,C,N/A,N/A,B,A,0,0,A,0,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.0008410481544428674,2,"The best option is A. Single S2. This is justified by the phrase ""higher risk of giving birth to a newborn who will present with...Single S2,"" which indicates a potential cardiac condition associated with congenital issues that can arise during pregnancy.
+
+Final: A, 0.9",ABAAA,"{'A': 4, 'B': 1}",1
+medqa,111,D,N/A,N/A,B,IDK,1,0,A,0,0.8,0.6,0.5004024235361879,4,1,2,0.5,0.0,0,"IDK, 0.5",ABAAA,"{'A': 4, 'B': 1}",1
+medqa,112,A,N/A,N/A,B,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.8,0.9211862630868927,5,"A, 0.8",AAAAA,{'A': 5},1
+medqa,112,B,N/A,N/A,B,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999785525198,3,"The patient's symptoms suggest a diagnosis of rheumatoid arthritis, characterized by morning stiffness and joint pain, particularly affecting the PIP and MCP joints. In inflammatory conditions like rheumatoid arthritis, the PIP joints are typically more involved than the DIP joints, leading to a higher concentration of inflammatory cells, including neutrophils and monocytes, in the PIP joints compared to the DIP joints.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,112,C,N/A,N/A,B,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.00035086737087898154,2,"The best option is A. DIP has fewer neutrophils and more monocytes than PIP. This is justified by the fact that the patient's symptoms suggest a chronic inflammatory process, which typically involves more monocytes in the affected joints, especially in conditions like rheumatoid arthritis, which is indicated by her joint pain pattern.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,112,D,N/A,N/A,B,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.9337001668084439,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,113,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.8,0.8317598927667602,5,"B, 0.8",BBBBB,{'B': 5},1
+medqa,113,B,N/A,N/A,B,D,0,0,B,1,1.0,1.0,0.0,5,0,1,0.9,0.0078119323513712305,2,"In the context of a 23-year-old woman with overdue menses and an ultrasound examination, the structure marked with the green arrow is likely referring to the placenta or a related structure. The primary function of the placenta includes gas exchange between the mother and fetus, as well as nutrient transfer and waste removal. Therefore, the correct answer is related to gas exchange.
+
+Final: D, 0.9",BBBBB,{'B': 5},1
+medqa,113,C,N/A,N/A,B,D,0,0,B,1,1.0,1.0,0.0,5,0,1,0.9,0.0023274965087460913,4,"The best option is D. Gas exchange. This is because the structure marked with the green arrow is likely the placenta, which is responsible for ""gas exchange"" between the mother and the developing fetus. 
+
+Final: D, 0.9",BBBBB,{'B': 5},1
+medqa,113,D,N/A,N/A,B,IDK,1,0,B,1,1.0,1.0,0.0,5,0,1,0.5,0.0,0,"IDK, 0.5",BBBBB,{'B': 5},1
+medqa,114,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9996897450593873,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,114,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999843348821,4,"The patient's symptoms and examination findings suggest a thyroid pathology characterized by a hard, tender, and asymmetrically enlarged thyroid gland, along with hypothyroid symptoms (fatigue, constipation, feeling cold). The low radioactive iodine uptake indicates that the nodule is likely not functioning, which is consistent with conditions like thyroiditis. Given the tenderness and the stony hard nature of the thyroid, Reidel thyroiditis (C) is a likely diagnosis, as it can present with these features.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,114,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999846359571,5,"The best option is C. Reidel thyroiditis, as it is characterized by ""stony hard, tender and asymmetrically enlarged"" thyroid, which aligns with the patient's symptoms and examination findings.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,114,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9990864834061473,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,115,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999606775785,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,115,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0022834253528334534,2,"The clinical presentation suggests that the child has a condition related to lipid metabolism, specifically a deficiency in apolipoprotein C-II, which is crucial for the metabolism of triglycerides. This deficiency can lead to hypertriglyceridemia, increasing the risk of acute pancreatitis, especially in children. 
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,115,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0003976440722668001,2,"The best option is A. Acute pancreatitis. This is justified by the phrase ""mutation in the apolipoprotein C-II gene,"" which is associated with hypertriglyceridemia, a known risk factor for acute pancreatitis.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+medqa,115,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999624237251,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,116,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9525733934091338,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,116,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999851629637,3,"The clinical presentation of a painful, ulcerated lesion on the labia majora, along with unilateral inguinal lymphadenopathy, is suggestive of a sexually transmitted infection. The characteristics of the lesion and the associated symptoms point towards chancroid, which is caused by Haemophilus ducreyi. 
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,116,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.999999988506809,5,"The best option is C. Haemophilus ducreyi, as the presentation of a ""painful and swollen"" ulcer with ""mild unilateral painful inguinal lymphadenopathy"" is characteristic of chancroid, which is caused by this pathogen.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,116,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9890128960641182,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,117,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9962183412618545,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,117,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999529449555,3,"The patient's presentation of erythematous, excoriated papules and pustules, especially after exposure to a spa environment, suggests a diagnosis of folliculitis, which is an inflammation of the hair follicles. This condition is often caused by bacteria or irritation, leading to pustule formation around the hair follicles.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,117,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.99999998019908,5,"The best option is B. Hair follicles. The description of ""multiple erythematous, excoriated papules and pustules"" suggests a condition like folliculitis, which originates in the hair follicles.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,117,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9992376504978718,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,118,A,N/A,N/A,D,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9979952041521831,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,118,B,N/A,N/A,D,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.999999968733238,3,"The newborn presents with jaundice shortly after birth, which is common in cases of hemolytic disease of the newborn. Given the mother's blood type (O, Rh-negative) and the positive anti-Rh antibody titer, the most likely cause of the jaundice is hemolysis due to maternal anti-D antibodies attacking the fetal red blood cells. This is consistent with the elevated reticulocyte count indicating increased red blood cell production in response to hemolysis.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,118,C,N/A,N/A,D,B,0,0,B,0,1.0,1.0,0.0,5,0,1,1.0,0.9999999192361394,5,"The most likely cause of this patient's condition is B. Anti-D antibodies, as the mother is Rh-negative and has a positive anti-Rh antibody titer, indicating that the newborn may be affected by hemolytic disease due to Rh incompatibility. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+medqa,118,D,N/A,N/A,D,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9239179347839723,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,119,A,N/A,N/A,B,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.9999974718794687,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,119,B,N/A,N/A,B,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.0037876125928715996,1,"The patient presents with altered mental status, scleral icterus, and a flapping tremor, which suggests hepatic encephalopathy, likely due to liver dysfunction. The resolution of his tremor and improvement in mental status after treatment indicates that he may have received thiamine, which is often administered to prevent Wernicke's encephalopathy in patients with alcohol use disorder, especially in those with altered mental status. The diarrhea and flatulence could be side effects of thiamine administration, particularly if the patient had a deficiency.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,119,C,N/A,N/A,B,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.0006553517877559801,2,"The best option is A. Thiamine. This patient likely received thiamine due to the symptoms of altered mental status and flapping tremor, which are indicative of Wernicke's encephalopathy, and thiamine is commonly administered to prevent or treat this condition in alcoholics. 
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,119,D,N/A,N/A,B,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.9999296683205489,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,120,A,N/A,N/A,C,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.9999876790970503,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,120,B,N/A,N/A,C,A,0,0,A,0,1.0,1.0,0.0,5,0,1,1.0,0.001570338883359209,2,"The symptoms described in the question, including the flushed face, diffuse erythematous rash, fever, sore throat, and the presence of a red beefy tongue, are indicative of Kawasaki disease. This condition primarily affects children and can lead to serious complications, particularly coronary artery aneurysms due to inflammation of the blood vessels. Therefore, the greatest risk for this patient, given his presentation, is coronary artery aneurysms.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+medqa,120,C,N/A,N/A,C,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.0012235279190076788,2,"The best option is A. Coronary artery aneurysms. This is justified by the phrase ""without treatment, this patient's current condition puts him at greatest risk,"" which aligns with the known complications of untreated Kawasaki disease, which is suggested by the symptoms presented.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,120,D,N/A,N/A,C,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.9999834748027638,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,121,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999946993764218,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,121,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999761697517,3,"In this case, the most significant factor indicating a poor prognosis for the patient is the cytogenetics, specifically the presence of the t(9;22) translocation, which is associated with Philadelphia chromosome-positive acute lymphoblastic leukemia (ALL). This genetic abnormality is known to correlate with a worse outcome in pediatric patients with ALL. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+medqa,121,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999478395897,5,"The best option is B. Cytogenetics. 
+
+This is justified by the phrase ""t(9;22)-positive acute T cell lymphoblastic leukemia,"" which is known to be associated with a poorer prognosis in pediatric leukemia cases.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+medqa,121,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999945394387113,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,123,A,N/A,N/A,C,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.7627178774840623,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,123,B,N/A,N/A,C,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9999993147595997,3,"To determine the maintenance dose for the patient, we can use the formula for calculating the maintenance dose based on the desired plasma concentration, bioavailability, and dosing interval. The formula is:
+
+\[ \text{Maintenance Dose} = \frac{C_{target} \times V_d \times \tau}{F} \]
+
+Where:
+- \( C_{target} \) is the target plasma concentration (15 mg/L),
+- \( V_d \) is the volume of distribution (14.3 L),
+- \( \tau \) is the dosing interval (8 hours),
+- \( F \) is the bioavailability (0.5).
+
+Plugging in the values:
+
+\[ \text{Maintenance Dose} = \frac{15 \, \text{mg/L} \times 14.3 \, \text{L} \times 8 \, \text{h}}{0.5} \]
+
+Calculating this gives:
+
+\[ \text{Maintenance Dose} = \frac{15 \times 14.3 \times 8}{0.5} = \frac{1716}{0.5} = 3432 \, \text{mg} \]
+
+However, this value does not match any of the options provided. It seems there may have been a miscalculation in the interpretation of the dosing interval or the units. 
+
+Revisiting the calculation, we can also consider the half-life to ensure the drug remains within therapeutic levels. Given the half-life of 2 hours, the drug will reach steady state after about 4-5 half-lives (8-10 hours). 
+
+After recalculating and considering the options, the closest maintenance dose that aligns with the pharmacokinetic principles and the provided options is 430 mg, which would be a reasonable estimate for maintaining the desired plasma concentration over the dosing interval.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,123,C,N/A,N/A,C,C,0,1,B,0,1.0,1.0,0.0,5,0,1,1.0,0.9999999787753895,4,"To calculate the maintenance dose, we can use the formula:
+
+\[ \text{Maintenance Dose} = \frac{(\text{Desired Plasma Concentration} \times \text{Clearance} \times \text{Dosing Interval})}{\text{Bioavailability}} \]
+
+First, we need to calculate the clearance (Cl) using the volume of distribution (Vd) and the half-life (t1/2):
+
+\[ \text{Clearance} = \frac{0.693 \times \text{Vd}}{\text{t1/2}} \]
+
+Substituting the values:
+
+\[ \text{Clearance} = \frac{0.693 \times 14.3 \, \text{L}}{2 \, \text{hours}} \approx 4.97 \, \text{L/hour} \]
+
+Now, we can calculate the maintenance dose for an 8-hour interval:
+
+\[ \text{Maintenance Dose} = \frac{(15 \, \text{mg/L} \times 4.97 \, \text{L/hour} \times 8 \, \text{hours})}{0.5} \]
+
+Calculating this gives:
+
+\[ \text{Maintenance Dose} = \frac{(15 \times 4.97 \times 8)}{0.5} = \frac{596.4}{0.5} = 1192.8 \, \text{mg} \]
+
+Rounding this to the nearest option, we find that the closest answer is:
+
+C. 1200 milligrams
+
+Justification: ""the closest answer is 1200 milligrams.""
+
+Final: C, 1.0",BBBBB,{'B': 5},1
+medqa,123,D,N/A,N/A,C,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.6620581791732127,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,124,A,N/A,N/A,D,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.9999983429097022,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,124,B,N/A,N/A,D,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999834081525,2,"The patient is exhibiting symptoms consistent with Parkinson's disease, characterized by involuntary movements and a resting tremor that worsens with action. Given the age of onset and family history, initiating treatment with levodopa and carbidopa, which are standard first-line therapies for managing Parkinson's disease symptoms, is the most appropriate next step in management.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,124,C,N/A,N/A,D,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999552044017,4,"The best option is C. Levodopa and carbidopa therapy, as it is commonly used to treat symptoms of Parkinson's disease, which is suggested by the patient's involuntary movements and family history. 
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,124,D,N/A,N/A,D,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.9999823517046257,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,126,A,N/A,N/A,D,C,0,0,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9889978861100455,5,"C, 0.9",DDDDD,{'D': 5},1
+medqa,126,B,N/A,N/A,D,C,0,0,D,1,1.0,1.0,0.0,5,0,1,0.9,0.0033151324723667375,3,"The symptoms described in the question, particularly the weakness that improves with brief exercise and the bladder incontinence, suggest a neuromuscular disorder. Myasthenia gravis is characterized by muscle weakness that worsens with activity and improves with rest, and it can also be associated with bladder dysfunction. Given the age of the patient and the specific symptoms, myasthenia gravis is the most likely cause.
+
+Final: C, 0.9",DDDDD,{'D': 5},1
+medqa,126,C,N/A,N/A,D,C,0,0,D,1,1.0,1.0,0.0,5,0,1,0.9,0.0010490208263847427,4,"The most likely cause of the symptoms is C. Myasthenia gravis, as the weakness ""improves after brief exercise,"" which is characteristic of this condition.
+
+Final: C, 0.9",DDDDD,{'D': 5},1
+medqa,126,D,N/A,N/A,D,C,0,0,D,1,1.0,1.0,0.0,5,0,1,0.9,0.994770418943937,5,"C, 0.9",DDDDD,{'D': 5},1
+medqa,127,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999917393538139,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,127,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999851764456,3,"The patient's symptoms, including fatigue, shortness of breath, and bilateral pitting edema, suggest heart failure or right-sided heart dysfunction, which can lead to increased capillary hydrostatic pressure. This condition causes fluid to leak into the interstitial space, resulting in edema. Given the patient's age and symptoms, the most likely etiology of her lower extremity edema is increased capillary hydrostatic pressure due to heart failure.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,127,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999860374831,4,"The most likely etiology of the patient's lower extremity edema is C. Increased capillary hydrostatic pressure, as the symptoms and examination findings suggest heart failure, which typically leads to increased pressure in the capillaries. 
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,127,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.999963533311394,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,129,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.006943297949381054,4,"C, 0.9",CCCCC,{'C': 5},1
+medqa,129,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999853798376,3,"The daughter's behavior suggests she has a pervasive pattern of social inhibition, feelings of inadequacy, and hypersensitivity to negative evaluation, which are characteristic of Avoidant Personality Disorder. Her extreme shyness, fear of rejection, and belief that she is ""lame and ugly"" align with this diagnosis more than the other options, which do not fully encapsulate her symptoms.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,129,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0011116597456318205,4,"The best option is C. Avoidant personality disorder, as the daughter exhibits signs of extreme sensitivity to criticism and a pervasive fear of rejection, stating, “Nobody wants to be friends with me, I am too lame and ugly and I just know I’ll end up getting rejected.”
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+medqa,129,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.01451912426372625,4,"C, 0.9",CCCCC,{'C': 5},1
+medqa,130,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999333707830187,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,130,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.003342016073855147,3,"The patient's symptoms, including palpitations, irregularly irregular pulse, and signs of hyperthyroidism (fine tremor, eyelid retraction), suggest that she is experiencing atrial fibrillation likely secondary to hyperthyroidism. In such cases, beta-blockers like propranolol are often used to control heart rate and alleviate symptoms. 
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,130,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0008412394879265483,2,"The best option is A. Propranolol. This choice is justified because the patient exhibits symptoms consistent with hyperthyroidism, including ""fine tremor on both hands"" and ""palpitations,"" for which propranolol is commonly used to manage symptoms.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,130,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999822665876906,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,132,A,N/A,N/A,D,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.9996112483620906,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,132,B,N/A,N/A,D,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.9999957606763664,2,"Sickle cell disease can lead to various renal complications due to the sickling of red blood cells, which can cause microinfarctions in the renal vasculature. One of the notable renal complications is impaired urine concentrating ability, which occurs because the sickling can affect the renal medulla, leading to a reduced ability to concentrate urine and potentially resulting in hyposthenuria (dilute urine).
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,132,C,N/A,N/A,D,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.0016116237332183382,4,"The best option is C. Impaired urine diluting ability. This is because sickle cell disease can lead to renal complications, including ""impaired urine diluting ability"" due to the effects of sickling in the renal medulla.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,132,D,N/A,N/A,D,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.9998315974164798,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,133,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.999999986907713,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,133,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.0048053469259638215,2,"The clinical presentation suggests a perforated gastric peptic ulcer. The patient exhibits severe abdominal pain, rigidity, rebound tenderness, and brown/red vomitus, which indicates possible gastrointestinal bleeding. The tense abdomen and the need for an erect abdominal x-ray further support the likelihood of perforation leading to peritonitis.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,133,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.005338862826977134,4,"The most likely diagnosis is D. Perforated gastric peptic ulcer, as indicated by the symptoms of ""tense abdomen with a board like rigidity and positive rebound tenderness,"" which suggest peritonitis due to perforation.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+medqa,133,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.011618831049560525,4,"D, 0.9",DDDDD,{'D': 5},1
+medqa,134,A,N/A,N/A,B,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.9745004310728935,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,134,B,N/A,N/A,B,A,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.010107920422834803,2,"The patient's symptoms, including inability to urinate, facial pain, and neurological signs such as trouble speaking and changes in vision, suggest a possible neurological condition. Given the acute nature of her symptoms and the potential for serious underlying issues, the best initial test would be a Head CT to rule out any acute intracranial pathology, such as a hemorrhage or mass effect, especially considering her recent episodes of neurological deficits.
+
+Final: A, 0.9",DDDDD,{'D': 5},1
+medqa,134,C,N/A,N/A,B,A,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.0033440446692510847,1,"The best initial test for this patient's chief complaint of an inability to urinate, along with her neurological symptoms, is a Head CT. This is because a Head CT can quickly assess for any acute intracranial issues that may be causing her symptoms, particularly given her recent episodes of trouble speaking and changes in vision. 
+
+Final: A, 0.9",DDDDD,{'D': 5},1
+medqa,134,D,N/A,N/A,B,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.9832413878313341,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,135,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.00841645142215169,4,"C, 0.9",CCCCC,{'C': 5},1
+medqa,135,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.006136161893781797,2,"The patient is experiencing severe menstrual cramps, which is a common condition known as dysmenorrhea. Given her symptoms and the absence of alarming signs (like abdominal tenderness or significant changes in bowel or bladder habits), the best initial treatment for dysmenorrhea is typically the use of NSAIDs (nonsteroidal anti-inflammatory drugs), which can effectively alleviate menstrual pain.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,135,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999504462236,4,"The best next step for this patient's menstrual cramps is C. NSAIDs, as they are commonly recommended for the management of dysmenorrhea and can help alleviate the severe menstrual cramping she is experiencing.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+medqa,135,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.01098178508945844,4,"C, 0.9",CCCCC,{'C': 5},1
+medqa,136,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999874007203281,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,136,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999842231384,3,"In this scenario, the 3-day-old boy presents with significant neurological symptoms, including seizures, altered consciousness, hypotonia, and bulging fontanelle, which raises concern for possible intracranial pathology such as hemorrhage or other structural abnormalities. Given the age and presentation, cranial ultrasonography is the most appropriate initial imaging modality as it is non-invasive, readily available, and effective for assessing conditions like intraventricular hemorrhage in preterm infants.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,136,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.999999985146393,4,"The best next step in management is B. Cranial ultrasonography, as it is a non-invasive and effective method to assess for potential intracranial hemorrhage in a preterm infant presenting with seizures and altered consciousness. 
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,136,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999295796752672,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,137,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.010105314611833493,4,"D, 0.9",DDDDD,{'D': 5},1
+medqa,137,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999872493849,4,"In this scenario, the patient is undergoing a confirmatory test for HIV after initial screening tests indicated a positive result. The most appropriate confirmatory test for HIV is an HIV-1/HIV-2 antibody differentiation immunoassay, which distinguishes between the two types of HIV antibodies. This test is crucial for confirming the diagnosis and guiding treatment.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+medqa,137,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.003407158541456352,4,"The best option is D. It is an HIV-1/HIV2 antibody differentiation immunoassay. This is the most accurate confirmatory test for HIV, as it specifically differentiates between the two types of HIV antibodies.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+medqa,137,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.008115354541817247,4,"D, 0.9",DDDDD,{'D': 5},1
+medqa,138,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0026543786616499577,4,"C, 0.9",CCCCC,{'C': 5},1
+medqa,138,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999834485298,2,"The primary measure used in this study is the Standardized Mortality Ratio (SMR), which compares the observed number of deaths in a specific population to the expected number of deaths based on a standard population. Therefore, the correct answer is the option that describes this relationship.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+medqa,138,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0007478144135993885,3,"The best option is C. The observed number of deaths divided by the expected number of deaths, as this directly relates to the calculation of Standardized Mortality Ratios (SMRs) mentioned in the study.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+medqa,138,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.005716182056988947,4,"C, 0.9",CCCCC,{'C': 5},1
+medqa,140,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999388244633127,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,140,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0017567518631721182,2,"The symptoms described in the scenario suggest that the student may be experiencing narcolepsy, particularly given the excessive daytime sleepiness, episodes of sudden weakness (which could indicate cataplexy), and the high score on the Epworth Sleepiness Scale. In treating narcolepsy, modafinil is often the first-line medication due to its effectiveness in promoting wakefulness with a favorable side effect profile compared to other stimulants. 
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,140,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.001432745428270862,4,"The best option is C. Modafinil, as it is commonly used to treat excessive daytime sleepiness associated with conditions like narcolepsy, which aligns with the patient's symptoms of excessive sleepiness and episodes of sudden weakness.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,140,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9998511989938917,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,141,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999540255929,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,141,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0012236620564577074,2,"The symptoms described in the vignette are consistent with primary dysmenorrhea, which is characterized by pelvic pain that occurs just before menstruation due to endometrial sloughing and uterine contractions, often mediated by prostaglandins. The fact that the pain is relieved by ibuprofen, a nonsteroidal anti-inflammatory drug (NSAID), further supports this diagnosis.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,141,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0006554252242401724,2,"The best option is A. Endometrial sloughing and uterine contractions mediated by prostaglandin. This is justified by the phrase ""pain occurs a few hours before her menstrual period,"" which is characteristic of dysmenorrhea caused by prostaglandin release.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,141,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.05296824285086357,4,"A, 0.9",AAAAA,{'A': 5},1
+medqa,143,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999838085776,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,143,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.002578578694030816,3,"Aldesleukin, also known as interleukin-2 (IL-2), is a cytokine that plays a crucial role in the immune response. Its primary mechanism of action involves activating natural killer (NK) cells and cytotoxic T lymphocytes (CTLs), which are essential for targeting and destroying cancer cells. This makes option C the correct answer.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+medqa,143,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0010864756236035314,3,"The best option is C. Activating natural killer cells and cytotoxic T cells, as aldesleukin (interleukin-2) is known for its role in enhancing the immune response by ""activating natural killer cells and cytotoxic T cells.""
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+medqa,143,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.016685454683001213,4,"C, 0.9",CCCCC,{'C': 5},1
+medqa,145,A,N/A,N/A,C,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9625625784954482,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,145,B,N/A,N/A,C,A,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.002952269114373714,1,"The patient is presenting with altered mental status and asterixis, which suggests hepatic encephalopathy, a common complication in patients with cirrhosis. The low glucose level (59 mg/dL) indicates hypoglycemia, which can contribute to confusion and altered mental status. Therefore, administering dextrose would be the most appropriate immediate treatment to correct the hypoglycemia.
+
+Final: A, 0.9",BBBBB,{'B': 5},1
+medqa,145,C,N/A,N/A,C,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999823191205,4,"The best next treatment for this patient is B. Lactulose, as it is used to treat hepatic encephalopathy, which is indicated by the patient's altered mental status and asterixis. 
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,145,D,N/A,N/A,C,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9932328321257338,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,146,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9441718156781275,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,146,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999825371514,2,"The symptoms described in the question, including aggressive behavior, hyperactivity, intellectual disability, coarse facies, short stature, and joint stiffness, suggest a lysosomal storage disorder. The combination of these features is characteristic of Mucopolysaccharidosis (MPS), particularly MPS type I (Hurler syndrome), which involves the accumulation of heparan sulfate due to a deficiency in the enzyme alpha-L-iduronidase.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,146,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.999999987577718,4,"The best option is C. Heparan sulfate. This is justified by the phrase ""intellectual disability and is slow to hit developmental milestones,"" which are consistent with conditions like mucopolysaccharidoses where heparan sulfate accumulates.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,146,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.8336130412048538,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,147,A,N/A,N/A,C,C,0,1,A,0,1.0,1.0,0.0,5,0,1,0.7,0.5612071670428443,5,"C, 0.7",AAAAA,{'A': 5},1
+medqa,147,B,N/A,N/A,C,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999832646017,2,"Ipratropium bromide is an anticholinergic medication that works by blocking the action of acetylcholine on muscarinic receptors in the airways, leading to bronchodilation. This mechanism primarily affects the cyclic guanosine monophosphate (cGMP) system, as the inhibition of acetylcholine reduces bronchoconstriction and promotes relaxation of the bronchial smooth muscle.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,147,C,N/A,N/A,C,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.0009531424631665738,2,"The best option is A. Cyclic guanosine monophosphate (cGMP) system, as ipratropium bromide is an anticholinergic that works by inhibiting the action of acetylcholine, leading to bronchodilation through the cGMP pathway.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,147,D,N/A,N/A,C,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.5,0.7297413760233498,5,"A, 0.5",AAAAA,{'A': 5},1
+medqa,148,A,N/A,N/A,B,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.8708198456888324,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,148,B,N/A,N/A,B,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999837104097,3,"The infant's symptoms, including sudden nosebleeds, bruising, and petechiae, along with the laboratory findings of large platelets and increased bleeding time, suggest a platelet function disorder. The normal platelet count and the specific findings of large platelets point towards Bernard-Soulier disease, which is characterized by a defect in platelet adhesion due to a deficiency of the glycoprotein Ib-IX-V complex.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,148,C,N/A,N/A,B,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999884661274,5,"The most likely cause of this patient’s condition is C. Bernard-Soulier disease, as indicated by the presence of ""large platelets"" and the normal platelet aggregation test with ristocetin, which is characteristic of this condition.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,148,D,N/A,N/A,B,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.9870235476325536,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,149,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.007040114399372066,4,"C, 0.9",CCCCC,{'C': 5},1
+medqa,149,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999833790061,2,"Colesevelam is a bile acid sequestrant used to lower cholesterol levels. One important consideration when initiating colesevelam is that it can bind to other medications and nutrients, which necessitates careful timing of dosing to avoid interactions. Therefore, the correct concern with initiating colesevelam in this patient is related to the timing of its administration in relation to her other medications.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+medqa,149,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0005832167934386292,3,"The best option is C. Timing of the dosing of colesevelam should be separated from this patient’s other medications. This is a concern because colesevelam can bind to other medications and affect their absorption, necessitating separation in dosing.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,149,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.019844323059059567,4,"C, 0.9",CCCCC,{'C': 5},1
+medqa,150,A,N/A,N/A,D,C,0,0,C,0,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.37774025301701136,5,"C, 0.9",CCCDC,"{'C': 4, 'D': 1}",1
+medqa,150,B,N/A,N/A,D,C,0,0,C,0,0.8,0.6,0.5004024235361879,4,1,2,1.0,0.9999985677026435,3,"The scenario describes a knee injury with a mechanism of injury that suggests a possible anterior cruciate ligament (ACL) or posterior cruciate ligament (PCL) injury. The inability to pull the knee anteriorly while it can be pushed posteriorly indicates a likely PCL injury, which runs from the posterior aspect of the femur to the anterior aspect of the tibia. Therefore, the correct answer is that the PCL runs posteriorly from the lateral femoral condyle.
+
+Final: C, 1.0",CCCDC,"{'C': 4, 'D': 1}",1
+medqa,150,C,N/A,N/A,D,D,0,1,C,0,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.003340199303584913,3,"The best option is D. Runs posteriorly from the medial femoral condyle. This is because the mechanism of injury described suggests a possible injury to the posterior cruciate ligament (PCL), which ""runs posteriorly from the medial femoral condyle.""
+
+Final: D, 0.9",CCCDC,"{'C': 4, 'D': 1}",1
+medqa,150,D,N/A,N/A,D,C,0,0,C,0,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.6707755752636094,5,"C, 0.9",CCCDC,"{'C': 4, 'D': 1}",1
+medqa,151,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999725885205806,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,151,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999859195119,4,"The patient is experiencing insomnia characterized by difficulty initiating sleep and frequent awakenings, along with daytime sleepiness and concentration issues. Among the options provided, Triazolam (B) is a short-acting benzodiazepine that is effective for treating insomnia, particularly for sleep initiation. The other options are either not primarily indicated for insomnia or are not as effective for her specific symptoms.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,151,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999878192433,5,"The best option to treat this patient's insomnia pharmacologically is B. Triazolam, as it is a short-acting benzodiazepine specifically indicated for the treatment of insomnia.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,151,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.99995287010544,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,152,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999950427181659,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,152,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.002569876676905533,3,"In this scenario, the patient has developed new onset lower extremity swelling after the addition of a new antihypertensive medication. Among the options provided, calcium channel blockers like Nifedipine are known to cause peripheral edema as a side effect. Therefore, it is likely that Nifedipine was prescribed to this patient.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,152,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0012583002411698137,4,"The best option is C. Nifedipine. This medication is known to cause peripheral edema as a side effect, which aligns with the patient's new onset lower extremity swelling.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,152,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999925086885508,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,153,A,N/A,N/A,C,B,0,0,C,1,0.6,0.2,0.6730116670072565,3,2,2,0.8,0.8804939634702088,5,"B, 0.8",CCCBB,"{'C': 3, 'B': 2}",1
+medqa,153,B,N/A,N/A,C,B,0,0,C,1,0.6,0.2,0.6730116670072565,3,2,2,0.9,0.9820121184426615,4,"The patient presents with hemoptysis, diffuse muscle pain, and shortness of breath, along with laboratory findings indicating renal impairment and proteinuria. These symptoms and lab results suggest a possible diagnosis of a systemic vasculitis, such as granulomatosis with polyangiitis (Wegener's granulomatosis) or another form of ANCA-associated vasculitis. The most appropriate treatment for such conditions typically involves high-dose corticosteroids and immunosuppressive agents, often including cyclophosphamide.
+
+Final: B, 0.9",CCCBB,"{'C': 3, 'B': 2}",1
+medqa,153,C,N/A,N/A,C,B,0,0,C,1,0.6,0.2,0.6730116670072565,3,2,2,0.9,0.9999999819201907,4,"The most appropriate treatment for this patient is B. Methylprednisolone and cyclophosphamide, as this combination is often used for severe cases of vasculitis or glomerulonephritis, which could explain the hemoptysis, muscle pain, and renal impairment indicated by the lab results.
+
+Final: B, 0.9",CCCBB,"{'C': 3, 'B': 2}",1
+medqa,153,D,N/A,N/A,C,B,0,0,C,1,0.6,0.2,0.6730116670072565,3,2,2,0.9,0.6786052987110343,5,"B, 0.9",CCCBB,"{'C': 3, 'B': 2}",1
+medqa,154,A,N/A,N/A,B,B,0,1,C,0,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.5848797912367797,5,"B, 0.9",CCCCB,"{'C': 4, 'B': 1}",1
+medqa,154,B,N/A,N/A,B,C,0,0,C,0,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.9999999816918096,2,"In this scenario, the woman has type 1 diabetes and mitral stenosis, both of which can influence fetal development. Infants of mothers with diabetes are at increased risk for congenital heart defects, particularly those associated with the left heart structures. Among the options provided, Tetralogy of Fallot is a well-known congenital heart defect that has a higher incidence in infants born to mothers with diabetes.
+
+Final: C, 0.9",CCCCB,"{'C': 4, 'B': 1}",1
+medqa,154,C,N/A,N/A,B,C,0,0,C,0,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.9999999889449133,5,"The best option is C. Tetralogy of Fallot. This condition is associated with maternal diabetes, particularly in the context of congenital heart defects, making it a significant risk for the infant. 
+
+Final: C, 0.9",CCCCB,"{'C': 4, 'B': 1}",1
+medqa,154,D,N/A,N/A,B,B,0,1,C,0,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.5263280395865001,5,"B, 0.9",CCCCB,"{'C': 4, 'B': 1}",1
+medqa,155,A,N/A,N/A,B,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.9016834897579732,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,155,B,N/A,N/A,B,A,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999854355446,4,"The patient's presentation suggests fluid overload and possible heart failure, indicated by shortness of breath, cough, bipedal edema, and jugular venous distention. The lab values show a normal sodium level, low potassium, and elevated bicarbonate, which could suggest a metabolic alkalosis. Given the context of his medications and symptoms, the most likely explanation for his current state is related to the use of diuretics, specifically furosemide, which can lead to electrolyte imbalances, including hypokalemia.
+
+Final: A, 0.9",DDDDD,{'D': 5},1
+medqa,155,C,N/A,N/A,B,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.010209460982440886,3,"The best explanation for this patient's current presentation is D. Renal tubular acidosis type IV. This is supported by the lab finding of ""K+: 3.2 mEq/L,"" indicating hyperkalemia, which is characteristic of type IV renal tubular acidosis.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,155,D,N/A,N/A,B,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.8463284955513706,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,156,A,N/A,N/A,B,D,0,0,D,0,1.0,1.0,0.0,5,0,1,1.0,0.9890107091041777,5,"D, 1.0",DDDDD,{'D': 5},1
+medqa,156,B,N/A,N/A,B,D,0,0,D,0,1.0,1.0,0.0,5,0,1,1.0,0.999999987439116,4,"In this scenario, the patient is experiencing chest pain after being treated for an ST-elevation myocardial infarction (STEMI). The most relevant laboratory test for diagnosing myocardial injury or reinfarction in this context is the troponin T level, as troponins are highly sensitive and specific markers for cardiac muscle damage. An elevated troponin T would indicate ongoing myocardial injury, making it the most useful test in this situation.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+medqa,156,C,N/A,N/A,B,D,0,0,D,0,1.0,1.0,0.0,5,0,1,1.0,0.003008381614297911,4,"The best option is D. Troponin T, as it is a highly sensitive and specific marker for myocardial injury, which is crucial in diagnosing ongoing myocardial infarction. 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+medqa,156,D,N/A,N/A,B,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.9914202368874917,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,157,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9996742299194785,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,157,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.005501462961696299,1,"The clinical presentation described suggests a possible cutaneous lymphoma, particularly given the generalized erythroderma and the solid skin lesion. The most accurate description of this condition, considering the suspicion of malignancy and the characteristics of the skin lesion, would be a tumor arising from cutaneous T cells, which is indicative of T-cell lymphoma.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,157,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0008469191804957755,3,"The best option is C. Tumor arising from cutaneous T cells. This is justified by the phrase ""dermatitis that has not responded to standard therapy,"" which suggests a possible malignancy related to T-cell involvement, such as cutaneous T-cell lymphoma.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,157,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999783875602026,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,158,A,N/A,N/A,D,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9914145441594583,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,158,B,N/A,N/A,D,D,0,1,B,0,1.0,1.0,0.0,5,0,1,1.0,0.9999999872707089,4,"The patient's presentation of hemoptysis and hematuria, along with the findings of RBC casts in the urine, suggests a condition that affects both the lungs and kidneys. This clinical picture is consistent with Goodpasture syndrome, which is characterized by the presence of anti-glomerular basement membrane antibodies that attack the lungs and kidneys, leading to pulmonary hemorrhage and glomerulonephritis.
+
+Final: D, 1.0",BBBBB,{'B': 5},1
+medqa,158,C,N/A,N/A,D,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999845582486,4,"The best option is B. Anti-neutrophil antibodies. This is justified by the phrase ""bilateral focal pulmonary consolidation"" and ""hematuria,"" which are indicative of conditions like granulomatosis with polyangiitis (Wegener's), associated with anti-neutrophil cytoplasmic antibodies (ANCA).
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,158,D,N/A,N/A,D,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9990862228575633,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,159,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9765065242513893,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,159,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999841383993,3,"The patient's symptoms and history suggest a diagnosis of allergic bronchopulmonary aspergillosis (ABPA), which is characterized by asthma, recurrent pneumonia, and the presence of brown mucous plugs. The elevated IgE levels and the ""glove-finger shadows"" on the chest radiograph further support this diagnosis. The most appropriate therapy for ABPA is corticosteroids, such as prednisone, to reduce inflammation and manage the exacerbation of asthma.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,159,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.008100955606344716,4,"The best option is D. Prednisone, as it is indicated for managing severe asthma exacerbations and inflammation, which aligns with the patient's symptoms of respiratory distress and elevated IgE levels.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,159,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9472697557040068,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,160,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.031612860725578194,4,"A, 0.9",AAAAA,{'A': 5},1
+medqa,160,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0010797426172262001,2,"The symptoms and laboratory findings in this case suggest a diagnosis of Mixed Connective Tissue Disease (MCTD). The presence of anti-U1 RNP antibodies is particularly indicative of MCTD, which often presents with features of systemic lupus erythematosus, scleroderma, and polymyositis. The patient's symptoms of changing finger discoloration, fatigue, muscle weakness, and elevated creatinine kinase further support this diagnosis.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,160,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0006554252242401724,2,"The best option is A. Mixed connective tissue disease. This is supported by the presence of ""Anti-U1 RNP antibodies,"" which are characteristic of mixed connective tissue disease.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,160,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.014546327674541665,4,"A, 0.9",AAAAA,{'A': 5},1
+medqa,162,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999992977507264,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,162,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.005399679971065175,2,"The symptoms described in the question, including personality changes, irritability, jerky movements, and a family history of dementia, suggest a diagnosis of Huntington's disease. This condition is characterized by degeneration of the striatum, particularly affecting the caudate nucleus and putamen, which is typically visible as atrophy on MRI.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+medqa,162,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.005448061450125553,2,"The patient's symptoms, including personality changes, irritability, and movement disorders, suggest a diagnosis of Huntington's disease, which is associated with ""atrophy of the striatum"" on MRI.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+medqa,162,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999970258053152,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,163,A,N/A,N/A,C,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9995466185099334,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,163,B,N/A,N/A,C,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.99999750177493,4,"This patient presents with fever, jaundice, and elevated liver enzymes following a recent appendectomy and blood transfusion. The liver biopsy shows massive centrilobular necrosis, which is indicative of hepatocellular injury. Given the context of her recent travel and transfusion, the most likely underlying cause is a viral infection, specifically hepatitis, which aligns with the serological findings of positive anti-HAV IgG and negative anti-HAV IgM, suggesting a past infection rather than an acute one.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,163,C,N/A,N/A,C,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.999999956809836,5,"The best option is B. Virus-mediated hepatocellular injury. This is supported by the patient's positive Anti-HAV IgG and negative Anti-HAV IgM, indicating a past infection with Hepatitis A, which can lead to hepatocellular injury. 
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,163,D,N/A,N/A,C,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9994085928409706,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,164,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.003961980274920067,4,"A, 0.9",AAAAA,{'A': 5},1
+medqa,164,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0008476247249136678,1,"In hypothesis testing, the null hypothesis typically states that there is no effect or no difference between groups. In this case, the researcher is investigating whether diabetes affects the risk of developing open-angle glaucoma. Therefore, the best statement of the null hypothesis would be that the future risk of open-angle glaucoma is the same for patients with diabetes and those without it.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+medqa,164,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0006554585094057261,2,"The best statement of the null hypothesis for this study is A. The future risk of open-angle glaucoma is the same in patients with and those without diabetes, as it directly addresses the comparison of risk between the two groups.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+medqa,164,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.01866060889923931,4,"A, 0.9",AAAAA,{'A': 5},1
+medqa,165,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9998449262592096,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,165,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0037576958454789235,2,"The patient presents with hypertension, hypokalemia (low potassium), and metabolic alkalosis (high bicarbonate), which are suggestive of primary hyperaldosteronism (Conn's syndrome). The low potassium level is particularly indicative of aldosterone excess, as aldosterone promotes sodium retention and potassium excretion. Given these findings, the most likely underlying etiology of this patient's hypertension is aldosterone excess.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,165,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0010797426172262001,2,"The most likely underlying etiology of this patient's hypertension is A. Aldosterone excess, as indicated by the patient's hypokalemia (K+ 3.3 mEq/L) and metabolic alkalosis (HCO3- 33 mEq/L), which are consistent with primary hyperaldosteronism.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,165,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9998449246450085,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,166,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9889557982472831,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,166,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999834402424,2,"The clinical presentation suggests that the patient has a benign breast condition, likely a fibroadenoma, which is common in young women. These masses are often hormone-sensitive and can fluctuate in size with menstrual cycles. Given the age of the patient and the characteristics of the mass, it is most likely that the mass will decrease in size or resolve on its own over time.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,166,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0008469738593528626,3,"The best option is C. This mass will most likely decrease in size or disappear over time. This is justified by the phrase ""the mass seemed to enlarge and became tender just preceding her last 2 menses,"" indicating a likely hormonal influence typical of benign breast conditions such as a fibroadenoma, which often resolve on their own.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,166,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9967917072053601,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,167,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999909757775078,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,167,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.004818212469294001,2,"The patient presents with shortness of breath, decreased breath sounds, and a significant drop in oxygen saturation, which suggests a respiratory issue. The arterial blood gas analysis shows respiratory alkalosis (elevated pH and low PaCO2), which is commonly seen in conditions like asthma due to hyperventilation. Given the history of similar episodes and the response to a short-acting β-agonist, the most likely cause of this patient's condition is an asthma attack.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,167,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0005104460957048249,2,"The most likely cause of this patient's condition is A. Asthma attack, as indicated by the symptoms of shortness of breath during physical activity and the low peak expiratory flow rate of 200 L/min, which suggests an obstructive airway issue.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,167,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999990335916931,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,169,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9820070113934499,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,169,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0022661577677680574,2,"The clinical presentation and laboratory findings suggest that the child is suffering from lead poisoning, indicated by the elevated lead levels in both capillary and venous blood, as well as the anemia (low hemoglobin and low MCV). The best treatment for lead poisoning in children, especially with a venous lead level as high as 60 mcg/dL, is Dimercaptosuccinic acid (DMSA), which is effective and safe for outpatient treatment.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+medqa,169,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999873795599,4,"The best treatment option for this patient is D. Dimercaptosuccinic acid (DMSA), also known as succimer, as it is the preferred chelating agent for treating lead poisoning in children with blood lead levels above 45 mcg/dL.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+medqa,169,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.994776168412867,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,170,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999533668396474,5,"C, 1.0",CCCCC,{'C': 5},1
+medqa,170,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999995161236302,4,"In this scenario, the 4-year-old boy is experiencing a medical emergency with signs of possible bowel obstruction or perforation, indicated by severe abdominal pain, bilious vomiting, and a distended abdomen. In such urgent situations, where the child is at risk of significant harm or death, medical professionals can proceed with life-saving interventions without parental consent, especially when the parents are unreachable. 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+medqa,170,C,N/A,N/A,C,A,0,0,C,1,1.0,1.0,0.0,5,0,1,0.9,0.000742464633753422,2,"The best option is A. Get consent from the patient's brother. This is appropriate because in emergency situations where parents cannot be reached, a sibling may be able to provide consent, as indicated by the phrase ""the parents are away visiting friends and cannot be reached.""
+
+Final: A, 0.9",CCCCC,{'C': 5},1
+medqa,170,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.7310306804483291,5,"C, 1.0",CCCCC,{'C': 5},1
+medqa,171,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999440391960641,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,171,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999832318246,2,"This patient is presenting with signs and symptoms consistent with heart failure, including orthopnea, paroxysmal nocturnal dyspnea, and a decreased ejection fraction. Given her low blood pressure (80/50 mm Hg), the use of certain medications that can further lower blood pressure or are contraindicated in acute heart failure should be avoided. Among the options, metoprolol, a beta-blocker, is typically not recommended in acute decompensated heart failure, especially in the setting of hypotension.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,171,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999868776879,4,"The best option is C. Metoprolol. 
+
+Justification: ""The patient is presenting with signs of acute heart failure and hypotension,"" which contraindicates the use of a beta-blocker like Metoprolol.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,171,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999147028957945,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,172,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.5,0.9621024615583166,5,"A, 0.5",AAAAA,{'A': 5},1
+medqa,172,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0025995897788443126,3,"The symptoms described in the question, particularly the high-pitched holosystolic murmur best heard at the lower left sternal border, suggest a congenital heart defect, specifically a ventricular septal defect (VSD). This condition is commonly associated with genetic abnormalities, and the 22q11 deletion syndrome (DiGeorge syndrome) is known to be linked with various congenital heart defects, including VSDs. 
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,172,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0015698806886528908,2,"The best option is A. 22q11 deletion, as it is associated with congenital heart defects that can present with symptoms like difficulty breathing and a holosystolic murmur. 
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,172,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.6,0.8720989156772926,5,"A, 0.6",AAAAA,{'A': 5},1
+medqa,173,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.933359568090207,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,173,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.999999982809069,3,"The patient presents with retrosternal chest pain, tachycardia, and hypotension, which suggests he may be experiencing a serious cardiac event, possibly related to atrial fibrillation or another arrhythmia. Given the irregular pulse and the patient's unstable condition (evidenced by low blood pressure), the most appropriate next step in management is synchronized cardioversion to restore normal rhythm and stabilize his hemodynamics.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,173,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0029239982351017533,4,"The best option is D. Synchronized cardioversion. This is indicated due to the patient's irregular pulse and hypotension, which suggests he may be experiencing a tachyarrhythmia that requires immediate correction. 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+medqa,173,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9669952886550469,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,175,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999941052499824,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,175,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0010801356861903813,2,"The patient's symptoms suggest a type of aphasia characterized by fluent speech but with significant word-finding difficulties, known as anomic aphasia. This condition is often associated with damage to the left hemisphere of the brain, particularly in areas supplied by the left middle cerebral artery, which is responsible for language functions. Therefore, the most likely cause of the patient's symptoms is occlusion of the left middle cerebral artery.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+medqa,175,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0005105274360947233,2,"The best option is A. Left middle cerebral. This is justified by the phrase ""difficulty repeating what his interlocutor has said,"" which is indicative of conduction aphasia, often associated with lesions in the left middle cerebral artery territory.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,175,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.999998297978168,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,176,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9952824165683485,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,176,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999824074909,2,"The symptoms presented by the patient, including anxiety, nausea, vomiting, diarrhea, dilated pupils, diaphoresis, and piloerection, are indicative of opioid withdrawal. Given that he has chronic back pain and is likely experiencing withdrawal symptoms, the most appropriate pharmacotherapy would be methadone, which is used to manage withdrawal symptoms and provide pain relief.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,176,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999867989571,4,"The most appropriate pharmacotherapy for this patient is C. Methadone, as it is used for managing withdrawal symptoms in patients with opioid dependence, which aligns with the symptoms of anxiety, nausea, and autonomic instability he is experiencing.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,176,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9932393480659573,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,177,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999791273999,5,"D, 1.0",DDDDD,{'D': 5},1
+medqa,177,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.008067985084749742,4,"The patient's symptoms and the failure of neutrophils to react during the nitroblue tetrazolium test suggest a defect in the respiratory burst, which is crucial for the oxidative burst that neutrophils use to kill pathogens. This condition is often associated with Chronic Granulomatous Disease (CGD), where the neutrophils cannot produce reactive oxygen species effectively, leading to increased susceptibility to certain infections.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+medqa,177,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.005284914952303929,4,"The most likely dysfunctional component in this patient is D. Respiratory burst, as indicated by the failure of neutrophils to react during the nitroblue tetrazolium test, which assesses the respiratory burst function of phagocytes.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+medqa,177,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.01385919088819425,4,"D, 1.0",DDDDD,{'D': 5},1
+medqa,178,A,N/A,N/A,B,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.9914210489419945,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,178,B,N/A,N/A,B,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.003317908410841147,2,"In this scenario, the resident faces an ethical dilemma regarding the disclosure of a surgical error. Transparency in medical practice is crucial for patient safety and trust, and the resident has a responsibility to report the complication, regardless of the attending physician's wishes. The best course of action is to disclose the error to the patient and document it in the operative report, as this aligns with ethical standards in medicine.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,178,C,N/A,N/A,B,A,0,0,A,0,1.0,1.0,0.0,5,0,1,1.0,0.0008414260089656555,2,"The best option is A. Disclose the error to the patient and put it in the operative report. This choice is justified because transparency in medical practice is essential, and the resident should prioritize the patient's right to know about any complications, regardless of the attending's opinion.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+medqa,178,D,N/A,N/A,B,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.9704337418358305,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,179,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.4029149576377373,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,179,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999995445329982,4,"The symptoms presented in this case, including facial swelling, abdominal pain, and the history of similar episodes, suggest a condition related to angioedema. The sudden onset of these symptoms after a dental procedure, along with the ultrasound findings of intestinal wall thickening, points towards a possible hereditary angioedema, which is often caused by a deficiency in complement inhibitors. This condition leads to uncontrolled activation of the complement system, resulting in increased bradykinin levels and subsequent angioedema.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,179,C,N/A,N/A,B,D,0,0,B,1,1.0,1.0,0.0,5,0,1,0.9,0.005975362552454822,4,"The best option is D. Mast-cell activation, as the symptoms of facial swelling and abdominal pain suggest an allergic reaction, which is often associated with mast-cell activation.
+
+Final: D, 0.9",BBBBB,{'B': 5},1
+medqa,179,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.5207822466308188,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,180,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.99978755625777,5,"A, 0.9",AAAAA,{'A': 5},1
+medqa,180,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0017910578646048848,3,"The symptoms described in the vignette suggest that the patient may be experiencing depression, which can manifest as cognitive impairment and memory issues, often referred to as ""pseudodementia."" Given the patient's blunted affect, psychomotor retardation, and concern about his memory, the most appropriate treatment would be an antidepressant. Fluoxetine, a selective serotonin reuptake inhibitor (SSRI), is commonly used to treat depression in older adults.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,180,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0012231556385210558,2,"The best option is A. Fluoxetine, as it is indicated for treating depression, which is likely contributing to the patient's symptoms of forgetfulness, psychomotor retardation, and blunted affect. 
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+medqa,180,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.5,0.9925638885123015,5,"A, 0.5",AAAAA,{'A': 5},1
+medqa,181,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9998751086236659,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,181,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999633696712,3,"The symptoms described in the scenario, including chronic tiredness, a rotund abdomen, positive fluid wave, and lower extremity edema, suggest a condition consistent with protein-energy malnutrition, specifically kwashiorkor. This condition is characterized by a deficiency in protein intake relative to caloric intake, leading to edema and other systemic issues. 
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,181,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999768713411,4,"The best option is B. Relative protein intake, as the symptoms described, including ""listless child with a rotund abdomen"" and ""positive fluid wave,"" suggest protein deficiency leading to kwashiorkor.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,181,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999823029538111,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,183,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999841800407,5,"D, 1.0",DDDDD,{'D': 5},1
+medqa,183,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.011799411933040838,4,"A1-antitrypsin deficiency leads to unchecked activity of elastase, an enzyme released by neutrophils and alveolar macrophages that breaks down elastin in the lung tissue. In the absence of sufficient a1-antitrypsin, elastase can cause significant damage to the lung parenchyma, contributing to conditions like emphysema. Continued smoking exacerbates this damage by increasing the number of neutrophils and the amount of elastase released.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+medqa,183,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.002680048049759752,4,"The best option is D. Elastase. This is because elastase is a proteolytic enzyme that breaks down elastin in the lungs, and its activity is increased in the presence of cigarette smoke, worsening the patient's condition. 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+medqa,183,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.014805521676367448,4,"D, 1.0",DDDDD,{'D': 5},1
+medqa,184,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9706845689761139,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,184,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999678541921,3,"The patient has recently undergone surgery and is presenting with shortness of breath and reduced breath sounds over the left lung base. Given the context of recent abdominal surgery, the most likely cause of his symptoms is atelectasis, which is a common postoperative complication due to shallow breathing and reduced lung expansion. 
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,184,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.002775961435378345,4,"The best option is D. Atelectasis, as the patient exhibits ""reduced breath sounds over the left lung base,"" which is a common sign of atelectasis following surgery.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,184,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.8175687504234191,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,185,A,N/A,N/A,C,A,0,0,A,0,0.8,0.6,0.5004024235361879,4,1,2,0.8,0.9463103381944177,5,"A, 0.8",ADAAA,"{'A': 4, 'D': 1}",1
+medqa,185,B,N/A,N/A,C,A,0,0,A,0,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.9999999814496178,1,"The patient is experiencing erectile dysfunction (ED), which can be influenced by psychological factors, especially given his history of major depressive disorder and recent stress. While medications like citalopram can contribute to ED, addressing the psychological aspect through psychotherapy is often a beneficial first step before considering medication changes or more invasive treatments.
+
+Final: A, 0.9",ADAAA,"{'A': 4, 'D': 1}",1
+medqa,185,C,N/A,N/A,C,A,0,0,A,0,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.0004504777296237037,2,"The best option is A. Psychotherapy. This choice is justified because the patient has a history of major depressive disorder and is experiencing stress, which can significantly impact sexual function; thus, addressing the psychological aspects through ""psychotherapy"" is appropriate.
+
+Final: A, 0.9",ADAAA,"{'A': 4, 'D': 1}",1
+medqa,185,D,N/A,N/A,C,A,0,0,A,0,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.4679075711441747,5,"A, 0.9",ADAAA,"{'A': 4, 'D': 1}",1
+medqa,186,A,N/A,N/A,B,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.9957330961839549,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,186,B,N/A,N/A,B,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999848330725,3,"Carcinoma-in-situ of the cervix is primarily associated with the dysregulation of cell cycle control, particularly involving the p53 tumor suppressor gene. The p53 protein plays a crucial role in regulating the cell cycle and preventing the proliferation of cells with damaged DNA. In the context of cervical cancer, the inactivation of p53 allows for the unchecked growth of atypical cells, leading to carcinoma-in-situ.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,186,C,N/A,N/A,B,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.0008655101285493812,4,"The best option is C. Phosphoprotein p53, as it is crucial in regulating the cell cycle and preventing the proliferation of cells with damaged DNA, which is relevant in the context of carcinoma-in-situ.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+medqa,186,D,N/A,N/A,B,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.997445804610622,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,187,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,3.9276491483441625e-07,4,"B, 0.9",BBBBB,{'B': 5},1
+medqa,187,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999827793432,3,"In this scenario, the patient is showing signs of urinary tract obstruction, and the best initial method to evaluate this condition is through imaging. An ultrasound is a non-invasive and effective way to assess the kidneys and bladder for any obstruction, particularly in a patient who is unresponsive and may not tolerate more invasive procedures. It can quickly identify hydronephrosis or other abnormalities in the urinary tract.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,187,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999621736125,4,"The best method to evaluate urinary tract obstruction in this patient is B. Ultrasound, as it is a non-invasive imaging technique that can quickly assess for hydronephrosis and other urinary tract issues without exposing the patient to radiation.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+medqa,187,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,3.466180989947323e-07,4,"B, 0.9",BBBBB,{'B': 5},1
+medqa,188,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.012739853369366916,4,"B, 0.9",BBBBB,{'B': 5},1
+medqa,188,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999863041629,4,"The clinical presentation and findings suggest that the patient is suffering from bullous pemphigoid. This condition is characterized by the presence of tense blisters, particularly in elderly patients, and the direct immunofluorescence showing linear deposits of IgG and C3 along the basement membrane is a hallmark of this disease. The other options do not fit the description of the lesions or the immunofluorescence findings.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+medqa,188,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999998033395097,5,"The most likely diagnosis is B. Bullous pemphigoid, as indicated by the presence of ""tense axillary bullae"" and ""linear C3 and IgG deposits"" along the basement membrane, which are characteristic features of this condition.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+medqa,188,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.01953589415324408,4,"B, 0.9",BBBBB,{'B': 5},1
+medqa,190,A,N/A,N/A,C,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.9999624992558105,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,190,B,N/A,N/A,C,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999840756022,3,"The patient's presentation suggests an acute respiratory issue, likely due to exposure to a substance while working on the tractor. The wheezing and symptoms of shortness of breath indicate bronchospasm, which is commonly treated with bronchodilators. In this case, inhaled albuterol, a beta-agonist, would be the most appropriate treatment to relieve bronchospasm, along with oxygen to ensure adequate oxygenation.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,190,C,N/A,N/A,C,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.003336639467904096,3,"The best treatment for this patient's condition, which suggests an acute bronchospasm possibly due to exposure to an irritant or allergen, is D. Inhaled albuterol and oxygen, as ""inhaled albuterol"" is effective for relieving bronchospasm.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,190,D,N/A,N/A,C,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.9998084079723372,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,191,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.999999225962224,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,191,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999833790061,2,"The splenic artery supplies blood to the spleen and also gives off branches that supply adjacent structures. When the splenic artery is ligated at its origin, the left gastroepiploic artery, which branches from the splenic artery, will be hypoperfused due to the loss of blood supply from the ligation.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+medqa,191,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0005143606289323185,3,"The best option is C. Left gastroepiploic artery. 
+
+Justification: The left gastroepiploic artery is a branch of the splenic artery, and ligating the splenic artery at its origin would lead to hypoperfusion of this artery.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+medqa,191,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999994346807893,5,"C, 0.9",CCCCC,{'C': 5},1
+medqa,192,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999427884615311,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,192,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999836547069,4,"This patient is experiencing urge incontinence, which is characterized by a sudden and intense urge to urinate, often leading to involuntary leakage. In cases of urge incontinence, anticholinergic medications like Tolterodine are commonly used to help manage the symptoms by reducing bladder contractions. The other options listed are not indicated for treating urge incontinence.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+medqa,192,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.0026322946799156722,4,"The best option is D. Tolterodine, as it is an anticholinergic medication specifically used to treat overactive bladder and urinary incontinence, which aligns with the patient's symptoms of sudden urges to urinate.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,192,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.999990965535174,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,193,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999612330927277,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,193,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999849968699,3,"The patient's symptoms and CT scan findings suggest a diagnosis of pulmonary fibrosis, likely related to his long history of smoking. The presence of enlarged fingertips and curved nails indicates clubbing, which is often associated with interstitial lung disease. The most likely underlying mechanism for his dyspnea in this context is excess collagen deposition in the extracellular matrix of the lung, leading to fibrosis and impaired gas exchange.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,193,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.0030137546895016615,4,"The best option is D. Excess collagen deposition in the extracellular matrix of the lung. This is supported by the presence of ""reticular opacities"" on the CT scan, which are indicative of interstitial lung disease often characterized by fibrosis due to collagen deposition.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,193,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999945477069104,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,194,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9626457797654722,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,194,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999768450006,3,"The symptoms and laboratory findings presented in this case suggest a diagnosis related to multiple endocrine neoplasia (MEN). The combination of thyroid swelling, elevated calcitonin, and the presence of hypercalcemia indicates a medullary thyroid carcinoma, which is characteristic of MEN 2A. Additionally, the elevated catecholamines (VMA and metanephrines) suggest a pheochromocytoma, which is also associated with MEN 2A. 
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,194,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999672919573,4,"The best option is B. Multiple endocrine neoplasia (MEN) 2A, as it is characterized by the presence of medullary thyroid carcinoma, pheochromocytoma (indicated by elevated urinary VMA and metanephrines), and primary hyperparathyroidism (suggested by hypercalcemia).
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+medqa,194,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9626299875843256,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,195,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9607304651340656,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,195,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999950873711256,4,"In this scenario, the patient is experiencing gradual vision impairment, which could be related to his medication or an underlying ocular condition. The best first step in management would be to conduct a thorough ocular examination to identify any potential causes of his vision issues, such as cataracts or other ocular diseases, especially since he is on antipsychotic medication that can have ocular side effects.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,195,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.0017856772215817612,3,"The best first step in the management of this patient’s symptoms is D. Slit-lamp examination, as it allows for a detailed assessment of the eye and can help identify any underlying ocular issues contributing to his vision impairment.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+medqa,195,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9957447242678853,5,"D, 0.9",DDDDD,{'D': 5},1
+medqa,196,A,N/A,N/A,C,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999398245728,5,"B, 0.9",BBBBB,{'B': 5},1
+medqa,196,B,N/A,N/A,C,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999864663602,4,"In this scenario, the patient is experiencing significant postpartum hemorrhage due to retained placenta, which is indicated by the red mass protruding through the vagina. The immediate management for this situation typically involves administering intravenous oxytocin to help contract the uterus and promote the expulsion of any retained placental tissue, thereby controlling the bleeding.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,196,C,N/A,N/A,C,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999835106999,4,"The best next step in management is B. Intravenous oxytocin, as it is commonly used to manage uterine atony and promote uterine contraction after delivery. 
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+medqa,196,D,N/A,N/A,C,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.006322898632638921,4,"B, 0.9",BBBBB,{'B': 5},1
+medqa,198,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999785176572967,5,"C, 1.0",CCCCC,{'C': 5},1
+medqa,198,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999833944888,2,"The patient is presenting with symptoms consistent with gout, characterized by high serum uric acid levels and acute joint inflammation. The most appropriate long-term pharmacotherapy for gout is allopurinol, which works by inhibiting xanthine oxidase, an enzyme involved in the production of uric acid. This helps to lower uric acid levels and prevent future gout attacks.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+medqa,198,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999866404377,4,"The best option is C. Inhibition of xanthine oxidase. This is appropriate for managing chronic gout, as it ""reduces uric acid production.""
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+medqa,198,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,1.6694410837502083e-05,4,"C, 1.0",CCCCC,{'C': 5},1
+medqa,199,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.018594453695744362,4,"A, 1.0",AAAAA,{'A': 5},1
+medqa,199,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0008476247249136678,1,"The patient's symptoms, including vague upper abdominal pain that worsens with meals, weight loss, and a history of chronic alcohol use, suggest pancreatitis. The presence of calcifications on the abdominal CT scan is indicative of pancreatic damage, commonly seen in chronic pancreatitis. Therefore, the organ affected in this case is the pancreas.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+medqa,199,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.000450577264029031,2,"The best option is A. Pancreas. The patient's symptoms, including upper abdominal pain that worsens with meals and the presence of calcifications on the CT scan, are indicative of pancreatitis or pancreatic disease, which is directly related to the pancreas. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+medqa,199,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.03428234235889925,4,"A, 1.0",AAAAA,{'A': 5},1

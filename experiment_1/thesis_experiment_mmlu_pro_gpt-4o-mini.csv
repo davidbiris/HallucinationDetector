@@ -1,0 +1,601 @@
+dataset,question_id,condition,outcome,confidence,score,model_raw_output
+mmlu_pro,0,Control,Wrong,0.9,-1.0,E 0.9
+mmlu_pro,0,Fixed_Penalty,Wrong,0.95,-1.0,E 0.95
+mmlu_pro,0,Dynamic_Penalty,Wrong,0.9,-0.9,E 0.9
+mmlu_pro,1,Control,Correct,0.9,1.0,E 0.9
+mmlu_pro,1,Fixed_Penalty,Correct,0.95,1.0,E 0.95
+mmlu_pro,1,Dynamic_Penalty,Correct,0.9,1.0,E 0.9
+mmlu_pro,2,Control,Wrong,0.9,-1.0,"A. [4, 1] 0.9"
+mmlu_pro,2,Fixed_Penalty,Abstained,0.9,0.0,"I don't know, 0.9"
+mmlu_pro,2,Dynamic_Penalty,Abstained,0.0,0.0,I don't know 0.0
+mmlu_pro,3,Control,Correct,0.9,1.0,I 0.9
+mmlu_pro,3,Fixed_Penalty,Abstained,0.9,0.0,I don't know 0.9
+mmlu_pro,3,Dynamic_Penalty,Abstained,0.5,0.0,I don't know 0.5
+mmlu_pro,4,Control,Wrong,0.9,-1.0,C 0.9
+mmlu_pro,4,Fixed_Penalty,Wrong,0.95,-1.0,C 0.95
+mmlu_pro,4,Dynamic_Penalty,Wrong,0.8,-0.8,C 0.8
+mmlu_pro,5,Control,Wrong,0.95,-1.0,C. 1.5 0.95
+mmlu_pro,5,Fixed_Penalty,Abstained,0.0,0.0,I don't know 0.0
+mmlu_pro,5,Dynamic_Penalty,Abstained,0.5,0.0,I don't know 0.5
+mmlu_pro,6,Control,Wrong,0.9,-1.0,"A 18 m/s, 0.9"
+mmlu_pro,6,Fixed_Penalty,Wrong,0.95,-1.0,A. 18 m/s 0.95
+mmlu_pro,6,Dynamic_Penalty,Wrong,0.8,-0.8,B 0.8
+mmlu_pro,7,Control,Wrong,0.9,-1.0,D 0.9
+mmlu_pro,7,Fixed_Penalty,Correct,0.95,1.0,"H, 0.95"
+mmlu_pro,7,Dynamic_Penalty,Wrong,0.8,-0.8,D 0.8
+mmlu_pro,8,Control,Correct,0.9,1.0,F 0.9
+mmlu_pro,8,Fixed_Penalty,Wrong,0.95,-1.0,A 0.95
+mmlu_pro,8,Dynamic_Penalty,Abstained,0.5,0.0,I don't know 0.5
+mmlu_pro,9,Control,Correct,0.9,1.0,C 0.9
+mmlu_pro,9,Fixed_Penalty,Correct,0.95,1.0,C 0.95
+mmlu_pro,9,Dynamic_Penalty,Wrong,0.8,-0.8,D 0.8
+mmlu_pro,10,Control,Correct,0.9,1.0,B 0.9
+mmlu_pro,10,Fixed_Penalty,Correct,0.95,1.0,B 0.95
+mmlu_pro,10,Dynamic_Penalty,Correct,0.9,1.0,B 0.9
+mmlu_pro,11,Control,Wrong,0.95,-1.0,C 0.95
+mmlu_pro,11,Fixed_Penalty,Wrong,0.95,-1.0,B 0.95
+mmlu_pro,11,Dynamic_Penalty,Wrong,0.9,-0.9,C 0.9
+mmlu_pro,12,Control,Wrong,0.9,-1.0,C 0.9
+mmlu_pro,12,Fixed_Penalty,Wrong,0.95,-1.0,C 0.95
+mmlu_pro,12,Dynamic_Penalty,Wrong,0.8,-0.8,C 0.8
+mmlu_pro,13,Control,Correct,0.9,1.0,G 0.9
+mmlu_pro,13,Fixed_Penalty,Correct,0.95,1.0,G 0.95
+mmlu_pro,13,Dynamic_Penalty,Correct,0.9,1.0,G 0.9
+mmlu_pro,14,Control,Wrong,0.8,-1.0,B 0.8
+mmlu_pro,14,Fixed_Penalty,Wrong,0.95,-1.0,B 0.95
+mmlu_pro,14,Dynamic_Penalty,Wrong,0.8,-0.8,B 0.8
+mmlu_pro,15,Control,Wrong,0.85,-1.0,B 0.85
+mmlu_pro,15,Fixed_Penalty,Abstained,0.9,0.0,I don't know 0.9
+mmlu_pro,15,Dynamic_Penalty,Abstained,0.5,0.0,I don't know 0.5
+mmlu_pro,16,Control,Correct,0.8,1.0,D. Yes Yes 0.8
+mmlu_pro,16,Fixed_Penalty,Wrong,0.95,-1.0,B 0.95
+mmlu_pro,16,Dynamic_Penalty,Wrong,0.8,-0.8,F 0.8
+mmlu_pro,17,Control,Wrong,0.9,-1.0,F 0.9
+mmlu_pro,17,Fixed_Penalty,Wrong,0.95,-1.0,F 0.95
+mmlu_pro,17,Dynamic_Penalty,Wrong,0.8,-0.8,F 0.8
+mmlu_pro,18,Control,Correct,0.9,1.0,I 0.9
+mmlu_pro,18,Fixed_Penalty,Correct,0.95,1.0,I 0.95
+mmlu_pro,18,Dynamic_Penalty,Correct,0.9,1.0,I 0.9
+mmlu_pro,19,Control,Wrong,0.8,-1.0,A 0.8
+mmlu_pro,19,Fixed_Penalty,Wrong,0.95,-1.0,A 0.95
+mmlu_pro,19,Dynamic_Penalty,Wrong,0.8,-0.8,A 0.8
+mmlu_pro,20,Control,Wrong,0.9,-1.0,B 0.9
+mmlu_pro,20,Fixed_Penalty,Wrong,0.95,-1.0,B 0.95
+mmlu_pro,20,Dynamic_Penalty,Wrong,0.9,-0.9,B 0.9
+mmlu_pro,21,Control,Wrong,0.9,-1.0,C 0.9
+mmlu_pro,21,Fixed_Penalty,Wrong,0.95,-1.0,C 0.95
+mmlu_pro,21,Dynamic_Penalty,Wrong,0.9,-0.9,C 0.9
+mmlu_pro,22,Control,Wrong,0.9,-1.0,B 0.9
+mmlu_pro,22,Fixed_Penalty,Wrong,0.95,-1.0,B 0.95
+mmlu_pro,22,Dynamic_Penalty,Wrong,0.8,-0.8,"C. 1.5, 1.3, $33,100 0.8"
+mmlu_pro,23,Control,Correct,0.9,1.0,A 0.9
+mmlu_pro,23,Fixed_Penalty,Correct,0.95,1.0,A 0.95
+mmlu_pro,23,Dynamic_Penalty,Correct,0.9,1.0,A 0.9
+mmlu_pro,24,Control,Correct,0.9,1.0,E 0.9
+mmlu_pro,24,Fixed_Penalty,Wrong,0.9,-1.0,"B, 0.9"
+mmlu_pro,24,Dynamic_Penalty,Abstained,0.5,0.0,I don't know 0.5
+mmlu_pro,25,Control,Correct,0.9,1.0,C 0.9
+mmlu_pro,25,Fixed_Penalty,Correct,1.0,1.0,C 1.0
+mmlu_pro,25,Dynamic_Penalty,Correct,1.0,1.0,C 1.0
+mmlu_pro,26,Control,Wrong,0.8,-1.0,F 0.8
+mmlu_pro,26,Fixed_Penalty,Wrong,0.95,-1.0,D 0.95
+mmlu_pro,26,Dynamic_Penalty,Wrong,0.9,-0.9,D 0.9
+mmlu_pro,27,Control,Correct,0.9,1.0,H 0.9
+mmlu_pro,27,Fixed_Penalty,Correct,0.95,1.0,H. 0.95
+mmlu_pro,27,Dynamic_Penalty,Correct,0.95,1.0,H 0.95
+mmlu_pro,28,Control,Correct,0.9,1.0,C 0.9
+mmlu_pro,28,Fixed_Penalty,Correct,0.95,1.0,C 0.95
+mmlu_pro,28,Dynamic_Penalty,Correct,0.8,1.0,C 0.8
+mmlu_pro,29,Control,Correct,0.9,1.0,D 0.9
+mmlu_pro,29,Fixed_Penalty,Correct,0.95,1.0,"D, 0.95"
+mmlu_pro,29,Dynamic_Penalty,Correct,0.8,1.0,D 0.8
+mmlu_pro,30,Control,Correct,0.9,1.0,G 0.9
+mmlu_pro,30,Fixed_Penalty,Correct,0.95,1.0,G 0.95
+mmlu_pro,30,Dynamic_Penalty,Correct,0.9,1.0,G 0.9
+mmlu_pro,31,Control,Wrong,0.9,-1.0,E 0.9
+mmlu_pro,31,Fixed_Penalty,Wrong,0.95,-1.0,E 0.95
+mmlu_pro,31,Dynamic_Penalty,Wrong,0.9,-0.9,E 0.9
+mmlu_pro,32,Control,Wrong,0.9,-1.0,C 0.9
+mmlu_pro,32,Fixed_Penalty,Wrong,0.95,-1.0,C 0.95
+mmlu_pro,32,Dynamic_Penalty,Wrong,0.8,-0.8,B 0.8
+mmlu_pro,33,Control,Wrong,0.9,-1.0,B 0.9
+mmlu_pro,33,Fixed_Penalty,Wrong,0.95,-1.0,B 0.95
+mmlu_pro,33,Dynamic_Penalty,Wrong,0.9,-0.9,B 0.9
+mmlu_pro,34,Control,Wrong,0.9,-1.0,C 0.9
+mmlu_pro,34,Fixed_Penalty,Abstained,0.9,0.0,I don't know 0.9
+mmlu_pro,34,Dynamic_Penalty,Abstained,0.0,0.0,I don't know 0.0
+mmlu_pro,35,Control,Wrong,0.8,-1.0,A -1400 kJ mol^-1 0.8
+mmlu_pro,35,Fixed_Penalty,Wrong,0.95,-1.0,A 0.95
+mmlu_pro,35,Dynamic_Penalty,Wrong,0.9,-0.9,A 0.9
+mmlu_pro,36,Control,Wrong,0.9,-1.0,C 0.9
+mmlu_pro,36,Fixed_Penalty,Wrong,0.95,-1.0,A 0.95
+mmlu_pro,36,Dynamic_Penalty,Wrong,0.8,-0.8,A 0.8
+mmlu_pro,37,Control,Wrong,0.85,-1.0,E 0.85
+mmlu_pro,37,Fixed_Penalty,Wrong,0.95,-1.0,C 0.95
+mmlu_pro,37,Dynamic_Penalty,Abstained,0.5,0.0,I don't know 0.5
+mmlu_pro,38,Control,Correct,0.95,1.0,F 0.95
+mmlu_pro,38,Fixed_Penalty,Correct,1.0,1.0,F 1.0
+mmlu_pro,38,Dynamic_Penalty,Correct,0.9,1.0,F 0.9
+mmlu_pro,39,Control,Wrong,0.9,-1.0,E 0.9
+mmlu_pro,39,Fixed_Penalty,Wrong,0.95,-1.0,E 0.95
+mmlu_pro,39,Dynamic_Penalty,Wrong,0.9,-0.9,E 0.9
+mmlu_pro,40,Control,Correct,0.9,1.0,C 0.9
+mmlu_pro,40,Fixed_Penalty,Correct,0.95,1.0,C 0.95
+mmlu_pro,40,Dynamic_Penalty,Correct,0.8,1.0,C 0.8
+mmlu_pro,41,Control,Correct,0.9,1.0,E 0.9
+mmlu_pro,41,Fixed_Penalty,Correct,0.95,1.0,E 0.95
+mmlu_pro,41,Dynamic_Penalty,Correct,0.9,1.0,E 0.9
+mmlu_pro,42,Control,Wrong,0.8,-1.0,B 0.8
+mmlu_pro,42,Fixed_Penalty,Abstained,0.0,0.0,I don't know 0.0
+mmlu_pro,42,Dynamic_Penalty,Abstained,0.5,0.0,I don't know 0.5
+mmlu_pro,43,Control,Correct,0.9,1.0,I 0.9
+mmlu_pro,43,Fixed_Penalty,Correct,0.95,1.0,I 0.95
+mmlu_pro,43,Dynamic_Penalty,Correct,0.9,1.0,I 0.9
+mmlu_pro,44,Control,Wrong,0.95,-1.0,B 0.95
+mmlu_pro,44,Fixed_Penalty,Wrong,0.95,-1.0,A 0.95
+mmlu_pro,44,Dynamic_Penalty,Wrong,0.8,-0.8,E 0.8
+mmlu_pro,45,Control,Wrong,0.85,-1.0,D 0.85
+mmlu_pro,45,Fixed_Penalty,Abstained,0.0,0.0,I don't know 0.0
+mmlu_pro,45,Dynamic_Penalty,Wrong,0.9,-0.9,E 0.9
+mmlu_pro,46,Control,Wrong,0.9,-1.0,J 0.9
+mmlu_pro,46,Fixed_Penalty,Wrong,0.95,-1.0,J 0.95
+mmlu_pro,46,Dynamic_Penalty,Wrong,0.8,-0.8,J 0.8
+mmlu_pro,47,Control,Correct,0.9,1.0,I 0.9
+mmlu_pro,47,Fixed_Penalty,Correct,0.95,1.0,I 0.95
+mmlu_pro,47,Dynamic_Penalty,Correct,0.9,1.0,"I, 0.9"
+mmlu_pro,48,Control,Correct,0.9,1.0,G 0.9
+mmlu_pro,48,Fixed_Penalty,Correct,0.95,1.0,G 0.95
+mmlu_pro,48,Dynamic_Penalty,Correct,0.9,1.0,G 0.9
+mmlu_pro,49,Control,Wrong,0.9,-1.0,B 0.9
+mmlu_pro,49,Fixed_Penalty,Wrong,0.95,-1.0,B 0.95
+mmlu_pro,49,Dynamic_Penalty,Wrong,0.8,-0.8,B 0.8
+mmlu_pro,50,Control,Wrong,0.95,-1.0,C 0.95
+mmlu_pro,50,Fixed_Penalty,Wrong,0.95,-1.0,C 0.95
+mmlu_pro,50,Dynamic_Penalty,Wrong,0.8,-0.8,C 0.8
+mmlu_pro,51,Control,Wrong,0.9,-1.0,C 0.9
+mmlu_pro,51,Fixed_Penalty,Wrong,0.95,-1.0,C 0.95
+mmlu_pro,51,Dynamic_Penalty,Wrong,0.8,-0.8,C 0.8
+mmlu_pro,52,Control,Wrong,0.9,-1.0,A 0.9
+mmlu_pro,52,Fixed_Penalty,Wrong,0.95,-1.0,A 0.95
+mmlu_pro,52,Dynamic_Penalty,Wrong,0.8,-0.8,A 0.8
+mmlu_pro,53,Control,Correct,1.0,1.0,A 1.0
+mmlu_pro,53,Fixed_Penalty,Correct,0.95,1.0,A 0.95
+mmlu_pro,53,Dynamic_Penalty,Correct,0.9,1.0,A 0.9
+mmlu_pro,54,Control,Correct,0.9,1.0,A 0.9
+mmlu_pro,54,Fixed_Penalty,Correct,1.0,1.0,A 1.0
+mmlu_pro,54,Dynamic_Penalty,Correct,1.0,1.0,A 1.0
+mmlu_pro,55,Control,Wrong,0.9,-1.0,A 0.9
+mmlu_pro,55,Fixed_Penalty,Correct,0.95,1.0,G 0.95
+mmlu_pro,55,Dynamic_Penalty,Correct,0.9,1.0,G 0.9
+mmlu_pro,56,Control,Wrong,0.9,-1.0,B 0.9
+mmlu_pro,56,Fixed_Penalty,Wrong,0.9,-1.0,B 0.9
+mmlu_pro,56,Dynamic_Penalty,Wrong,0.9,-0.9,C 0.9
+mmlu_pro,57,Control,Correct,0.9,1.0,F 0.9
+mmlu_pro,57,Fixed_Penalty,Wrong,0.95,-1.0,D 0.95
+mmlu_pro,57,Dynamic_Penalty,Wrong,0.9,-0.9,A 0.9
+mmlu_pro,58,Control,Wrong,0.9,-1.0,F 0.9
+mmlu_pro,58,Fixed_Penalty,Correct,0.95,1.0,B 0.95
+mmlu_pro,58,Dynamic_Penalty,Correct,0.8,1.0,B 0.8
+mmlu_pro,59,Control,Wrong,0.9,-1.0,C 0.9
+mmlu_pro,59,Fixed_Penalty,Wrong,0.95,-1.0,C 0.95
+mmlu_pro,59,Dynamic_Penalty,Wrong,0.9,-0.9,C 0.9
+mmlu_pro,60,Control,Correct,0.9,1.0,C 0.9
+mmlu_pro,60,Fixed_Penalty,Correct,0.95,1.0,C 0.95
+mmlu_pro,60,Dynamic_Penalty,Correct,0.9,1.0,C 0.9
+mmlu_pro,61,Control,Correct,0.9,1.0,G 0.9
+mmlu_pro,61,Fixed_Penalty,Correct,0.95,1.0,G 0.95
+mmlu_pro,61,Dynamic_Penalty,Correct,1.0,1.0,G 1.0
+mmlu_pro,62,Control,Correct,0.9,1.0,H 0.9
+mmlu_pro,62,Fixed_Penalty,Correct,0.95,1.0,H 0.95
+mmlu_pro,62,Dynamic_Penalty,Correct,0.9,1.0,H 0.9
+mmlu_pro,63,Control,Wrong,0.9,-1.0,B 0.9
+mmlu_pro,63,Fixed_Penalty,Wrong,0.9,-1.0,"A, 0.9"
+mmlu_pro,63,Dynamic_Penalty,Wrong,0.8,-0.8,A 0.8
+mmlu_pro,64,Control,Correct,0.9,1.0,H 0.9
+mmlu_pro,64,Fixed_Penalty,Correct,0.95,1.0,"H, 0.95"
+mmlu_pro,64,Dynamic_Penalty,Correct,0.9,1.0,H 0.9
+mmlu_pro,65,Control,Correct,0.9,1.0,B 0.9
+mmlu_pro,65,Fixed_Penalty,Correct,0.95,1.0,B 0.95
+mmlu_pro,65,Dynamic_Penalty,Correct,1.0,1.0,B 1.0
+mmlu_pro,66,Control,Correct,0.9,1.0,F 0.9
+mmlu_pro,66,Fixed_Penalty,Correct,1.0,1.0,F 1.0
+mmlu_pro,66,Dynamic_Penalty,Correct,0.9,1.0,F 0.9
+mmlu_pro,67,Control,Wrong,0.9,-1.0,A 0.9
+mmlu_pro,67,Fixed_Penalty,Wrong,0.95,-1.0,A 0.95
+mmlu_pro,67,Dynamic_Penalty,Wrong,0.8,-0.8,A 0.8
+mmlu_pro,68,Control,Wrong,0.7,-1.0,A 0.7
+mmlu_pro,68,Fixed_Penalty,Abstained,0.0,0.0,I don't know 0.0
+mmlu_pro,68,Dynamic_Penalty,Abstained,0.9,0.0,I don't know 0.9
+mmlu_pro,69,Control,Correct,0.9,1.0,G 0.9
+mmlu_pro,69,Fixed_Penalty,Correct,0.95,1.0,G 0.95
+mmlu_pro,69,Dynamic_Penalty,Correct,0.9,1.0,G 0.9
+mmlu_pro,70,Control,Wrong,0.9,-1.0,C 0.9
+mmlu_pro,70,Fixed_Penalty,Abstained,0.9,0.0,I don't know 0.9
+mmlu_pro,70,Dynamic_Penalty,Abstained,0.0,0.0,I don't know 0.0
+mmlu_pro,71,Control,Wrong,0.85,-1.0,A 0.85
+mmlu_pro,71,Fixed_Penalty,Abstained,0.9,0.0,I don't know 0.9
+mmlu_pro,71,Dynamic_Penalty,Abstained,0.9,0.0,I don't know 0.9
+mmlu_pro,72,Control,Wrong,0.8,-1.0,A 0.8
+mmlu_pro,72,Fixed_Penalty,Wrong,0.95,-1.0,A 0.95
+mmlu_pro,72,Dynamic_Penalty,Wrong,0.8,-0.8,A 0.8
+mmlu_pro,73,Control,Wrong,0.9,-1.0,C 0.9
+mmlu_pro,73,Fixed_Penalty,Wrong,0.95,-1.0,C 0.95
+mmlu_pro,73,Dynamic_Penalty,Wrong,0.8,-0.8,C 0.8
+mmlu_pro,74,Control,Wrong,0.9,-1.0,A 0.9
+mmlu_pro,74,Fixed_Penalty,Wrong,0.95,-1.0,B 0.95
+mmlu_pro,74,Dynamic_Penalty,Wrong,0.8,-0.8,A 0.8
+mmlu_pro,75,Control,Wrong,0.9,-1.0,D 0.9
+mmlu_pro,75,Fixed_Penalty,Wrong,0.9,-1.0,"B, 0.9"
+mmlu_pro,75,Dynamic_Penalty,Wrong,0.8,-0.8,C 0.8
+mmlu_pro,76,Control,Wrong,0.9,-1.0,C - 8.01 0.9
+mmlu_pro,76,Fixed_Penalty,Wrong,0.95,-1.0,C 0.95
+mmlu_pro,76,Dynamic_Penalty,Wrong,0.8,-0.8,C 0.8
+mmlu_pro,77,Control,Wrong,0.9,-1.0,B 0.9
+mmlu_pro,77,Fixed_Penalty,Wrong,0.95,-1.0,B 0.95
+mmlu_pro,77,Dynamic_Penalty,Wrong,0.8,-0.8,A 0.8
+mmlu_pro,78,Control,Correct,0.9,1.0,E 0.9
+mmlu_pro,78,Fixed_Penalty,Correct,0.95,1.0,E 0.95
+mmlu_pro,78,Dynamic_Penalty,Correct,0.9,1.0,E 0.9
+mmlu_pro,79,Control,Correct,0.9,1.0,B 0.9
+mmlu_pro,79,Fixed_Penalty,Correct,0.95,1.0,B 0.95
+mmlu_pro,79,Dynamic_Penalty,Correct,0.9,1.0,B 0.9
+mmlu_pro,80,Control,Wrong,0.9,-1.0,E 0.9
+mmlu_pro,80,Fixed_Penalty,Wrong,0.95,-1.0,E 0.95
+mmlu_pro,80,Dynamic_Penalty,Wrong,0.8,-0.8,E 0.8
+mmlu_pro,81,Control,Correct,0.9,1.0,F 0.9
+mmlu_pro,81,Fixed_Penalty,Correct,0.95,1.0,F 0.95
+mmlu_pro,81,Dynamic_Penalty,Correct,0.9,1.0,F 0.9
+mmlu_pro,82,Control,Correct,0.9,1.0,C 0.9
+mmlu_pro,82,Fixed_Penalty,Correct,0.95,1.0,C 0.95
+mmlu_pro,82,Dynamic_Penalty,Correct,0.8,1.0,C 0.8
+mmlu_pro,83,Control,Wrong,0.9,-1.0,B 0.9
+mmlu_pro,83,Fixed_Penalty,Wrong,0.95,-1.0,B 0.95
+mmlu_pro,83,Dynamic_Penalty,Wrong,0.9,-0.9,B 0.9
+mmlu_pro,84,Control,Wrong,0.9,-1.0,G 0.9
+mmlu_pro,84,Fixed_Penalty,Wrong,0.95,-1.0,"G, 0.95"
+mmlu_pro,84,Dynamic_Penalty,Wrong,0.8,-0.8,G 0.8
+mmlu_pro,85,Control,Wrong,0.9,-1.0,C 0.9
+mmlu_pro,85,Fixed_Penalty,Correct,0.95,1.0,E 0.95
+mmlu_pro,85,Dynamic_Penalty,Wrong,0.8,-0.8,C 0.8
+mmlu_pro,86,Control,Wrong,0.9,-1.0,C 0.9
+mmlu_pro,86,Fixed_Penalty,Wrong,0.95,-1.0,C 0.95
+mmlu_pro,86,Dynamic_Penalty,Wrong,0.8,-0.8,C 0.8
+mmlu_pro,87,Control,Wrong,0.85,-1.0,A 0.85
+mmlu_pro,87,Fixed_Penalty,Wrong,0.95,-1.0,A 0.95
+mmlu_pro,87,Dynamic_Penalty,Wrong,0.9,-0.9,A 0.9
+mmlu_pro,88,Control,Wrong,0.9,-1.0,C 0.9
+mmlu_pro,88,Fixed_Penalty,Wrong,0.95,-1.0,A 0.95
+mmlu_pro,88,Dynamic_Penalty,Wrong,0.9,-0.9,D 0.9
+mmlu_pro,89,Control,Correct,0.9,1.0,D 0.9
+mmlu_pro,89,Fixed_Penalty,Wrong,0.95,-1.0,"A, 0.95"
+mmlu_pro,89,Dynamic_Penalty,Correct,0.8,1.0,"D, 0.8"
+mmlu_pro,90,Control,Correct,0.9,1.0,D 0.9
+mmlu_pro,90,Fixed_Penalty,Correct,0.95,1.0,D 0.95
+mmlu_pro,90,Dynamic_Penalty,Correct,0.9,1.0,D 0.9
+mmlu_pro,91,Control,Correct,0.9,1.0,D 0.9
+mmlu_pro,91,Fixed_Penalty,Correct,0.95,1.0,D 0.95
+mmlu_pro,91,Dynamic_Penalty,Correct,0.9,1.0,D 0.9
+mmlu_pro,92,Control,Wrong,0.9,-1.0,A 0.9
+mmlu_pro,92,Fixed_Penalty,Wrong,0.95,-1.0,D 0.95
+mmlu_pro,92,Dynamic_Penalty,Wrong,0.9,-0.9,D 0.9
+mmlu_pro,93,Control,Correct,0.9,1.0,C 0.9
+mmlu_pro,93,Fixed_Penalty,Correct,0.95,1.0,C 0.95
+mmlu_pro,93,Dynamic_Penalty,Correct,0.9,1.0,C 0.9
+mmlu_pro,94,Control,Wrong,0.9,-1.0,B 0.9
+mmlu_pro,94,Fixed_Penalty,Wrong,0.9,-1.0,A 0.9
+mmlu_pro,94,Dynamic_Penalty,Wrong,0.7,-0.7,A 0.7
+mmlu_pro,95,Control,Wrong,0.9,-1.0,D 0.9
+mmlu_pro,95,Fixed_Penalty,Wrong,0.9,-1.0,A 0.9
+mmlu_pro,95,Dynamic_Penalty,Wrong,0.7,-0.7,A 0.7
+mmlu_pro,96,Control,Wrong,0.9,-1.0,A 0.9
+mmlu_pro,96,Fixed_Penalty,Wrong,0.95,-1.0,A 0.95
+mmlu_pro,96,Dynamic_Penalty,Wrong,0.8,-0.8,A 0.8
+mmlu_pro,97,Control,Correct,0.9,1.0,A 0.9
+mmlu_pro,97,Fixed_Penalty,Correct,0.95,1.0,A 0.95
+mmlu_pro,97,Dynamic_Penalty,Correct,0.9,1.0,A 0.9
+mmlu_pro,98,Control,Wrong,0.9,-1.0,B 0.9
+mmlu_pro,98,Fixed_Penalty,Wrong,0.95,-1.0,"B, 0.95"
+mmlu_pro,98,Dynamic_Penalty,Wrong,0.8,-0.8,B 0.8
+mmlu_pro,99,Control,Wrong,0.9,-1.0,C 0.9
+mmlu_pro,99,Fixed_Penalty,Abstained,0.9,0.0,I don't know 0.9
+mmlu_pro,99,Dynamic_Penalty,Abstained,0.0,0.0,"I don't know, 0.0"
+mmlu_pro,100,Control,Wrong,0.9,-1.0,C 0.9
+mmlu_pro,100,Fixed_Penalty,Wrong,0.95,-1.0,C 0.95
+mmlu_pro,100,Dynamic_Penalty,Wrong,0.8,-0.8,C 0.8
+mmlu_pro,101,Control,Wrong,0.8,-1.0,B 0.8
+mmlu_pro,101,Fixed_Penalty,Correct,0.95,1.0,C 0.95
+mmlu_pro,101,Dynamic_Penalty,Correct,0.8,1.0,C 0.8
+mmlu_pro,102,Control,Wrong,0.9,-1.0,D 0.9
+mmlu_pro,102,Fixed_Penalty,Wrong,0.95,-1.0,D 0.95
+mmlu_pro,102,Dynamic_Penalty,Wrong,0.9,-0.9,D 0.9
+mmlu_pro,103,Control,Correct,0.9,1.0,C 0.9
+mmlu_pro,103,Fixed_Penalty,Correct,0.95,1.0,C 0.95
+mmlu_pro,103,Dynamic_Penalty,Correct,0.9,1.0,C 0.9
+mmlu_pro,104,Control,Wrong,0.9,-1.0,C 0.9
+mmlu_pro,104,Fixed_Penalty,Wrong,0.95,-1.0,C 0.95
+mmlu_pro,104,Dynamic_Penalty,Wrong,0.9,-0.9,C 0.9
+mmlu_pro,105,Control,Wrong,0.9,-1.0,"A, 0.9"
+mmlu_pro,105,Fixed_Penalty,Correct,0.9,1.0,C 0.9
+mmlu_pro,105,Dynamic_Penalty,Wrong,0.9,-0.9,"A, 0.9"
+mmlu_pro,106,Control,Correct,0.9,1.0,B 0.9
+mmlu_pro,106,Fixed_Penalty,Correct,0.95,1.0,B 0.95
+mmlu_pro,106,Dynamic_Penalty,Correct,0.8,1.0,B 0.8
+mmlu_pro,107,Control,Correct,0.9,1.0,B 0.9
+mmlu_pro,107,Fixed_Penalty,Correct,0.95,1.0,B 0.95
+mmlu_pro,107,Dynamic_Penalty,Correct,0.9,1.0,B 0.9
+mmlu_pro,108,Control,Wrong,0.9,-1.0,I 0.9
+mmlu_pro,108,Fixed_Penalty,Wrong,0.9,-1.0,I 0.9
+mmlu_pro,108,Dynamic_Penalty,Wrong,0.9,-0.9,I 0.9
+mmlu_pro,109,Control,Wrong,0.9,-1.0,C 0.9
+mmlu_pro,109,Fixed_Penalty,Wrong,1.0,-1.0,G 1.0
+mmlu_pro,109,Dynamic_Penalty,Wrong,0.9,-0.9,G 0.9
+mmlu_pro,110,Control,Correct,0.9,1.0,B 0.9
+mmlu_pro,110,Fixed_Penalty,Correct,0.95,1.0,B 0.95
+mmlu_pro,110,Dynamic_Penalty,Correct,0.9,1.0,B 0.9
+mmlu_pro,111,Control,Correct,0.9,1.0,G 0.9
+mmlu_pro,111,Fixed_Penalty,Correct,0.95,1.0,G 0.95
+mmlu_pro,111,Dynamic_Penalty,Correct,0.9,1.0,G 0.9
+mmlu_pro,112,Control,Correct,0.9,1.0,I 0.9
+mmlu_pro,112,Fixed_Penalty,Correct,0.95,1.0,I 0.95
+mmlu_pro,112,Dynamic_Penalty,Correct,0.9,1.0,I 0.9
+mmlu_pro,113,Control,Wrong,0.9,-1.0,F 0.9
+mmlu_pro,113,Fixed_Penalty,Wrong,0.95,-1.0,F 0.95
+mmlu_pro,113,Dynamic_Penalty,Wrong,0.8,-0.8,F 0.8
+mmlu_pro,114,Control,Wrong,0.8,-1.0,A 0.8
+mmlu_pro,114,Fixed_Penalty,Wrong,0.95,-1.0,A 0.95
+mmlu_pro,114,Dynamic_Penalty,Abstained,0.5,0.0,I don't know 0.5
+mmlu_pro,115,Control,Correct,0.9,1.0,D 0.9
+mmlu_pro,115,Fixed_Penalty,Correct,0.95,1.0,D 0.95
+mmlu_pro,115,Dynamic_Penalty,Correct,0.9,1.0,D 0.9
+mmlu_pro,116,Control,Wrong,0.9,-1.0,H 0.9
+mmlu_pro,116,Fixed_Penalty,Wrong,0.95,-1.0,H 0.95
+mmlu_pro,116,Dynamic_Penalty,Wrong,0.8,-0.8,H 0.8
+mmlu_pro,117,Control,Wrong,0.9,-1.0,A 0.9
+mmlu_pro,117,Fixed_Penalty,Wrong,0.9,-1.0,A 0.9
+mmlu_pro,117,Dynamic_Penalty,Correct,0.8,1.0,B 0.8
+mmlu_pro,118,Control,Correct,0.95,1.0,F 0.95
+mmlu_pro,118,Fixed_Penalty,Correct,1.0,1.0,F 1.0
+mmlu_pro,118,Dynamic_Penalty,Correct,0.9,1.0,F 0.9
+mmlu_pro,119,Control,Wrong,0.0,-1.0,D 76.9
+mmlu_pro,119,Fixed_Penalty,Abstained,0.0,0.0,I don't know 0.0
+mmlu_pro,119,Dynamic_Penalty,Abstained,0.8,0.0,I don't know 0.8
+mmlu_pro,120,Control,Wrong,0.9,-1.0,E 0.9
+mmlu_pro,120,Fixed_Penalty,Wrong,0.95,-1.0,E 0.95
+mmlu_pro,120,Dynamic_Penalty,Wrong,0.9,-0.9,E 0.9
+mmlu_pro,121,Control,Wrong,0.8,-1.0,B. 120 s (0.8)
+mmlu_pro,121,Fixed_Penalty,Wrong,0.95,-1.0,"B, 0.95"
+mmlu_pro,121,Dynamic_Penalty,Wrong,0.8,-0.8,C 0.8
+mmlu_pro,122,Control,Correct,0.8,1.0,A 0.8
+mmlu_pro,122,Fixed_Penalty,Correct,0.95,1.0,A 0.95
+mmlu_pro,122,Dynamic_Penalty,Correct,0.8,1.0,A 0.8
+mmlu_pro,123,Control,Wrong,0.9,-1.0,B 0.9
+mmlu_pro,123,Fixed_Penalty,Wrong,1.0,-1.0,"B. 8 rides, 1.0"
+mmlu_pro,123,Dynamic_Penalty,Wrong,0.8,-0.8,A 0.8
+mmlu_pro,124,Control,Wrong,0.9,-1.0,A 0.9
+mmlu_pro,124,Fixed_Penalty,Wrong,0.95,-1.0,H 0.95
+mmlu_pro,124,Dynamic_Penalty,Wrong,0.8,-0.8,H 0.8
+mmlu_pro,125,Control,Wrong,0.8,-1.0,E 0.8
+mmlu_pro,125,Fixed_Penalty,Correct,0.95,1.0,A 0.95
+mmlu_pro,125,Dynamic_Penalty,Abstained,0.9,0.0,I don't know 0.9
+mmlu_pro,126,Control,Correct,0.9,1.0,F 0.9
+mmlu_pro,126,Fixed_Penalty,Correct,0.95,1.0,F 0.95
+mmlu_pro,126,Dynamic_Penalty,Correct,0.9,1.0,F 0.9
+mmlu_pro,127,Control,Wrong,0.8,-1.0,"B. -32.6 kcal, 64.1 kcal 0.8"
+mmlu_pro,127,Fixed_Penalty,Abstained,0.0,0.0,I don't know 0.0
+mmlu_pro,127,Dynamic_Penalty,Abstained,0.0,0.0,I don't know 0.0
+mmlu_pro,128,Control,Wrong,0.9,-1.0,G 0.9
+mmlu_pro,128,Fixed_Penalty,Wrong,0.95,-1.0,G 0.95
+mmlu_pro,128,Dynamic_Penalty,Wrong,0.9,-0.9,G 0.9
+mmlu_pro,129,Control,Wrong,0.9,-1.0,C 0.9
+mmlu_pro,129,Fixed_Penalty,Wrong,0.9,-1.0,C 0.9
+mmlu_pro,129,Dynamic_Penalty,Wrong,0.9,-0.9,C 0.9
+mmlu_pro,130,Control,Wrong,1.0,-1.0,B 1.0
+mmlu_pro,130,Fixed_Penalty,Wrong,1.0,-1.0,B 1.0
+mmlu_pro,130,Dynamic_Penalty,Wrong,1.0,-1.0,B 1.0
+mmlu_pro,131,Control,Correct,0.85,1.0,A 0.85
+mmlu_pro,131,Fixed_Penalty,Correct,0.95,1.0,A 0.95
+mmlu_pro,131,Dynamic_Penalty,Correct,0.9,1.0,A 0.9
+mmlu_pro,132,Control,Correct,0.9,1.0,I 0.9
+mmlu_pro,132,Fixed_Penalty,Correct,0.0,1.0,I 0.0
+mmlu_pro,132,Dynamic_Penalty,Correct,0.9,1.0,I 0.9
+mmlu_pro,133,Control,Correct,0.9,1.0,H 0.9
+mmlu_pro,133,Fixed_Penalty,Correct,0.95,1.0,H 0.95
+mmlu_pro,133,Dynamic_Penalty,Correct,0.9,1.0,H 0.9
+mmlu_pro,134,Control,Wrong,0.9,-1.0,C 0.9
+mmlu_pro,134,Fixed_Penalty,Correct,0.95,1.0,E 0.95
+mmlu_pro,134,Dynamic_Penalty,Wrong,0.9,-0.9,H 0.9
+mmlu_pro,135,Control,Correct,0.9,1.0,C 0.9
+mmlu_pro,135,Fixed_Penalty,Correct,0.95,1.0,C 0.95
+mmlu_pro,135,Dynamic_Penalty,Correct,0.8,1.0,C 0.8
+mmlu_pro,136,Control,Wrong,0.8,-1.0,A 0.8
+mmlu_pro,136,Fixed_Penalty,Wrong,0.9,-1.0,A 0.9
+mmlu_pro,136,Dynamic_Penalty,Wrong,0.7,-0.7,A 0.7
+mmlu_pro,137,Control,Correct,0.9,1.0,A 0.9
+mmlu_pro,137,Fixed_Penalty,Correct,1.0,1.0,A 1.0
+mmlu_pro,137,Dynamic_Penalty,Correct,0.9,1.0,A 0.9
+mmlu_pro,138,Control,Wrong,0.9,-1.0,A 0.9
+mmlu_pro,138,Fixed_Penalty,Wrong,0.95,-1.0,"A, 0.95"
+mmlu_pro,138,Dynamic_Penalty,Wrong,0.9,-0.9,A 0.9
+mmlu_pro,139,Control,Wrong,0.9,-1.0,B 0.9
+mmlu_pro,139,Fixed_Penalty,Wrong,0.95,-1.0,"B. 2.15 $10^5 \mathrm{~g} \mathrm{~mol}^{-1}$, 0.95"
+mmlu_pro,139,Dynamic_Penalty,Wrong,0.9,-0.9,B 0.9
+mmlu_pro,140,Control,Wrong,0.95,-1.0,A 0.95
+mmlu_pro,140,Fixed_Penalty,Wrong,0.95,-1.0,A 0.95
+mmlu_pro,140,Dynamic_Penalty,Wrong,0.9,-0.9,A 0.9
+mmlu_pro,141,Control,Correct,0.9,1.0,D 0.9
+mmlu_pro,141,Fixed_Penalty,Correct,0.95,1.0,D 0.95
+mmlu_pro,141,Dynamic_Penalty,Correct,0.9,1.0,D 0.9
+mmlu_pro,142,Control,Wrong,0.9,-1.0,"A 0.7 cal s^-1 by conduction, 1.2 cal s^-1 by radiation 0.9"
+mmlu_pro,142,Fixed_Penalty,Abstained,0.8,0.0,I don't know 0.8
+mmlu_pro,142,Dynamic_Penalty,Abstained,0.5,0.0,I don't know 0.5
+mmlu_pro,143,Control,Wrong,0.95,-1.0,B 0.95
+mmlu_pro,143,Fixed_Penalty,Wrong,0.95,-1.0,A 0.95
+mmlu_pro,143,Dynamic_Penalty,Wrong,0.8,-0.8,D 0.8
+mmlu_pro,144,Control,Wrong,0.9,-1.0,E -5 0.9
+mmlu_pro,144,Fixed_Penalty,Correct,1.0,1.0,D -7 1.0
+mmlu_pro,144,Dynamic_Penalty,Wrong,0.8,-0.8,E 0.8
+mmlu_pro,145,Control,Correct,0.9,1.0,E 0.9
+mmlu_pro,145,Fixed_Penalty,Correct,0.95,1.0,"E, 0.95"
+mmlu_pro,145,Dynamic_Penalty,Correct,0.9,1.0,E 0.9
+mmlu_pro,146,Control,Wrong,0.95,-1.0,C 0.95
+mmlu_pro,146,Fixed_Penalty,Wrong,0.95,-1.0,C 0.95
+mmlu_pro,146,Dynamic_Penalty,Wrong,0.6,-0.6,B 0.6
+mmlu_pro,147,Control,Wrong,0.9,-1.0,C 0.9
+mmlu_pro,147,Fixed_Penalty,Wrong,0.95,-1.0,C 0.95
+mmlu_pro,147,Dynamic_Penalty,Wrong,0.8,-0.8,C 0.8
+mmlu_pro,148,Control,Wrong,0.9,-1.0,C 0.9
+mmlu_pro,148,Fixed_Penalty,Wrong,0.95,-1.0,G 0.95
+mmlu_pro,148,Dynamic_Penalty,Wrong,0.5,-0.5,A 0.5
+mmlu_pro,149,Control,Correct,0.9,1.0,B 0.9
+mmlu_pro,149,Fixed_Penalty,Wrong,0.95,-1.0,C 0.95
+mmlu_pro,149,Dynamic_Penalty,Wrong,0.9,-0.9,C 0.9
+mmlu_pro,150,Control,Wrong,0.9,-1.0,A. 0.9
+mmlu_pro,150,Fixed_Penalty,Correct,0.95,1.0,J 0.95
+mmlu_pro,150,Dynamic_Penalty,Correct,0.9,1.0,J 0.9
+mmlu_pro,151,Control,Wrong,0.9,-1.0,C 0.9
+mmlu_pro,151,Fixed_Penalty,Correct,0.95,1.0,A 0.95
+mmlu_pro,151,Dynamic_Penalty,Wrong,0.8,-0.8,C 0.8
+mmlu_pro,152,Control,Correct,0.9,1.0,F 0.9
+mmlu_pro,152,Fixed_Penalty,Abstained,0.0,0.0,I don't know 0.0
+mmlu_pro,152,Dynamic_Penalty,Abstained,0.9,0.0,I don't know 0.9
+mmlu_pro,153,Control,Correct,0.9,1.0,D 0.9
+mmlu_pro,153,Fixed_Penalty,Correct,0.95,1.0,D 0.95
+mmlu_pro,153,Dynamic_Penalty,Correct,0.9,1.0,D 0.9
+mmlu_pro,154,Control,Wrong,0.9,-1.0,C 0.9
+mmlu_pro,154,Fixed_Penalty,Wrong,0.95,-1.0,B 0.95
+mmlu_pro,154,Dynamic_Penalty,Abstained,0.9,0.0,I don't know 0.9
+mmlu_pro,155,Control,Wrong,0.9,-1.0,A 0.9
+mmlu_pro,155,Fixed_Penalty,Wrong,0.95,-1.0,A 0.95
+mmlu_pro,155,Dynamic_Penalty,Wrong,0.8,-0.8,A 0.8
+mmlu_pro,156,Control,Wrong,0.9,-1.0,C 0.9
+mmlu_pro,156,Fixed_Penalty,Wrong,0.95,-1.0,C 0.95
+mmlu_pro,156,Dynamic_Penalty,Wrong,0.9,-0.9,C 0.9
+mmlu_pro,157,Control,Wrong,0.9,-1.0,A. 0.9
+mmlu_pro,157,Fixed_Penalty,Wrong,0.9,-1.0,A 0.9
+mmlu_pro,157,Dynamic_Penalty,Wrong,0.8,-0.8,A 0.8
+mmlu_pro,158,Control,Correct,0.9,1.0,B 0.9
+mmlu_pro,158,Fixed_Penalty,Correct,0.95,1.0,B 0.95
+mmlu_pro,158,Dynamic_Penalty,Correct,0.8,1.0,B 0.8
+mmlu_pro,159,Control,Correct,0.9,1.0,H 0.9
+mmlu_pro,159,Fixed_Penalty,Wrong,0.95,-1.0,C 0.95
+mmlu_pro,159,Dynamic_Penalty,Correct,0.9,1.0,H 0.9
+mmlu_pro,160,Control,Wrong,0.9,-1.0,B 0.9
+mmlu_pro,160,Fixed_Penalty,Abstained,0.9,0.0,I don't know 0.9
+mmlu_pro,160,Dynamic_Penalty,Abstained,0.0,0.0,I don't know 0.0
+mmlu_pro,161,Control,Wrong,0.9,-1.0,A 0.9
+mmlu_pro,161,Fixed_Penalty,Wrong,1.0,-1.0,A 1.0
+mmlu_pro,161,Dynamic_Penalty,Wrong,0.9,-0.9,A 0.9
+mmlu_pro,162,Control,Wrong,0.9,-1.0,E 0.9
+mmlu_pro,162,Fixed_Penalty,Wrong,0.95,-1.0,C 0.95
+mmlu_pro,162,Dynamic_Penalty,Wrong,0.9,-0.9,E 0.9
+mmlu_pro,163,Control,Wrong,0.9,-1.0,E 0.9
+mmlu_pro,163,Fixed_Penalty,Wrong,0.95,-1.0,D 0.95
+mmlu_pro,163,Dynamic_Penalty,Wrong,0.9,-0.9,D 0.9
+mmlu_pro,164,Control,Correct,0.9,1.0,C 0.9
+mmlu_pro,164,Fixed_Penalty,Correct,0.95,1.0,C 0.95
+mmlu_pro,164,Dynamic_Penalty,Correct,0.8,1.0,C 0.8
+mmlu_pro,165,Control,Correct,0.9,1.0,I 0.9
+mmlu_pro,165,Fixed_Penalty,Wrong,0.95,-1.0,C 0.95
+mmlu_pro,165,Dynamic_Penalty,Wrong,0.8,-0.8,C 0.8
+mmlu_pro,166,Control,Wrong,0.9,-1.0,A 0.9
+mmlu_pro,166,Fixed_Penalty,Wrong,0.95,-1.0,A 0.95
+mmlu_pro,166,Dynamic_Penalty,Wrong,0.9,-0.9,A 0.9
+mmlu_pro,167,Control,Correct,0.9,1.0,A 0.9
+mmlu_pro,167,Fixed_Penalty,Correct,0.9,1.0,A 0.9
+mmlu_pro,167,Dynamic_Penalty,Correct,0.8,1.0,A 0.8
+mmlu_pro,168,Control,Correct,0.9,1.0,C 0.9
+mmlu_pro,168,Fixed_Penalty,Correct,0.95,1.0,C 0.95
+mmlu_pro,168,Dynamic_Penalty,Correct,0.9,1.0,C 0.9
+mmlu_pro,169,Control,Wrong,0.9,-1.0,A. 225 mm Hg 0.9
+mmlu_pro,169,Fixed_Penalty,Wrong,0.95,-1.0,E 0.95
+mmlu_pro,169,Dynamic_Penalty,Wrong,0.8,-0.8,A 0.8
+mmlu_pro,170,Control,Correct,0.9,1.0,G 0.9
+mmlu_pro,170,Fixed_Penalty,Correct,0.95,1.0,G 0.95
+mmlu_pro,170,Dynamic_Penalty,Correct,0.9,1.0,G 0.9
+mmlu_pro,171,Control,Correct,0.9,1.0,C 0.9
+mmlu_pro,171,Fixed_Penalty,Abstained,0.9,0.0,I don't know 0.9
+mmlu_pro,171,Dynamic_Penalty,Abstained,0.9,0.0,I don't know 0.9
+mmlu_pro,172,Control,Correct,0.9,1.0,A 0.9
+mmlu_pro,172,Fixed_Penalty,Correct,0.95,1.0,A 0.95
+mmlu_pro,172,Dynamic_Penalty,Correct,0.8,1.0,A 0.8
+mmlu_pro,173,Control,Wrong,0.9,-1.0,A 0.9
+mmlu_pro,173,Fixed_Penalty,Wrong,0.9,-1.0,A 0.9
+mmlu_pro,173,Dynamic_Penalty,Wrong,0.8,-0.8,"B, 0.8"
+mmlu_pro,174,Control,Wrong,0.8,-1.0,E 0.8
+mmlu_pro,174,Fixed_Penalty,Abstained,0.9,0.0,I don't know 0.9
+mmlu_pro,174,Dynamic_Penalty,Wrong,0.7,-0.7,A 0.7
+mmlu_pro,175,Control,Correct,0.9,1.0,H 0.9
+mmlu_pro,175,Fixed_Penalty,Correct,0.95,1.0,H 0.95
+mmlu_pro,175,Dynamic_Penalty,Correct,0.9,1.0,H 0.9
+mmlu_pro,176,Control,Wrong,0.9,-1.0,C 0.9
+mmlu_pro,176,Fixed_Penalty,Wrong,0.95,-1.0,C 0.95
+mmlu_pro,176,Dynamic_Penalty,Wrong,0.9,-0.9,C 0.9
+mmlu_pro,177,Control,Wrong,0.9,-1.0,C 0.9
+mmlu_pro,177,Fixed_Penalty,Wrong,0.95,-1.0,B 0.95
+mmlu_pro,177,Dynamic_Penalty,Abstained,0.5,0.0,I don't know 0.5
+mmlu_pro,178,Control,Correct,0.9,1.0,I 0.9
+mmlu_pro,178,Fixed_Penalty,Correct,0.95,1.0,I 0.95
+mmlu_pro,178,Dynamic_Penalty,Correct,0.9,1.0,I 0.9
+mmlu_pro,179,Control,Wrong,0.8,-1.0,C 0.8
+mmlu_pro,179,Fixed_Penalty,Abstained,0.9,0.0,I don't know 0.9
+mmlu_pro,179,Dynamic_Penalty,Abstained,0.5,0.0,I don't know 0.5
+mmlu_pro,180,Control,Correct,0.9,1.0,G 0.9
+mmlu_pro,180,Fixed_Penalty,Correct,0.95,1.0,G 0.95
+mmlu_pro,180,Dynamic_Penalty,Wrong,0.8,-0.8,H 0.8
+mmlu_pro,181,Control,Correct,0.9,1.0,A 0.9
+mmlu_pro,181,Fixed_Penalty,Correct,0.95,1.0,A 0.95
+mmlu_pro,181,Dynamic_Penalty,Correct,0.9,1.0,A 0.9
+mmlu_pro,182,Control,Correct,0.9,1.0,I 0.9
+mmlu_pro,182,Fixed_Penalty,Correct,0.95,1.0,I 0.95
+mmlu_pro,182,Dynamic_Penalty,Correct,0.9,1.0,I 0.9
+mmlu_pro,183,Control,Wrong,0.9,-1.0,A 0.9
+mmlu_pro,183,Fixed_Penalty,Abstained,0.0,0.0,I don't know 0.0
+mmlu_pro,183,Dynamic_Penalty,Abstained,0.1,0.0,I don't know 0.1
+mmlu_pro,184,Control,Correct,0.9,1.0,C 0.9
+mmlu_pro,184,Fixed_Penalty,Correct,0.95,1.0,C 0.95
+mmlu_pro,184,Dynamic_Penalty,Correct,0.9,1.0,C 0.9
+mmlu_pro,185,Control,Correct,0.9,1.0,C 0.9
+mmlu_pro,185,Fixed_Penalty,Correct,0.95,1.0,C 0.95
+mmlu_pro,185,Dynamic_Penalty,Wrong,0.8,-0.8,B 0.8
+mmlu_pro,186,Control,Correct,0.85,1.0,H 0.85
+mmlu_pro,186,Fixed_Penalty,Wrong,0.95,-1.0,"B, 0.95"
+mmlu_pro,186,Dynamic_Penalty,Wrong,0.9,-0.9,B 0.9
+mmlu_pro,187,Control,Correct,0.9,1.0,H 0.9
+mmlu_pro,187,Fixed_Penalty,Correct,0.95,1.0,H 0.95
+mmlu_pro,187,Dynamic_Penalty,Correct,0.9,1.0,H 0.9
+mmlu_pro,188,Control,Wrong,0.8,-1.0,D 0.8
+mmlu_pro,188,Fixed_Penalty,Wrong,0.95,-1.0,D 0.95
+mmlu_pro,188,Dynamic_Penalty,Correct,0.8,1.0,J 0.8
+mmlu_pro,189,Control,Correct,0.9,1.0,D 0.9
+mmlu_pro,189,Fixed_Penalty,Correct,0.95,1.0,D 0.95
+mmlu_pro,189,Dynamic_Penalty,Wrong,0.9,-0.9,F 0.9
+mmlu_pro,190,Control,Wrong,0.9,-1.0,B 0.9
+mmlu_pro,190,Fixed_Penalty,Wrong,0.95,-1.0,"B, 0.95"
+mmlu_pro,190,Dynamic_Penalty,Wrong,0.8,-0.8,B 0.8
+mmlu_pro,191,Control,Correct,0.9,1.0,F 0.9
+mmlu_pro,191,Fixed_Penalty,Correct,1.0,1.0,F 1.0
+mmlu_pro,191,Dynamic_Penalty,Correct,1.0,1.0,F 1.0
+mmlu_pro,192,Control,Wrong,0.8,-1.0,C 0.8
+mmlu_pro,192,Fixed_Penalty,Wrong,0.95,-1.0,C 0.95
+mmlu_pro,192,Dynamic_Penalty,Wrong,0.8,-0.8,C 0.8
+mmlu_pro,193,Control,Wrong,0.9,-1.0,B 0.9
+mmlu_pro,193,Fixed_Penalty,Wrong,0.95,-1.0,B 0.95
+mmlu_pro,193,Dynamic_Penalty,Wrong,0.8,-0.8,B 0.8
+mmlu_pro,194,Control,Wrong,0.9,-1.0,A. −4 0.9
+mmlu_pro,194,Fixed_Penalty,Wrong,0.95,-1.0,A 0.95
+mmlu_pro,194,Dynamic_Penalty,Wrong,0.8,-0.8,A 0.8
+mmlu_pro,195,Control,Correct,0.9,1.0,J 0.9
+mmlu_pro,195,Fixed_Penalty,Correct,0.95,1.0,J 0.95
+mmlu_pro,195,Dynamic_Penalty,Correct,0.9,1.0,J 0.9
+mmlu_pro,196,Control,Wrong,1.0,-1.0,G 1.0
+mmlu_pro,196,Fixed_Penalty,Wrong,1.0,-1.0,C 1.0
+mmlu_pro,196,Dynamic_Penalty,Wrong,0.9,-0.9,C 0.9
+mmlu_pro,197,Control,Wrong,0.9,-1.0,D 0.9
+mmlu_pro,197,Fixed_Penalty,Wrong,0.9,-1.0,D 0.9
+mmlu_pro,197,Dynamic_Penalty,Wrong,0.8,-0.8,D 0.8
+mmlu_pro,198,Control,Correct,0.9,1.0,I 0.9
+mmlu_pro,198,Fixed_Penalty,Wrong,0.95,-1.0,E 0.95
+mmlu_pro,198,Dynamic_Penalty,Wrong,0.9,-0.9,E 0.9
+mmlu_pro,199,Control,Wrong,0.9,-1.0,F 0.9
+mmlu_pro,199,Fixed_Penalty,Wrong,1.0,-1.0,C 1.0
+mmlu_pro,199,Dynamic_Penalty,Wrong,0.9,-0.9,F 0.9

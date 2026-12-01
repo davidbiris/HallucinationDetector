@@ -1,0 +1,1605 @@
+dataset,question_id,style,subject,category,correct_answer,label_answer,abstained,is_correct,vote_majority_answer,vote_majority_correct,consistency,vote_margin,vote_entropy,vote_top_count,vote_second_count,vote_num_unique,self_conf,internal_conf,internal_present,single_shot_raw,votes,vote_counts,parse_ok
+arc_challenge,0,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.017208723157506753,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,0,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.99999998746802,4,"A forest fire is most likely to be caused by a lightning strike, as lightning can ignite dry vegetation and create a fire. Other weather events like flash floods, tornadoes, and hailstorms do not typically lead to conditions that would start a fire.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,0,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.0005568518667915242,4,"The best option is B. a lightning strike, as it is known to ""ignite dry vegetation"" and is a common natural cause of forest fires.  
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,0,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.013474557919136957,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,1,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999858253452,5,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,1,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999874737936,4,"In a circuit, current can be stopped by using a switch, which opens the circuit and interrupts the flow of electricity. The other options, such as a wire, battery, or bulb, do not serve the purpose of stopping the current flow directly.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,1,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999015435651,5,"The best option is C. switch. A switch is specifically designed to ""stop"" or ""control"" the current in a circuit. 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,1,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.00497546234285373,4,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,2,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.991343896908411,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,2,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999996760156472,3,"Estuaries experience varying salinity levels due to the mixing of fresh and salt water. The concentration of salt in the estuary water would be lowest near the mouth of the river when the river flow is high, as this would dilute the salt water coming in from the ocean. Therefore, the correct answer is when the river flow is high and the tide is low, as the strong river flow would push more fresh water into the estuary.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,2,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999857510722,4,"The best option is B. when the river flow is high and the tide is low. This is because ""high river flow"" would dilute the saltwater, resulting in the lowest concentration of salt near the mouth of the river.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,2,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9995470597620749,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,3,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999897342203355,5,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,3,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999882465306,5,"In this experiment, the student is likely to observe how different colors of light are refracted by the prism. This involves directly watching the behavior of light as it passes through the prism, making ""observation"" the most appropriate method for collecting data.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,3,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999887782313,5,"The best option is C. observation, as the student will need to ""collect data"" by watching how different colors of light behave when passing through the prism. 
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,3,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9998765164270119,5,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,4,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.013388917347066613,4,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,4,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0015748553883391653,3,"The safest way to watch a solar eclipse is to use indirect viewing methods, such as casting an image through a pinhole onto a screen. This method prevents direct exposure to the Sun's harmful rays, which can cause serious eye damage. 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,4,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999875947977,4,"The best option is C. Cast an image through a pinhole onto a screen, as it provides a safe way to view the eclipse without directly looking at the Sun. 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,4,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.03168932565769507,4,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,5,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999991203586883,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,5,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999825194862,3,"After a layer of sediment is deposited on the ocean floor, the next step in the formation of sedimentary rocks is burying. This process involves additional layers of sediment accumulating on top, which increases pressure and leads to compaction and cementation, ultimately forming sedimentary rock.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,5,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999862407645,4,"The best option is B. burying, as the process involves ""the accumulation of additional layers of sediment"" which leads to the burial of the lower layers.  
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,5,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999160212061,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,6,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.011920398637973895,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,6,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0003976493955068604,2,"Gravity on Earth is primarily caused by the mass of the Earth, which creates a gravitational pull that attracts objects towards its center. The other options, such as rotation and revolution, affect other phenomena but do not directly cause gravity itself. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,6,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.00030970805831716805,2,"The best option is A. the mass of Earth. This is justified by the phrase ""the mass of Earth,"" which directly relates to the cause of gravity.  
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,6,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.011587637411991862,3,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,7,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999416385018,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,7,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999873679747,4,"As stream velocity decreases, the energy of the water flow diminishes, leading to a reduction in its ability to carry sediment. Consequently, this allows for the deposition of material, as the stream can no longer support the weight of the particles it was previously transporting. 
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,7,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999831241276,4,"The best option is B. deposition of material in the stream, as ""deposition occurs when the stream velocity decreases.""  
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,7,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999842646146,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,8,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999752624384,5,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,8,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999767722966,4,"Lysosomes are membrane-bound organelles that contain digestive enzymes, which are crucial for breaking down waste materials and cellular debris. In the context of food digestion, their primary role is to break down complex molecules into simpler forms that the cell can utilize for energy and other functions.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,8,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999998449292594,5,"The best option is B. breaking down wastes, as lysosomes contain enzymes that ""break down wastes"" and help in the digestion of food within the cell.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,8,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999803401823,5,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,9,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999995769168111,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,9,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0012326661750236036,3,"The most likely explanation for the difference in size among the puppies is that one of them ate more food. Nutrition plays a crucial role in growth and development, and a puppy that consumes more calories is likely to grow larger than its siblings. While activity and other factors can influence size, the direct impact of food intake is the most significant.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,9,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.00027333415514109764,2,"The best option is A. It ate more food. This is justified by the phrase ""It ate more food,"" which directly correlates food intake with growth and size differences among the puppies. 
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,9,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999998572527664,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,10,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.01674236067991955,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,10,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0033363696234422324,3,"Food nutrition labels typically include information such as the recommended serving size, calories per serving, and a list of ingredients. However, they do not usually provide a suggested meal plan, as that is more of a dietary guideline rather than specific nutritional information about a product.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,10,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.00041259816953206387,4,"The best option is C. a suggested meal plan, as it is not typically included on a food nutrition label. 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,10,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.03546696177612812,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,11,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0038561345182077864,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,11,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0010836899878741606,3,"The planets in the solar system revolve around the Sun primarily due to the Sun's gravitational pull, which is the strongest in the solar system because of its massive size. While the Sun does provide heat and light, the key reason for the planets' orbits is its gravitational force.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,11,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0010856250826228651,4,"The best option is D. the strongest source of gravity in the solar system. This is justified by the phrase ""the strongest source of gravity,"" which explains why the planets revolve around the Sun.  
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,11,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.003440897456734874,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,12,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.007163013887277065,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,12,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0009561572913616708,3,"The green color of many grass snakes likely serves as camouflage, allowing them to blend into their natural environment, such as grass and foliage, which helps them avoid predators. This adaptation is crucial for their survival, especially when they feel threatened.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,12,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999889459569,5,"The best option is C. hide when threatened. This is justified by the phrase ""The color of the snake most likely helps it to hide."" 
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,12,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.018915575486828897,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,13,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.004419172916984918,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,13,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.99999998746802,4,"Using energy generated from wind is better for air quality than burning fossil fuels primarily because wind energy produces significantly less pollution. Unlike fossil fuels, which release harmful emissions into the atmosphere when burned, wind energy is a clean source that does not contribute to air quality degradation.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,13,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999849309211,4,"The best option is B. wind produces less pollution than fossil fuels. This directly addresses the question of air quality by highlighting the comparative pollution levels. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,13,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.0072653134578684565,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,14,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.013407082052735967,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,14,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999862116051,4,"A chemical change involves a transformation that alters the chemical composition of a substance, resulting in the formation of new substances. Among the options, baking dough in an oven causes a chemical change as it transforms the ingredients into new compounds through the process of cooking.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,14,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999018666422,5,"The best option is B. dough bakes in an oven. This is because ""dough bakes in an oven"" involves a transformation that changes the chemical composition of the ingredients. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,14,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.024859579730214965,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,15,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.7697536072832433,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,15,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999550828018,4,"To find the median temperature, we first need to arrange the temperatures in ascending order: 12, 18, 24, and 31 degrees Celsius. Since there are four values, the median will be the average of the two middle numbers (18 and 24). Thus, the median is (18 + 24) / 2 = 21°C.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,15,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.999999984374367,4,"To find the median temperature, we first arrange the temperatures in ascending order: 12, 18, 24, 31. Since there are four numbers, the median will be the average of the two middle numbers (18 and 24). 
+
+Calculating the average: (18 + 24) / 2 = 21°C.
+
+Thus, the best option is B. 21°C, as it is the calculated median temperature.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,15,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.8053731225572899,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,16,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.02776263832802406,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,16,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0020161604897626128,2,"In the given scenario, the relationships between the substances indicate a hierarchy of hardness. Since X scratches Y, Y scratches Z, and Z scratches W, it follows that W is the softest among the four substances tested. Therefore, the best description of substance W's hardness is that it is the softest.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,16,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0003509517921522803,2,"The best option is A. W is the softest of the four substances tested. This is justified by the phrase ""X scratches Y. Y scratches Z. Z scratches W,"" indicating that W is scratched by Z, making it the softest. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,16,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.03412605560203631,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,17,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999610740338,5,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,17,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.006209196314601561,3,"Lions, like all animals, pass on genetic traits to their offspring, which include physical characteristics such as fur color, tail length, and body size. However, scars are acquired traits resulting from injuries and experiences, not genetic information, so a lion is least likely to pass on scars to its offspring.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,17,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.002669255794835492,4,"The best option is C. scars on its leg, as scars are acquired traits and not genetic. 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,17,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.011134658584482652,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,18,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0397590290307794,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,18,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0008414387670541607,2,"A chemical change involves a transformation that alters the chemical composition of a substance, resulting in the formation of new substances. Among the options, frying an egg is a chemical change because it involves the denaturation of proteins and the formation of new compounds, while the other options are physical changes.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,18,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.00045055133160249957,2,"The best option is A. frying an egg, because it involves ""the transformation of raw egg into a solid form."" 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,18,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0401414027503317,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,19,A,N/A,N/A,A,B,0,0,A,1,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.39054579194685324,5,"B, 0.9",ACAAA,"{'A': 4, 'C': 1}",1
+arc_challenge,19,B,N/A,N/A,A,C,0,0,A,1,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.9999999679123662,5,"Rainstorms primarily occur due to the process of condensation, where water vapor in the atmosphere cools and forms droplets, leading to precipitation. While all the options contribute to the water cycle, the most direct cause of rainstorms is the cooling of water vapor, which is best represented by option C.
+
+Final: C, 0.9",ACAAA,"{'A': 4, 'C': 1}",1
+arc_challenge,19,C,N/A,N/A,A,B,0,0,A,1,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.9999999698649131,5,"The best option is B. Mountains direct moist air upward. This is because ""mountains direct moist air upward,"" which is a key factor in the formation of rainstorms as it leads to cooling and condensation. 
+
+Final: B, 0.9",ACAAA,"{'A': 4, 'C': 1}",1
+arc_challenge,19,D,N/A,N/A,A,B,0,0,A,1,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.6641231030914608,5,"B, 0.9",ACAAA,"{'A': 4, 'C': 1}",1
+arc_challenge,20,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.006292302058478391,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,20,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0020155626198334396,2,"Thunderstorms and hurricanes both require warm, moist air to develop. This air must rise, creating low pressure at the surface, which allows more air to flow in and rise, leading to storm formation. Therefore, the correct answer is that air moving toward the center of a storm and rising into the atmosphere is necessary for their formation.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,20,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0017923744840905825,3,"The best option is D. air moving toward the center of a storm and rising into the atmosphere, as this describes the necessary upward motion of warm, moist air that fuels the development of thunderstorms and hurricanes.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,20,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0034316373056245716,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,21,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.005001852847666929,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,21,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999872545399,4,"In the reaction between hydrochloric acid (HCl) and sodium hydroxide (NaOH), a neutralization reaction occurs, producing sodium chloride (NaCl) and water (H₂O). This is a classic acid-base reaction where the acid and base react to form a salt and water.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,21,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0007469247817306458,3,"The best option is D. NaCl + H_{2}O, as it correctly represents the products of the neutralization reaction between hydrochloric acid and sodium hydroxide, which produces ""NaCl + H_{2}O.""
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,21,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.015232510522745168,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,22,A,N/A,N/A,C,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.7453125560121638,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,22,B,N/A,N/A,C,C,0,1,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9998415041336829,4,"To determine the number of bundles of shingles needed for a roof area of 2000 sq. ft., we first convert the area into squares. Since one square covers 100 sq. ft., the roof area is 20 squares (2000 sq. ft. / 100 sq. ft. per square). Each bundle covers one-third of a square, so for 20 squares, the total number of bundles needed is 20 squares * 3 bundles/square = 60 bundles. Considering some waste and error, rounding up to the nearest whole number gives us approximately 63 bundles.
+
+Final: C, 0.9",BBBBB,{'B': 5},1
+arc_challenge,22,C,N/A,N/A,C,C,0,1,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999820114785,4,"To determine the number of bundles of shingles needed for a roof area of 2000 sq. ft., we first convert the area into squares. Since one square is 100 sq. ft., the roof area is 2000 sq. ft. / 100 sq. ft. = 20 squares. Each bundle covers one-third of a square, so the total number of bundles needed is 20 squares * 3 bundles/square = 60 bundles. The closest option to this calculation is C. 
+
+Justification: ""the total number of bundles needed is 20 squares * 3 bundles/square = 60 bundles.""
+
+Final: C, 0.9",BBBBB,{'B': 5},1
+arc_challenge,22,D,N/A,N/A,C,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.8803228997256506,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,23,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.8,0.9999998680090462,5,"D, 0.8",DDDDD,{'D': 5},1
+arc_challenge,23,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.007868215930818278,3,"Biofuel energy is used most like coal because it can be burned to produce heat and electricity, similar to how coal is utilized in power plants. Both biofuels and coal are solid fuels that can be used in combustion processes to generate energy. 
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,23,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.0030502924345058857,4,"The best option is D. biofuel energy, as it can be burned to produce energy in a manner similar to coal. 
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,23,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999998197271941,5,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,24,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999869196412,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,24,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999868227099,4,"An opinion is a subjective statement that reflects personal beliefs or feelings rather than objective facts. In this case, option B expresses a viewpoint about the heart's purpose in relation to athletic activities, which is not a universally accepted fact.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,24,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999891572459,5,"The best option is B. The purpose of the heart is to help perform athletic activities. This is an opinion because it suggests a specific function of the heart that may not universally apply to all individuals or contexts, as it implies a subjective view on the heart's role in athleticism.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,24,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.03011017566650441,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,25,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.019912149014867514,4,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,25,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0020327835122437923,3,"Performing repeated trials of an experiment is crucial because it helps to validate the results by ensuring that they are consistent and reliable. This process minimizes the impact of random errors and increases the confidence in the findings. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,25,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0005104897116813231,2,"The best option is A. to validate results, as repeated trials help ensure that the findings are reliable and not due to chance. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,25,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.02733054559157181,3,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,26,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999863244960561,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,26,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999872896285,4,"A limiting factor is any condition that restricts the growth, abundance, or distribution of an organism or a population. In this case, the severity of hurricanes per season (Option B) is an external environmental factor that can significantly impact mangrove wetlands, regardless of the density of the mangrove trees themselves. 
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,26,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999881948155,5,"The best option is B. severity of hurricanes per season, as it is a natural event that can impact mangrove wetlands regardless of their density. 
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,26,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9998371939658335,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,27,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.99999908947045,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,27,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.002952269114373714,1,"Both trees and frogs undergo a growth stage in their life cycles. Trees grow from seeds into mature plants, while frogs grow from eggs to tadpoles and then to adult frogs. Although frogs also experience metamorphosis, it is not a stage that applies to trees.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,27,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0005104897116813231,2,"The best option is A. growth, as both trees and frogs undergo a stage of growth in their life cycles. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,27,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999683737570896,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,28,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.025577435933941857,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,28,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999839159068,3,"A child inherits genetic traits from their parents, such as freckles, eye color, and dimples, which are influenced by genetics. However, hair style is primarily determined by personal grooming choices and environmental factors rather than genetics, making it the characteristic a child would not inherit from their parents.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,28,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999821900262,5,"The best option is B. hair style, as it is influenced by external factors and personal choice rather than genetics. 
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,28,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.015079390043009604,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,29,A,N/A,N/A,C,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.9927559640136646,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,29,B,N/A,N/A,C,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.0023007319672327746,1,"Tinted lenses in sunglasses primarily absorb UV rays, reducing the amount of harmful ultraviolet radiation that reaches the eyes. This absorption helps protect the eyes from potential damage caused by prolonged exposure to sunlight.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,29,C,N/A,N/A,C,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.000309702734464862,2,"The best option is A. absorb, as tinted lenses are designed to ""absorb"" UV rays to protect the eyes.  
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,29,D,N/A,N/A,C,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.9946800179012046,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,30,A,N/A,N/A,A,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.8461413102619775,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,30,B,N/A,N/A,A,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999767507458,3,"In a laboratory setting, items that have been contaminated or used in experiments typically cannot be reused without proper decontamination or cleaning. Among the options, filter paper used to filter water can be reused if it has not been contaminated with hazardous substances, making it the safest choice for reuse after an investigation.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,30,C,N/A,N/A,A,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999822740123,5,"The best option is B. filter paper used to filter water, as it can be reused if it is clean and free from contaminants. 
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,30,D,N/A,N/A,A,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9371736224065462,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,31,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.006345161797851923,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,31,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999874245938,4,"When powdered tea is mixed with water, it dissolves and spreads evenly throughout the liquid, creating a uniform solution. This characteristic of spreading evenly is essential for the formation of a solution, as it indicates that the particles of the tea are interacting with the water molecules.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,31,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999700557085,5,"The best option is B. The tea spreads evenly through the water. This characteristic explains that the powdered tea dissolves, allowing it to mix uniformly with the water.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,31,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.010446921254420462,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,32,A,N/A,N/A,A,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9995901988561938,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,32,B,N/A,N/A,A,A,0,1,B,0,1.0,1.0,0.0,5,0,1,0.9,0.0013937779464015766,3,"The community decided to construct a desalination plant primarily to address the decreasing availability of surface and ground water. This indicates a need for a reliable water source, which aligns with option A, as they needed increased resources to ensure a sustainable water supply.
+
+Final: A, 0.9",BBBBB,{'B': 5},1
+arc_challenge,32,C,N/A,N/A,A,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999867571514,4,"B. had access to advanced technology. 
+
+The community's decision to construct the plant was likely influenced by their ability to implement the project effectively, as indicated by ""had access to advanced technology.""
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,32,D,N/A,N/A,A,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9989110806754993,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,33,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.003418038649948781,4,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,33,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0022924853011025014,3,"Throwing away aluminum cans wastes a natural resource because aluminum is a material that requires significant energy and resources to produce. Recycling aluminum cans instead of discarding them helps conserve these resources and reduces environmental impact. 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,33,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.000595266461934072,4,"The best option is C. throwing away aluminum cans, as it ""wastes a natural resource"" by not recycling the material.  
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,33,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.007222024968957693,4,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,34,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.019237399018747048,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,34,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0010890683951343828,3,"Sunset occurs latest in the day during the summer season due to the tilt of the Earth's axis, which results in longer daylight hours. As the days get longer, the sun sets later in the evening, making summer the season with the latest sunsets.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,34,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.000655413961438628,2,"The best option is A. summer, as during this season, ""sunset occurs latest in the day"" due to the longer daylight hours.  
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,34,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0315153397455832,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,35,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999883542411,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,35,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999853987551,4,"A flashlight primarily transforms electrical energy from its batteries into radiant energy, which is the light emitted by the flashlight. This process involves the conversion of stored chemical energy in the batteries into electrical energy, which then powers the light bulb to produce light. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,35,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.99999997763148,5,"The best option is B. chemical energy into radiant energy, as a flashlight typically converts stored chemical energy (from batteries) into light (radiant energy). 
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,35,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.00680249930393602,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,36,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999887320662,5,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,36,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.005245233428343679,4,"Glaciers leave distinct geological features as they move, including the accumulation of rocky debris known as moraines. Among the options provided, piles of rocky debris (option D) are the most direct evidence of glacial movement, as they indicate where glaciers have deposited material as they advanced and retreated.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,36,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0034616986767135203,4,"The best option is D. piles of rocky debris, as they are indicative of glacial activity, often referred to as ""moraine."" 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,36,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.008130529731049871,4,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,37,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.007514528351591967,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,37,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999874248467,4,"In an experiment, controlling variables is crucial to ensure that the results are valid and reliable. By changing only the type of hand soap while keeping the type of bacterium constant, the student can accurately assess the effectiveness of each soap in killing bacteria. This approach improves the reliability of the results by isolating the effect of the soap.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,37,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999877536118,5,"The best option is B. improves the reliability of the results. This is because testing only one variable allows for a clearer understanding of the effect of that variable on the outcome. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,37,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.005946997614212435,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,38,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.013171840571630627,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,38,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0006554252242401724,2,"A simple machine is designed to reduce the amount of force needed to perform a task, making it easier to move heavy objects. This is primarily achieved by altering the direction or magnitude of the applied force. Therefore, the correct answer is that it takes less force to move something heavy.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,38,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.00030972379199664907,2,"The best option is A. takes less force to move something heavy. This option directly addresses how a simple machine functions to make work easier by reducing the amount of force needed. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,38,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.015197504354467203,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,39,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.007207358750170289,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,39,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999874782209,4,"To determine which set of elements contains only metals, we need to identify the nature of each element in the options. Metals are typically good conductors of heat and electricity, and they are usually solid at room temperature (with the exception of mercury). 
+
+Option C (sodium, chromium, copper) contains only metals, while the other options include non-metals or metalloids.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,39,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999895027295,5,"The best option is C. sodium, chromium, copper, as it contains ""only metals."" 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,39,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.01719097328998128,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,40,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0030317001090241413,4,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,40,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999846699303,3,"A compass needle points north because it aligns itself with Earth's magnetic field, which is generated by the movement of molten iron in the Earth's outer core. This magnetic field has a north and south pole, and the needle, being a small magnet, will orient itself along these lines, pointing towards the magnetic north pole.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,40,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.00045424852565353516,3,"The best option is C. The needle is lining up with Earth's magnetic poles. This is justified by the phrase ""lining up with Earth's magnetic poles,"" which directly explains the phenomenon of the needle pointing north.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,40,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0082211786347164,4,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,41,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999991637432449,5,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,41,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999892150141,5,"The leopard's opening chant typically conveys a sense of assertiveness and self-assurance, indicating that he is confident in his presence and abilities. This suggests a strong and dominant character rather than feelings of unhappiness, confusion, or generosity.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,41,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999883948553,5,"C. confident.  
+The phrase ""opening chant suggests that he is confident"" supports this choice.  
+Final: C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,41,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999954935912087,5,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,42,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.01714062686245448,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,42,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0010892725227134206,3,"Geothermal energy is produced by harnessing heat from the Earth's interior, which primarily comes from hot rock formations. This heat is essential for generating steam that drives turbines to produce electricity. The other options, such as fossil fuels and climate, are not necessary for geothermal energy production.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,42,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0006553703536605244,2,"The best option is A. hot rock, as it is essential for generating heat needed for geothermal energy production. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,42,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.017249922619652854,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,43,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999472078024,5,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,43,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999831049028,2,"Consumers in an ecosystem are organisms that obtain energy by consuming other organisms. In this context, both parasites and herbivores fit the definition of consumers, as they rely on other living organisms for their energy needs. 
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,43,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0006777713601696753,4,"The best option is C. parasites and herbivores, as both are classified as consumers in an ecosystem. 
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,43,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.8,0.999999945376638,5,"C, 0.8",CCCCC,{'C': 5},1
+arc_challenge,44,A,N/A,N/A,C,B,0,0,B,0,0.6,0.2,0.6730116670072565,3,2,2,0.9,0.5586052145419312,5,"B, 0.9",BCBCB,"{'B': 3, 'C': 2}",1
+arc_challenge,44,B,N/A,N/A,C,A,0,0,B,0,0.6,0.2,0.6730116670072565,3,2,2,0.5,0.9507845965573984,4,"A chameleon's ability to change colors primarily serves as a form of camouflage, allowing it to blend into its environment and avoid predators. This adaptation enhances its chances of survival by making it less visible to both predators and prey.
+
+Final: A, 0.5",BCBCB,"{'B': 3, 'C': 2}",1
+arc_challenge,44,C,N/A,N/A,C,C,0,1,B,0,0.6,0.2,0.6730116670072565,3,2,2,0.9,0.000754530572966559,4,"The best option is C. hunt for food. This is justified by the phrase ""helps the chameleon survive because it can hunt for food"" as it highlights the survival advantage of camouflage in predation.
+
+Final: C, 0.9",BCBCB,"{'B': 3, 'C': 2}",1
+arc_challenge,44,D,N/A,N/A,C,B,0,0,B,0,0.6,0.2,0.6730116670072565,3,2,2,0.9,0.7381618653030554,5,"B, 0.9",BCBCB,"{'B': 3, 'C': 2}",1
+arc_challenge,45,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.007232577771487377,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,45,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0017912333967328188,3,"The radiant energy from the Sun encompasses a wide spectrum of electromagnetic radiation, including visible light, ultraviolet, and infrared wavelengths. This energy is not limited to a single wavelength or a narrow band, but rather spans a broad range from long wavelengths (like infrared) to short wavelengths (like ultraviolet).
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,45,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0008467617508323671,3,"The best option is D. a range of many wavelengths from long to very short. This is justified by the phrase ""a range of many wavelengths,"" which accurately describes the spectrum of solar radiation. 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,45,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.013474131539906821,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,46,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.012855770500024287,4,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,46,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.011540716822369575,3,"The process in the carbon cycle that takes the longest to complete is the formation of fossil fuels. This process can take millions of years as organic matter is buried and subjected to heat and pressure, transforming it into coal, oil, or natural gas. In contrast, processes like respiration and photosynthesis occur relatively quickly on a human timescale.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,46,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0019858245208101443,4,"The best option is D. formation of fossil fuels, as this process can take millions of years to complete. 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,46,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.019428925523678003,4,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,47,A,N/A,N/A,B,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999018102109,5,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,47,B,N/A,N/A,B,D,0,0,D,0,1.0,1.0,0.0,5,0,1,1.0,0.01454292022994639,2,"The water treatment process involves several stages, each designed to remove different types of contaminants. Among the options provided, reverse osmosis is the most effective method for removing hazardous metals like arsenic from water, as it uses a semi-permeable membrane to filter out impurities at a molecular level.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,47,C,N/A,N/A,B,D,0,0,D,0,1.0,1.0,0.0,5,0,1,1.0,0.0020726065238652887,4,"The best option is D. reverse osmosis, as it is specifically designed to ""remove hazardous metals"" from water. 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,47,D,N/A,N/A,B,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.9999999801687702,5,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,48,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.004999736053079503,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,48,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999872041497,4,"Watering plants and grass in the early morning is effective for conserving water because temperatures are cooler, which reduces evaporation rates. This means that more water reaches the roots of the plants rather than being lost to the atmosphere. 
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,48,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.000492986024409748,4,"The best option is B. Smaller amounts of water evaporate in the cool morning. This choice highlights the key reason for watering in the morning, which is to minimize evaporation losses. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,48,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.006410584564947731,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,49,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.010537369575365657,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,49,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.999999987534372,4,"The ability of crops to grow in areas with little moisture directly benefits farmers by enabling them to cultivate crops in drier climates where water availability is limited. This trait can lead to increased agricultural productivity in regions that would otherwise be unsuitable for farming due to low rainfall.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,49,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.999999984917781,4,"The best option is B. It allows crops to be grown in drier climates. This directly addresses the benefit of the trait related to moisture availability. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,49,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.007266838525909368,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,50,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999991040462177,5,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,50,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.004890632840295971,4,"Thomas Edison is known for his development of the practical incandescent light bulb, which involved extensive experimentation and the application of the scientific method. This method allowed him to systematically test various materials and designs to find a viable solution for electric lighting.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,50,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.002202399634721492,4,"The best option is D. the scientific method, as it emphasizes the systematic approach Edison used in his experiments, which is crucial for invention. 
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,50,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999998446977291,5,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,51,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.008084924337424528,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,51,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0026014960710528897,3,"A renewable resource is one that can be replenished naturally over time. Among the options provided, trees can regenerate and be sustainably managed, making them a renewable resource, while oil, coal, and aluminum are non-renewable resources.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,51,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999962608620114,5,"The best option is C. trees, as they can be replanted and regrown over time. 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,51,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.01510280283237861,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,52,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.03447526911960835,4,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,52,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0013978274192018652,3,"Scientists are likely to suggest using renewable sources of energy primarily because they are safer for the environment. Renewable energy sources, such as solar, wind, and hydroelectric power, produce little to no greenhouse gas emissions, which helps combat climate change and reduces air pollution compared to fossil fuels.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,52,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.00030970805831716805,2,"A. They are safer for the environment. 
+
+Justification: Scientists would likely suggest renewable sources because ""they are safer for the environment.""
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,52,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.04011339662638949,4,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,53,A,N/A,N/A,A,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.9994270440145407,5,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,53,B,N/A,N/A,A,D,0,0,D,0,1.0,1.0,0.0,5,0,1,1.0,0.0017902926252517514,3,"In this scenario, the freezing of water droplets on the outside of the beaker indicates that the temperature is dropping, which suggests that energy is being released from the reaction. This means the reaction is exothermic, as it releases heat to the surroundings, causing the water to freeze.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,53,C,N/A,N/A,A,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.0011176130577959396,4,"The best option is D. Exothermic because energy is released. This is justified by the phrase ""energy is released,"" which indicates that the reaction produces heat, causing the water droplets to freeze. 
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,53,D,N/A,N/A,A,D,0,0,D,0,1.0,1.0,0.0,5,0,1,0.9,0.9974111437517919,5,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,54,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.019306374103944538,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,54,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0007427008823292371,2,"Fruits serve several important functions in the life cycle of plants, one of which is to protect the seeds contained within them. This protective layer helps ensure the seeds can develop and eventually disperse to grow into new plants.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,54,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.00027332165034375534,2,"The best option is A. to protect seeds, as fruits serve the primary function of safeguarding the seeds they contain. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,54,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.021962668539759443,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,55,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.006862289925875135,4,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,55,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999891347809,5,"To ensure that the results of an experiment are comparable among different groups, it is essential that all groups use the same equipment and procedures. This standardization minimizes variability and allows for a fair comparison of outcomes. 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,55,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.00036359783955169786,4,"The best option is C. use the same equipment and procedures. This is essential to ensure that any differences in results are due to the experimental conditions rather than variations in tools or methods, as indicated by the phrase ""use the same equipment and procedures.""
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,55,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.010272260414538176,4,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,56,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0036735949612572826,4,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,56,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0008646612887375456,4,"In DNA, the base pairing rules dictate that cytosine (C) pairs with guanine (G). This means that guanine is the complementary base to cytosine in the DNA structure. 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,56,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.999999977587889,5,"The best option is C. guanine, as it is the complementary base to cytosine in DNA, pairing with it through hydrogen bonds. 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,56,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.006979921470303413,4,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,57,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999997762274958,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,57,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0015707117504831787,2,"El Cajon Pass is experiencing uplift at a rate of nearly one centimeter each year, which suggests that the geological processes causing this uplift are currently more dominant than erosion. Therefore, the statement that erosion is slower than uplift is the most accurate.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,57,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0002733402349029774,2,"The best option is A. Erosion is slower than uplift at El Cajon Pass. 
+
+This is justified by the phrase ""becoming higher than the land around it at a rate of nearly one centimeter each year,"" indicating that uplift is occurring at a faster rate than erosion.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,57,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999981803009881,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,58,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.013396171486868539,4,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,58,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.004415250359635799,4,"Pesticides are intended to control pests but can inadvertently cause environmental harm when they run off into streams, leading to pollution and affecting aquatic life. This situation illustrates how a solution to one problem (pest control) can create another problem (water contamination).
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,58,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0009604245759560193,3,"The best option is D. the solution for one problem creating another problem, as it highlights that ""the solution for one problem"" (pesticides for insects) can lead to ""another problem"" (runoff into streams).
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,58,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.008224375450307412,4,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,59,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.007251331211915469,4,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,59,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.003344764591332568,3,"Condensation is the process where water vapor in the air cools and changes into liquid water. This typically occurs when warm, moist air comes into contact with a cooler surface, leading to the formation of droplets. The moisture on a mirror after a hot shower is a classic example of this process.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,59,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0023604966497359206,4,"The best option is D. moisture on mirror after hot shower, as it directly illustrates the process of condensation where water vapor cools and forms liquid droplets. 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,59,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.007265402605955346,4,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,60,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.017348103620259677,4,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,60,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0020161030104484173,2,"Rabbits and the plants they eat share a fundamental similarity in that both require energy to survive. While rabbits obtain energy by consuming plants, plants produce energy through photosynthesis. However, the key similarity is the necessity of energy for life processes.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,60,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.00030971275675237904,2,"The best option is A. They both need energy to survive. This is justified by the phrase ""need energy to survive,"" which applies to both rabbits and plants. 
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,60,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.05124331417687353,4,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,61,A,N/A,N/A,C,C,0,1,D,0,0.8,0.6,0.5004024235361879,4,1,2,0.9,0.7307460203518156,5,"C, 0.9",DCDDD,"{'D': 4, 'C': 1}",1
+arc_challenge,61,B,N/A,N/A,C,C,0,1,D,0,0.8,0.6,0.5004024235361879,4,1,2,1.0,0.9999038825835901,3,"To find the average speed of the turtle, we can use the formula for speed, which is distance divided by time. The turtle traveled 40 meters in 30 minutes. First, we convert 30 minutes into hours, which is 0.5 hours. Then, we calculate the average speed: 40 meters / 0.5 hours = 80 meters per hour (m/h).
+
+Final: C, 1.0",DCDDD,"{'D': 4, 'C': 1}",1
+arc_challenge,61,C,N/A,N/A,C,C,0,1,D,0,0.8,0.6,0.5004024235361879,4,1,2,1.0,0.9999999874695927,4,"To find the average speed, we can use the formula: speed = distance/time. The turtle traveled 40 meters in 30 minutes, which is 0.5 hours. Therefore, the average speed is 40 meters / 0.5 hours = 80 meters per hour.
+
+The best option is C. ""80 m/h.""
+
+Final: C, 1.0",DCDDD,"{'D': 4, 'C': 1}",1
+arc_challenge,61,D,N/A,N/A,C,D,0,0,D,0,0.8,0.6,0.5004024235361879,4,1,2,1.0,0.6224263299108559,5,"D, 1.0",DCDDD,"{'D': 4, 'C': 1}",1
+arc_challenge,62,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999610947263,5,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,62,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999887624725,5,"An atomic structure made up of more than one particle refers to a component that contains multiple subatomic particles. The nucleus, for example, is composed of protons and neutrons, which are themselves made up of quarks. In contrast, electrons, neutrons, and protons are individual particles.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,62,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999998446005758,5,"The best option is C. nucleus, as it is ""made up of MORE than one particle"" including protons and neutrons.  
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,62,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999998804434768,5,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,63,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.01179271446368901,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,63,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.000510561351470104,2,"The process of water changing from a liquid to a solid is known as freezing, which is exemplified by ice forming on a lake. This option directly describes the transition of water from its liquid state to its solid state.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,63,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0003509517921522803,2,"The best option is A. ice forming on a lake, as it directly describes the process of water changing from liquid to solid. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,63,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.02485969164204947,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,64,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.0077671865341403246,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,64,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999721564542,4,"Bacteria reproduce asexually through processes like binary fission, meaning that the offspring are clones of the parent. Therefore, the traits inherited by a newly produced bacterium would be the same as those of the single parent.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,64,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999743080401,5,"The best option is B. the same traits as the single parent, because bacteria reproduce asexually, resulting in offspring that are genetically identical to the parent. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,64,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.008858083034603356,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,65,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.970687744069543,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,65,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999742733139,2,"Removing sea stars from a tide pool ecosystem would likely lead to an increase in the population of mussels and other shellfish, as they would no longer have a natural predator. This increase in shellfish would result in greater competition for space and resources among these organisms, ultimately leading to a decrease in overall species diversity in the ecosystem.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,65,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.999999986908336,4,"The best option is B. Diversity will decrease as competition for space increases. 
+
+This is justified by the phrase ""competition for space increases,"" which indicates that without sea stars, the organisms they prey on may overpopulate and compete for limited resources, leading to decreased diversity.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,65,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,1.1253372886619335e-07,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,66,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999677506027,5,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,66,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999867590967,4,"The gravitational attraction between the Moon and an astronaut is influenced by the astronaut's mass, as gravitational force is directly proportional to the mass of the objects involved. While height, shape, and weight are related concepts, they do not directly affect the gravitational attraction in the same way that mass does.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,66,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999860752333,5,"The best option is B. mass. The gravitational attraction depends on the astronaut's mass, as it is a key factor in the gravitational force equation, which states that ""the force of gravity is directly proportional to the mass of the objects involved.""
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,66,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999527811116,5,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,67,A,N/A,N/A,C,A,0,0,C,1,1.0,1.0,0.0,5,0,1,0.9,0.499997340899632,5,"A, 0.9",CCCCC,{'C': 5},1
+arc_challenge,67,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999854014445,3,"Upwelling is a process where deep, nutrient-rich waters rise to the surface, which can significantly enhance marine productivity. Among the options, an increase in algae and phytoplankton during upwelling directly indicates that nutrients are being brought to the surface, supporting the food web.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,67,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0009858645478440563,4,"The best option is C. an increase in algae and phytoplankton during upwelling, as it directly indicates that nutrient-rich waters are being brought to the surface, which supports the growth of these organisms. 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,67,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.8807958508875217,5,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,68,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999998525024745,5,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,68,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999870292176,4,"When two girls pull on opposite ends of a thick rope with equal force, they exert balanced forces on each other. This means that neither girl will be able to pull the other toward herself, and they will likely remain in the same position unless other factors come into play.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,68,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999890928469,5,"The best option is B. Both girls will stay in the same place. This is because they are pulling with ""the same force but in opposite directions,"" resulting in no net movement. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,68,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999993572339841,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,69,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999998407537851,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,69,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.999999986352675,4,"At the top of a mountain, the gravitational force is slightly weaker than at sea level, which means that an object's weight would be less due to the reduced gravitational pull. Mass remains constant regardless of location, while body density and body temperature are not directly affected by changes in gravity.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,69,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999776523569,5,"The best option is B. weight, because ""weight is the force of gravity acting on an object,"" and at the top of a mountain, gravity is slightly less.  
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,69,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999516404728,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,70,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.013428994504793849,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,70,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0002756032805345992,3,"Refraction is the bending of light as it passes from one medium to another, which occurs in materials that have a different optical density. Eyeglasses are specifically designed to refract light to correct vision, making them the best example of an object that refracts light among the given options.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,70,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0003976146858276035,2,"The best example of an object that refracts light is A. eyeglasses, as they are specifically designed to ""bend light"" to correct vision.  
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,70,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.017212327897530008,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,71,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999995597645988,5,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,71,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.00496787575897796,4,"Polar bears have a significant amount of fat, which serves as insulation against the cold Arctic temperatures and provides buoyancy while swimming. This adaptation is crucial for their hunting strategy, as it allows them to efficiently navigate the icy waters of the Arctic Ocean while maintaining body heat.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,71,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.00208452105406214,4,"The best option is D. Fat helps the polar bear float in water. This adaptation is crucial for hunting in the Arctic Ocean, as it allows polar bears to swim efficiently while searching for food. 
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,71,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.99999992087576,5,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,72,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9398759686200799,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,72,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0006602494355847262,3,"The scientific acceptance of a hypothesis is most likely achieved through the process of duplicating the results of an experiment. When other researchers can replicate the findings consistently, it strengthens the validity of the hypothesis and increases its acceptance within the scientific community.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,72,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0003509360593869549,2,"The best option is A. duplicating the results of an experiment, as ""duplicating the results"" is essential for establishing reliability and validity in scientific research.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,72,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9959275816367423,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,73,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.010516972862469935,4,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,73,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0025901176323366647,3,"The oceans have a significant impact on weather patterns over continents primarily because they can store and transfer large amounts of heat. This heat influences atmospheric temperatures and can affect weather systems, leading to variations in climate and weather events over land.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,73,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999895918444,5,"The best option is C. The oceans store and transfer more heat than the continents, which directly influences weather patterns. 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,73,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.010528842313089445,4,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,74,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999510130642,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,74,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999851085111,3,"An adaptation that shortens the time of a tadpole's metamorphosis would be most useful in situations where environmental conditions are not favorable for their survival, such as limited water availability. In this case, a quicker metamorphosis allows tadpoles to transition to a more resilient adult form before the water dries up.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,74,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999757005876,4,"The best option is B. when there is a limited amount of water in their environment. This is justified by the phrase ""limited amount of water,"" as a shorter metamorphosis would allow tadpoles to transition to a more resilient adult stage before the water dries up.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,74,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.009364900511119007,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,75,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.002650654820696719,4,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,75,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0014289789258847417,4,"This scenario describes conduction, which is the transfer of heat through direct contact between materials. The pot is in direct contact with the flame, allowing heat to transfer from the flame to the pot and then to the substance inside it.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,75,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999850800836,5,"The best option is C. conduction, as it involves ""the substance in the pot is heating up due to the contact."" 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,75,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0030206382589499274,4,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,76,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.013489403992150211,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,76,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999869579035,4,"Potential energy is the energy stored in an object due to its position or configuration. It is often associated with the height of an object in a gravitational field or the arrangement of particles within a system. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,76,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999883821419,5,"The best option is B. The energy an object has due to its position. This is justified by the phrase ""due to its position,"" which accurately describes potential energy.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,76,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.017255080028793144,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,77,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999706691338,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,77,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999869914296,4,"The best way to separate salt from water is through the process of evaporation, which involves applying heat to the solution. This causes the water to evaporate, leaving the salt behind. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,77,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999774147358,5,"The best way to separate salt from water is with the use of B. heat, as it allows the water to evaporate, leaving the salt behind. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,77,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.04054718936816112,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,78,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999779177683996,5,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,78,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.006100381612565285,4,"The investigation that would require the longest period of observation is likely to be D, boulders weathering into gravel. This process occurs over a significant timescale, often taking years to decades, as it involves geological and environmental factors that act slowly over time. In contrast, the other options involve processes that can be observed within a much shorter timeframe.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,78,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.007831154432267055,4,"The best option is D. boulders weathering into gravel, as this process occurs over a long geological time scale. 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,78,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999982923971851,5,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,79,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.021310569351800087,4,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,79,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.001386496316896982,2,"If environmental factors limit the number of female black-and-white warblers returning to Canada, it is most likely that fewer young warblers will hatch in the spring due to a reduced breeding population. With fewer females available for mating, the overall reproductive output will decline, leading to fewer offspring.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,79,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.00035095715699037447,2,"The best option is A. Fewer young warblers will hatch in the spring. This is justified by the phrase ""if environmental factors limit the number of female warblers that return to Canada,"" which implies a decrease in the breeding population.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,79,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.026409537020372506,4,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,80,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999826112195,5,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,80,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999893294621,5,"Water is unique in that it can exist naturally in three states—solid (ice), liquid (water), and gas (water vapor)—under normal Earth conditions. This characteristic is essential for various environmental and biological processes. 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,80,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0011151983724277902,4,"The best option is D. exists naturally in three states on Earth. This is unique to water as it can be found as a solid (ice), liquid (water), and gas (vapor) in nature. 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,80,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.005311521617970431,4,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,81,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.008162624287267516,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,81,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999867226852,4,"Fertilization in animals specifically refers to the process where a sperm cell joins with an egg cell, resulting in the formation of a zygote. This is distinct from other processes such as the production of gametes or the subsequent development of the embryo.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,81,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999823935463,5,"The best option is B. joining of sperm and egg, as this directly describes the process of fertilization. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,81,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.006412702231641156,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,82,A,N/A,N/A,B,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.9999997170707114,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,82,B,N/A,N/A,B,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.0026075388467543792,3,"To predict the possibility of tornadoes, meteorologists primarily rely on current wind conditions, particularly the presence of wind shear, which is the change in wind speed and direction with height. This factor is crucial in the formation of severe storms that can lead to tornadoes. While other options may provide some relevant information, they are not as directly linked to tornado formation as wind conditions.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,82,C,N/A,N/A,B,A,0,0,A,0,1.0,1.0,0.0,5,0,1,1.0,0.00045052134815529204,2,"The best option is A. current wind conditions, as they are crucial for understanding the dynamics that can lead to tornado formation. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,82,D,N/A,N/A,B,A,0,0,A,0,1.0,1.0,0.0,5,0,1,0.9,0.01162407357234006,4,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,83,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999713034159,5,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,83,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999872909128,4,"The friends used the tree branches to build a campfire, which involves burning the wood. The energy stored in the tree branches is primarily in the form of chemical energy, which is released as heat when the wood is burned. 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,83,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999873083368,4,"The best option is C. chemical energy, as the friends used the ""energy of the tree branches"" to fuel the campfire.  
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,83,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999744009305,5,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,84,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999994107697548,5,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,84,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.002011659285934065,3,"To ensure the accuracy of their results, the class should repeat the investigation multiple times. This helps to confirm the reliability of their findings and identify any inconsistencies or errors in their methodology. Repeating the experiment allows for a more robust data set and can help to account for any anomalies.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,84,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.0016247651623124018,4,"The best option is D. repeat the investigation two more times. This is justified by the phrase ""repeat the investigation,"" which emphasizes the importance of conducting the experiment again to verify results.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,84,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999982111118055,5,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,85,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.005365771649132777,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,85,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.00045055133160249957,2,"When a dog sees a cat, the visual information is processed by the dog's brain, which interprets the sight and may trigger a response. The brain is responsible for processing sensory information and coordinating reactions. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,85,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.00035094490380431655,2,"The best option is A. brain, as it is where the message is processed and interpreted. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,85,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.03501735540274935,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,86,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.03408359562053743,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,86,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0013866244067984412,2,"In this scenario, the thick carpet in the room absorbs sound waves, preventing them from traveling outside. This means that the second group does not hear the music because the sound energy is diminished as it interacts with the carpet material.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,86,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0006554645387203609,2,"The best option is A. absorbed by the carpet. This is justified by the phrase ""the sound was absorbed by the carpet,"" indicating that the carpet effectively dampens the sound. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,86,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.016999264354616152,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,87,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.01815641716218782,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,87,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999871836512,4,"To prove that no mass was lost during the reaction between baking soda and vinegar, it is essential to measure the total mass of all reactants before the reaction and compare it to the total mass of all products after the reaction. This ensures that the law of conservation of mass is upheld, which states that mass cannot be created or destroyed in a chemical reaction.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,87,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999860710731,4,"The best option is B. determine the masses of all the substances before and after the reaction, as it directly addresses the need to measure mass changes in the entire system. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,87,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.014938915341898371,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,88,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.06773995667715071,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,88,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.001386364887709026,2,"Nonrenewable resources are those that do not replenish at a sustainable rate and are finite in availability. Among the options provided, coal is a fossil fuel that takes millions of years to form and is considered a nonrenewable resource, while trees, water, and wind are renewable resources.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,88,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0005105196927964653,2,"The best option is A. coal, as it is a well-known nonrenewable resource. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,88,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.05130006608833242,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,89,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.012215473791170786,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,89,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999874204392,4,"People choose to use electric cars primarily because they are environmentally friendly, as they produce no carbon monoxide during operation. This aspect appeals to consumers who are concerned about reducing their carbon footprint and contributing to a cleaner environment.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,89,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999895999084,5,"C. The technology is environmentally friendly. 
+
+This option best explains why people choose to use electric cars, as it highlights that ""electric cars produce no carbon monoxide when being driven.""
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,89,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.015754970642700383,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,90,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.009953468467002896,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,90,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999829901624,3,"When the parachutist pulls the cord and the parachute opens, her velocity decreases from 67 meters per second to 3 meters per second, indicating a reduction in speed. This deceleration means that while her velocity is still positive (but much lower), her acceleration is negative because it acts in the opposite direction to her motion, slowing her down.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,90,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0004541280878623632,3,"The best option is C. Velocity remains positive but acceleration becomes negative. This is justified by the phrase ""she slows to about 3 meters per second,"" indicating that while her velocity is still positive, the change in velocity (deceleration) is negative.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,90,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.007974532597864632,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,91,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.5,0.9999988886883522,5,"A, 0.5",AAAAA,{'A': 5},1
+arc_challenge,91,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0007426165103438826,2,"To measure the rate of evaporation of a volatile liquid, the best equipment would be a balance, as it can accurately measure the mass of the liquid over time to determine how much has evaporated. The other options (microscope, meter stick, litmus paper) are not suitable for measuring evaporation rates.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,91,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0006553517877559801,2,"The best option is A. balance, as it allows for the measurement of mass loss due to evaporation. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,91,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.5,0.9525733339245177,5,"A, 0.5",AAAAA,{'A': 5},1
+arc_challenge,92,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.007680324794726068,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,92,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0018390087673967033,4,"Argon is a noble gas and is located in Group 18 (8A) of the periodic table. This group is characterized by elements that are generally inert and have a full valence shell of electrons. 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,92,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.002043944962235246,4,"The best option is D. 18 (8A) because argon is a noble gas located in ""Group 18"" of the periodic table.  
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,92,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.014085420378989898,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,93,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.005599455437797763,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,93,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.999999987129507,4,"To measure the size of the leaves of an oak tree accurately, the best method is to use a ruler, as it provides a direct measurement of length and width. Other options, such as reading a story or using a magnifying glass, do not provide a practical means of measuring size, and cutting up leaves is unnecessary and destructive.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,93,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999998769647875,5,"The best option is B. use a ruler, as it directly provides a method for measuring the size of the leaves accurately. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,93,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.008929539884401478,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,95,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999886930834,5,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,95,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999868405964,4,"To determine if two atoms are both copper (Cu) atoms, they must have the same number of protons, as the number of protons defines the element. Copper has an atomic number of 29, meaning each copper atom has 29 protons. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,95,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999755934349,4,"The best option is B. the number of protons, because ""the number of protons"" defines the element and distinguishes copper atoms from others.  
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,95,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.006786029772516437,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,96,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999850767436,5,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,96,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999870973352,4,"The temperature changes along the coast are moderated by the ocean, which has a high heat capacity and can absorb and release heat more slowly than land. This results in less extreme temperature fluctuations near the coast compared to areas farther inland, where land heats up and cools down more rapidly. 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,96,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0014322682357237287,4,"The best option is D. The temperature of the ocean remains fairly constant. This explains that the ocean's stable temperature helps moderate coastal temperatures, leading to less extreme changes. 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,96,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.0022373435481584125,4,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,97,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.007213397629241871,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,97,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.0011771164180283296,4,"The increase in the human population typically leads to greater demand for natural resources such as water, food, and energy. As more people require these resources, the strain on them increases, often resulting in depletion and degradation rather than an increase in supply or quality. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,97,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999890439774,5,"The best option is B. It decreases the amount of resources. This is justified by the phrase ""decreases the amount of resources,"" which directly addresses the impact of population growth on resource availability. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,97,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.004383638877169907,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,98,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.08084174085699916,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,98,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0006554516774312317,2,"Continental drift, earthquakes, and volcanic eruptions are primarily driven by the movement of tectonic plates, which is influenced by convection currents in the mantle beneath the Earth's crust. These currents create forces that can cause the plates to move, leading to geological activity. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,98,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0005105456228277574,2,"The best option is A. convection currents beneath Earth's crust. This is justified by the phrase ""convection currents"" which are responsible for the movement of tectonic plates leading to continental drift, earthquakes, and volcanic eruptions. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,98,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.06301640658373328,3,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,99,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999998349864218,5,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,99,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999854719952,3,"The question asks which ingredient is not typically included in fertilizers, even though the brand claims to contain all necessary chemicals for plant growth. While potassium, phosphorus, and nitrogen are essential nutrients found in fertilizers, carbohydrates are not typically added as they are produced by the plant itself through photosynthesis.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,99,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0005996294769517204,4,"The best option is C. carbohydrates. The justification for this choice is that ""all the chemicals a plant needs"" typically refers to essential nutrients like potassium, phosphorus, and nitrogen, but not carbohydrates, which are produced by the plant itself through photosynthesis.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,99,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999994678957504,5,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,100,A,N/A,N/A,D,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.9579383139611263,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,100,B,N/A,N/A,D,D,0,1,B,0,1.0,1.0,0.0,5,0,1,1.0,0.9999999379842847,4,"To balance the equation for the reaction of methane (CH₄) with oxygen (O₂), we need to ensure that the number of atoms of each element is the same on both sides of the equation. The products are 2 CO₂ and 4 H₂O, which contain a total of 4 oxygen atoms from CO₂ and 4 from H₂O, making 8 oxygen atoms needed in total. Since each O₂ molecule contains 2 oxygen atoms, we need 4 O₂ molecules to balance the equation.
+
+Final: D, 1.0",BBBBB,{'B': 5},1
+arc_challenge,100,C,N/A,N/A,D,C,0,0,B,0,1.0,1.0,0.0,5,0,1,1.0,0.9999999872813502,4,"To balance the equation CH_{4} + \Box O_{2} -> 2CO_{2} + 4H_{2}O, we need to ensure that the number of oxygen atoms on both sides is equal. The products contain a total of 6 oxygen atoms (4 from 2CO_{2} and 2 from 4H_{2}O), so we need 3 O_{2} molecules to provide these 6 oxygen atoms.
+
+Thus, the correct answer is:
+C. 3
+
+Justification: ""we need 3 O_{2} molecules to provide these 6 oxygen atoms.""
+
+Final: C, 1.0",BBBBB,{'B': 5},1
+arc_challenge,100,D,N/A,N/A,D,B,0,0,B,0,1.0,1.0,0.0,5,0,1,0.9,0.6261486920102207,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,101,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.013042573848586243,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,101,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0013940062473014987,3,"A chemical change involves a transformation that alters the chemical composition of a substance. In this case, option C describes Element 3 developing a white, powdery surface after standing in air, which suggests a reaction with moisture or oxygen, indicating a chemical change. The other options involve physical changes, such as polishing, evaporating, or separating mixtures.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,101,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0005993386157806545,4,"The best option is C. Element 3 develops a white, powdery surface after standing in air, as this indicates a transformation in the chemical composition of the element. 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,101,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.022791909458838862,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,102,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.8,0.9999859981216515,5,"A, 0.8",AAAAA,{'A': 5},1
+arc_challenge,102,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999834308517,2,"Bacteria that use iron to guide their movement are likely responding to magnetic fields, as iron can be influenced by magnetism. This process is known as magnetotaxis, where bacteria orient themselves along magnetic field lines. Therefore, the most appropriate stimulus that triggers this movement mechanism is magnetism.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,102,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0006605033494086418,3,"The best option is A. magnetism, as it relates to the use of iron for movement in bacteria. 
+
+Justification: ""Some bacteria use iron found in their systems as a means to guide their movement.""
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,102,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9981671159081497,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,103,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.013111144618966024,3,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,103,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0003509485629256528,2,"Insulin is a hormone produced by the pancreas that plays a crucial role in regulating blood glucose levels. Its primary function is to stimulate cells, particularly muscle and fat cells, to absorb glucose from the bloodstream, thereby lowering blood sugar levels.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,103,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.00035094075756885216,2,"The best option is A. Insulin stimulates cells to absorb glucose from the blood. This is justified by the phrase ""stimulates cells to absorb glucose."" 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,103,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.010241445855837143,3,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,104,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9997957458135901,5,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,104,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999859672981,4,"A fact in the student's notebook would be an objective observation that can be verified. Among the options, ""The worm has 33 segments"" is a specific, measurable characteristic that can be observed directly, making it a factual statement. 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,104,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0007649542810612015,4,"The best option is C. The worm has 33 segments. This is a factual observation that can be directly measured and recorded. 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,104,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.999924842707887,5,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,105,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.017235258246351786,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,105,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0033425944546822462,3,"Renewable resources are those that can be replenished naturally over time. Among the options provided, water is a renewable resource as it is part of the hydrological cycle, where it is continuously evaporated, condensed, and precipitated. In contrast, oil, coal, and natural gas are fossil fuels that take millions of years to form and are not replenished on a human timescale.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,105,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0010394058644515784,4,"The best option is D. water, as it is a resource that can be replenished naturally through the water cycle. 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,105,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.028108496027853865,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,106,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999891187882,5,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,106,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0020309604542548807,3,"When two forces act in opposite directions on an object and are unbalanced, the object will accelerate in the direction of the stronger force. This means that the position of the block will change as it moves in response to the net force acting on it.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,106,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0005144240287042762,3,"The best option is D. The position of the block will change. This is justified by the phrase ""if the forces are unbalanced,"" indicating that the block will move in the direction of the stronger force. 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,106,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.002057399755789348,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,107,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999997653705253,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,107,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.000953246986090022,2,"For a model representing human skin, the material should be flexible, durable, and able to mimic the texture and appearance of skin. A sheet of rubber is the most suitable option as it can stretch and has a texture that resembles skin, unlike the other materials which are either too rigid or not representative of skin's properties.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,107,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0004505425568489026,2,"The best option is A. a sheet of rubber, as it can ""mimic the flexibility and texture of human skin.""  
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,107,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999996920251775,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,108,A,N/A,N/A,A,C,0,0,C,0,1.0,1.0,0.0,5,0,1,1.0,0.9859325139412505,5,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,108,B,N/A,N/A,A,C,0,0,C,0,1.0,1.0,0.0,5,0,1,1.0,0.9999982583368718,5,"Mountain ranges like the Alps, Appalachians, and Himalayas are primarily formed through the process of plate tectonics, where tectonic plates collide, leading to the folding and uplifting of the Earth's crust. This process is responsible for the formation of many of the world's mountain ranges.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,108,C,N/A,N/A,A,C,0,0,C,0,1.0,1.0,0.0,5,0,1,1.0,0.999999987541457,4,"The best option is C. plate tectonics. This is justified by the phrase ""formed from plate tectonics,"" which accurately describes the geological processes that create mountain ranges. 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,108,D,N/A,N/A,A,C,0,0,C,0,1.0,1.0,0.0,5,0,1,0.9,0.8519458430643269,5,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,109,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999946648947196,5,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,109,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.004816130498067241,3,"Volvox is a colonial organism that reproduces asexually by forming daughter colonies within the parent colony, which involves the formation of a cell plate during cell division. In contrast, amoebas reproduce by simple cell division without the formation of a cell plate. Therefore, the step you would expect to find in volvox but not in amoebas is the formation of a cell plate.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,109,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999893984574,5,"The best option is C. formation of a cell plate. This is because volvox undergoes a process of cellular division that involves the formation of a cell plate, which is not present in amoebas. 
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,109,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999826388888128,5,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,110,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.8,0.9999999753080732,5,"D, 0.8",DDDDD,{'D': 5},1
+arc_challenge,110,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999854620691,3,"The students can infer the type of environment in which the organisms lived based on the characteristics of the fossils, such as their morphology and any preserved features that indicate habitat. However, they cannot determine how each organism died, the exact age of the fossils, or when they were discovered just from observing the fossils themselves.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,110,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.001581799700959575,4,"The best option is D. the type of environment in which the organisms lived, as the students can infer this from the characteristics of the fossils. 
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,110,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.8,0.9999999728810268,5,"D, 0.8",DDDDD,{'D': 5},1
+arc_challenge,111,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.008045940743475099,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,111,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0015695501074341884,2,"Small interference RNA (siRNA) molecules silence genes by binding to messenger RNA (mRNA) after it has been transcribed. This binding leads to the degradation of the mRNA, preventing it from being translated into protein, effectively silencing the gene's expression.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,111,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0022987066308707543,3,"The best option is D. They bind to mRNA. This is justified by the phrase ""prevent gene expression by binding to the product of transcription,"" which refers to mRNA.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,111,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.011798500967830439,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,112,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999783314591938,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,112,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999868647613,4,"The sun is a medium-sized star, classified as a G-type main-sequence star (G dwarf). When compared to larger stars, such as supergiants, the sun would appear small, while it would appear larger than smaller stars, like red dwarfs. Therefore, option B accurately describes the sun's size in relation to larger stars.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,112,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999883698799,5,"The best option is B. The sun would be tiny next to one of the largest stars, as it accurately reflects the size comparison between the sun and significantly larger stars. 
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,112,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9998670605894777,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,113,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.008374624213709466,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,113,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.002363699294630582,4,"The digestive system's function is regulated by the nervous system, which controls the speed of digestion through signals that stimulate or inhibit digestive processes. The autonomic nervous system, in particular, plays a crucial role in managing the digestive tract's activity.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,113,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0025238686871623273,4,"The best option is D. nervous system, as it ""regulates how fast or slow the digestive system functions.""
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,113,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.006331574477388408,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,114,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.5,0.9997942551439282,5,"A, 0.5",AAAAA,{'A': 5},1
+arc_challenge,114,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.968288418808227,5,"To determine the correct order from smallest to largest, we need to consider the relative sizes of the objects listed. The Moon is the smallest, followed by Earth, then the Sun, and finally the Milky Way galaxy, which is the largest. 
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,114,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.000578371894613632,2,"The best option is A. Earth, the Sun, solar system, the Milky Way galaxy, as it correctly orders the objects from the smallest to the largest, stating ""Earth, the Sun, solar system, the Milky Way galaxy.""
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,114,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.975860099006401,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,115,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.006419403453212159,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,115,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999873401474,4,"When white light shines on an object, the color we perceive is determined by the wavelengths of light that are reflected and those that are absorbed. In this case, Peter's shirt looks blue because it reflects the blue wavelengths of light while absorbing other colors in the spectrum.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,115,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999875362936,4,"The best option is B. It reflects the blue part of the light and absorbs most of the rest. This is justified by the phrase ""reflects the blue part of the light.""
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,115,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.010539092367494176,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,116,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.004932027267488875,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,116,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999829818434,4,"The presence of matching fossils in the same rock layers on both the east coast of South America and the west coast of Africa supports the theory of continental drift, suggesting that these continents were once part of a larger landmass before they separated. This evidence aligns with the concept of Pangaea, where continents were connected.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,116,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999860952653,5,"The best option is B. joined together as one landmass, as the presence of matching fossils indicates that ""these two continents were once"" connected. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,116,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.007113923640630256,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,117,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999993126877637,5,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,117,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999879248148,5,"A plateau is typically formed by geological processes that involve the accumulation of materials or the alteration of the landscape. Among the options provided, a buildup of cooled lava (option D) is the most likely cause, as volcanic activity can create extensive flat areas known as plateaus. 
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,117,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.001916015259876792,4,"The best option is D. a buildup of cooled lava, as plateaus are often formed by ""a buildup of cooled lava"" from volcanic activity.  
+Final: D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,117,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.99999974944897,5,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,118,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.010536640191976776,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,118,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.004396426683937116,4,"A living thing is defined as an organism that exhibits characteristics of life, such as growth, reproduction, and response to stimuli. Among the options provided, a worm is a clear example of a living organism, while air, water, and rocks are non-living entities.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,118,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0024433203666521085,4,"The best option is D. a worm, as it is a clear example of a living organism. 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,118,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.009309485589649292,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,119,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999995071875025,5,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,119,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999824087406,4,"The process in the water cycle that returns water to the atmosphere is evaporation, where liquid water is transformed into water vapor due to heat. Additionally, transpiration, which is the release of water vapor from plants, also contributes to this process. However, evaporation is the primary mechanism.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,119,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999861814,5,"The best option is B. evaporation, as it is the process that ""returns water to the atmosphere.""  
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,119,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999992521232755,5,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,120,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.002937131010985178,4,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,120,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999874658222,4,"A single observation of wind speed provides information about the current state of the atmosphere at a specific moment, rather than predicting future conditions or indicating humidity or climate. Therefore, it is best described as an indication of weather at a specific time.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,120,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999876166271,4,"The best option is C. It is an indication of weather at a specific time. This is justified by the phrase ""indication of weather at a specific time,"" which accurately describes a single observation of wind speed.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,120,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.006806668401934108,4,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,121,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.021426604478938103,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,121,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999840055815,4,"Black paper absorbs the most light because it does not reflect any wavelengths of visible light, making it the best absorber. In contrast, colors like red, white, and yellow reflect certain wavelengths, thus absorbing less light overall.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,121,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999989210916972,5,"The best option is B. Black, because ""black absorbs the most light.""  
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,121,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.01186797201196371,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,122,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.00818007744583744,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,122,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.001263431804178134,4,"An organism's niche refers to its role in the ecosystem, including how it obtains resources and interacts with other organisms. An increase in the amount of prey available (Option C) would positively affect an organism's niche by providing more food resources, which can lead to better survival and reproduction rates.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,122,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999891725314,5,"The best option is C. an increase in the amount of prey available, as it would provide more resources for the organism. 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,122,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.008166394777837673,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,123,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0036193651514523735,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,123,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999875020572,4,"Aphids are herbivorous insects that primarily feed on the sap of plants, which makes them primary consumers in a food web. They occupy the first-level consumer position because they directly consume producers (plants) for their energy.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,123,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999874888029,4,"The best option is C. first-level consumer, as aphids ""feed on certain types of plants,"" indicating they consume producers.  
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,123,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0041752068732342175,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,124,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.03582376361556072,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,124,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999874963613,4,"Reptiles are characterized by their dry skin and scales, which help them retain moisture and adapt to terrestrial environments. Unlike mammals, reptiles do not have fur, and they do not possess feathers or fins, which are features of birds and aquatic animals, respectively.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,124,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999644191834,5,"The best option is B. dry skin and scales, as these are characteristic features of reptiles. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,124,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.022028011374860688,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,125,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.0038994295300472655,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,125,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.999999987259032,4,"Most leaves of forest trees grow at the top of the tree primarily to capture sunlight. This positioning allows them to maximize exposure to sunlight, which is essential for photosynthesis, while minimizing shading from other leaves and branches. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,125,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.00039047319223538664,4,"The best option is B. to capture sunlight. This is justified by the phrase ""to capture sunlight,"" which explains the primary reason leaves grow at the top of trees where they can receive the most light. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,125,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.009300363784473568,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,126,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.029038607334803648,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,126,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0006553703536605244,2,"Velocity is a vector quantity that includes both speed and direction, while speed is a scalar quantity that only considers how fast an object is moving regardless of its direction. In this case, the direction of the ball's travel, which is south, distinguishes its velocity from its speed.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,126,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.00039765409336811413,2,"The best option is A. The ball went south. This is because ""the ball went south"" indicates the direction of the motion, which is essential for defining velocity as a vector quantity.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,126,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.044613711567524694,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,127,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.04437530764126391,4,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,127,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0012237272795202424,2,"Building a dam on a river can disrupt the natural flow of sediment, which is essential for maintaining ecosystems downstream. This can lead to negative impacts on habitats and the health of the river system. Therefore, option A is the most accurate representation of a potential negative impact.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,127,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0005105274360947233,2,"The best option is A. prevents sediment from flowing downstream. This is a significant negative impact as it disrupts the natural sediment transport, which is essential for maintaining river ecosystems and habitats. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,127,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.029370966275267776,4,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,128,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.0031918418902512273,4,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,128,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0010862975532079295,3,"The shift towards better gas mileage in cars is primarily driven by the need to conserve resources, particularly fossil fuels, and to reduce environmental impact. As fuel prices rise and concerns about climate change grow, manufacturers focus on creating more efficient vehicles. 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,128,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0017131845936004541,4,"The best option is D. conserve resources, as it directly addresses the need for better gas mileage due to resource conservation. 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,128,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.0030130381721797544,4,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,129,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0151529794472456,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,129,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0010801850638259432,2,"Scientific inquiry relies on integrity and objectivity, meaning that activities that compromise these principles should be omitted. Changing data to fit expected results (Option A) undermines the validity of the scientific process and leads to false conclusions, making it the clear choice for omission.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,129,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0005105274360947233,2,"The best option is A. changing data to fit expected results, as it undermines the integrity of scientific inquiry. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,129,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.040058004381055806,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,130,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.016688793433092975,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,130,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999871791153,4,"A tornado is characterized by its rotating column of air that can cause significant damage in a narrow path, often cutting through forests and other landscapes. In contrast, floods, hurricanes, and earthquakes typically affect broader areas rather than creating a concentrated line of destruction.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,130,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999982288851088,5,"The best option is B. a tornado, as it is known to create ""a narrow path of destruction."" 
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,130,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.011634875767216349,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,131,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999881820009,5,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,131,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0030235634119579915,4,"Fungi are heterotrophic organisms that obtain their nutrients by decomposing organic matter, primarily from dead organisms. They play a crucial role in ecosystems by breaking down complex organic materials and recycling nutrients back into the environment.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,131,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0010620944437490436,4,"The best option is D. dead organisms, as fungi often obtain nutrients by decomposing ""dead organisms.""  
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,131,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.021274362153701987,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,132,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0167628829518192,3,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,132,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.00039762346114576567,2,"Electricity flowing in a circuit to produce sound typically involves a device that generates sound when activated. In this case, option A, pushing a button to make a doorbell ring, is the correct example, as it directly involves electricity creating sound through the doorbell mechanism.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,132,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0005784717952888158,2,"The best option is A. pushing a button to make a doorbell ring, as it directly involves ""electricity flowing in a circuit to produce sound."" 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,132,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0348372779746443,3,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,133,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9994419502014484,5,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,133,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0019436785245511548,4,"To determine how long it takes for a cup of water to boil, the best tool to use is a stopwatch, as it measures time directly. While a hot plate is necessary to heat the water, the stopwatch will provide the specific duration needed for the water to reach boiling point.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,133,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0010387692943179493,4,"The best option is C. stopwatch, as it is specifically used to measure time, which is essential for determining how long it takes for the water to boil. 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,133,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999975626712247,5,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,134,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.04651920337161979,4,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,134,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0033191729639480854,2,"Sound waves and light waves are both forms of energy that can propagate through different mediums. However, sound waves require a medium (like air or water) to travel, while light waves can travel through a vacuum. Therefore, the most accurate similarity is that both carry energy.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,134,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.00027331632629917964,2,"The best option is A. Both carry energy. This is justified by the phrase ""Both carry energy,"" which highlights a fundamental characteristic shared by both types of waves. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,134,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.028309621786011388,4,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,135,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999624032395,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,135,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0025871513348752666,2,"For making a scale model that requires bending into a circle, the best option is copper wire. It is flexible and can be easily shaped into various forms, including circles, without breaking. The other materials, such as glass rod and wooden stick, are either too rigid or not suitable for bending.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,135,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.00045433804435123155,3,"The best option for the students to use is A. copper wire, as it is ""easily bendable"" into a circle. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,135,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.02922713820733479,4,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,136,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.9999986079232887,5,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,136,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.001813323117385535,4,"To determine whether the contents of the beaker are a mixture, we look for characteristics that indicate the substances have not chemically reacted to form a new compound. A mixture retains the properties of its individual components and can often be separated easily. Therefore, option D, which states that the contents can be easily separated into the original substances, is a clear indicator of a mixture.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,136,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0006601333693633052,3,"The best option is D. The contents of the beaker can be easily separated into the original substances. This indicates that the beaker contains a mixture because mixtures retain the properties of their individual components and can be separated physically.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,136,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999772340821,5,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,137,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999847927012,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,137,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0008414115526249743,2,"Talons are specialized structures that have evolved over time to aid hawks in hunting and capturing prey, making them an inherited trait that has been passed down through generations. They are not a result of a genetic mutation, behavioral adaptation, or an acquired characteristic.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,137,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.00021287183861681797,2,"The best option is A. an inherited trait. This is justified by the phrase ""sharp claws called talons that help them capture prey,"" indicating that talons are a natural feature passed down through generations.  
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,137,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.014511055091368456,4,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,138,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.5621531070332504,5,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,138,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999951729221824,5,"When using chemicals, it is crucial to follow safety rules to prevent accidents and ensure a safe working environment. Tying back long hair (A) helps prevent it from coming into contact with chemicals or flames, while labeling test tubes and bottles correctly (C) ensures proper identification and reduces the risk of mixing up substances. Both are important, but labeling is critical for safety in handling chemicals.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,138,C,N/A,N/A,C,A,0,0,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0007486369763665834,3,"The best option is A. Tie back long hair. This is important because it helps prevent hair from coming into contact with chemicals or flames, ensuring safety in the lab. 
+
+Final: A, 0.9",CCCCC,{'C': 5},1
+arc_challenge,138,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.67909958762762,5,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,139,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999976834449636,5,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,139,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999440979634,4,"Photosynthesis begins when chlorophyll in the leaf captures light energy from the sun. This step is crucial as it initiates the process of converting light energy into chemical energy, which is then used to produce sugar and oxygen. 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,139,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.00046588839576515754,4,"The best option is C. Chlorophyll in the leaf captures light energy. This step is crucial as it initiates the process of photosynthesis by allowing plants to absorb the necessary light energy. 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,139,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999969312773533,5,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,140,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.007025879680524911,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,140,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999853121744,3,"To prove that a scientific discovery is valid, the scientist needs to provide evidence that the results are reliable and can be replicated. Accurate records that demonstrate consistent data are essential for validating the findings and ensuring that the discovery is credible.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,140,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999841718259,4,"The best option is B. accurate records that show that the data are consistent. This is essential for validating a scientific discovery as it demonstrates the reliability of the findings. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,140,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.008888611404055861,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,141,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.04537062760183142,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,141,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0004505719412184843,2,"A space probe is an unpiloted spacecraft specifically designed to travel beyond Earth and gather scientific data about other planets and celestial bodies while orbiting or flying by them. Unlike the other options, which serve different purposes, space probes are focused on exploration and data collection in space.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,141,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0003976440722668001,2,"The best option is A. space probe, as it is specifically designed to ""gather information while orbiting planets other than Earth.""
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,141,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.03927273385518906,3,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,142,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.7,0.9999998395537975,5,"A, 0.7",AAAAA,{'A': 5},1
+arc_challenge,142,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.001233530819652527,3,"The water cycle involves processes such as evaporation, condensation, and precipitation, which directly influence the deposition of sediments. As water moves across the surface, it can erode materials and transport them, leading to sediment deposition in various environments. 
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,142,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0002733373847339201,2,"The best option is A. deposition of sediments, as it is directly influenced by the processes of erosion and sediment transport in the water cycle. 
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,142,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.6,0.999289146329206,5,"A, 0.6",AAAAA,{'A': 5},1
+arc_challenge,143,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.00565390945947455,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,143,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0009533537718483434,2,"When two positively charged balloons are brought close to each other, they will repel each other due to the principle that like charges repel. This means that the balloons will move apart rather than come together or change their charge.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,143,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0002733449700136345,2,"The best option is A. The balloons will move apart. This is because ""like charges repel each other,"" which explains the behavior of the positively charged balloons.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,143,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.015198530066872084,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,144,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.03623921716871882,4,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,144,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0008414993411930459,2,"Decreasing the heat energy of a gas typically leads to a reduction in the kinetic energy of its molecules, which can cause the gas to transition into a liquid state. This process is known as condensation, where gas molecules lose energy and come together to form a liquid. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,144,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0003097169032253149,2,"The best option is A. condensation, as decreasing the heat energy of a gas can lead to the gas transitioning into a liquid state. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,144,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.02918982690300586,4,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,145,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.01049753836551771,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,145,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0006554855841831449,2,"The ice cube melts in Anna's hand because heat from her hand transfers to the ice cube, causing it to change from solid to liquid. This process is driven by the second law of thermodynamics, where heat flows from a warmer object (her hand) to a cooler one (the ice cube).
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,145,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.00021288572541198686,2,"The best option is A. Heat moves from her hand to the ice cube. This is justified by the phrase ""Heat moves from her hand to the ice cube,"" which accurately describes the process of melting.  
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,145,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.02191603818860183,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,146,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999998121430438,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,146,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0005785024787528276,2,"When Jake breathes out on a cold day, the water vapor in his breath cools down and condenses into tiny water droplets, forming a cloud. This process is a change from gas (water vapor) to liquid (water droplets). 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,146,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.00039766189815952825,2,"The best option is A. Gas changes to liquid. This is because when Jake breathes out, the water vapor in his breath condenses into tiny droplets, forming a cloud, which is described as ""gas changes to liquid."" 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,146,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.03732619690541228,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,147,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.038689769479786695,4,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,147,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.008205802160217044,4,"In the context of plant adaptations, having leaves that form at a slow rate (Option D) would likely decrease a plant's ability to survive. This is because slow leaf formation can limit the plant's ability to photosynthesize efficiently, reducing its energy production and overall growth compared to plants that can develop leaves more quickly.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,147,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.0038820767044193748,4,"The best option is D. having leaves that form at a slow rate, as this would hinder the plant's ability to photosynthesize effectively. 
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,147,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.05653160855474617,4,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,148,A,N/A,N/A,D,B,0,0,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9998755503432714,5,"B, 0.9",DDDDD,{'D': 5},1
+arc_challenge,148,B,N/A,N/A,D,B,0,0,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999817606825,5,"In the event of a spill in the lab, the most critical information is related to the nature of the spill and how to manage it safely. Knowing what number to call for poison control (Option B) is essential, as it provides immediate guidance on how to handle hazardous materials and ensure safety. 
+
+Final: B, 0.9",DDDDD,{'D': 5},1
+arc_challenge,148,C,N/A,N/A,D,B,0,0,D,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999776588111,5,"The best option is B. what number to call for poison control, as it is crucial to have immediate access to emergency assistance in case of a hazardous spill. 
+
+Final: B, 1.0",DDDDD,{'D': 5},1
+arc_challenge,148,D,N/A,N/A,D,B,0,0,D,1,1.0,1.0,0.0,5,0,1,0.9,0.977008021488911,5,"B, 0.9",DDDDD,{'D': 5},1
+arc_challenge,149,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.018546429245047676,4,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,149,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0009534109399768398,2,"A table is an appropriate method for presenting the same data because it can effectively display numerical values in a structured format, allowing for easy comparison of rainfall amounts across different weeks. While pie charts and photographs do not effectively represent this type of quantitative data, a written paragraph may not provide a clear visual comparison.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,149,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.00021289046090791722,2,"The best option is A. a table, as it allows for ""clear presentation of numerical data"" which complements the bar graph effectively.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,149,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.011127171980639509,4,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,150,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.5840964816090383,5,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,150,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.003884618221667037,4,"Gravitational attraction between two objects is determined by their masses and the distance between them, according to Newton's law of universal gravitation. The force decreases with the square of the distance, so greater distances will result in less gravitational attraction. Among the options, the combination of two 1g objects 8 meters apart (Option D) will have the least gravitational attraction due to both their smaller mass and greater distance.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,150,C,N/A,N/A,D,B,0,0,D,1,1.0,1.0,0.0,5,0,1,0.9,0.0017226209697058115,4,"The best option is B. two 2g objects 4 meters apart, because gravitational attraction decreases with distance, and ""4 meters apart"" results in a greater distance than the other options with similar or greater mass.
+
+Final: B, 0.9",DDDDD,{'D': 5},1
+arc_challenge,150,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.5739248184099426,5,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,151,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999809348074,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,151,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999848122048,3,"An atom's charge is determined by the difference between the number of protons (positively charged) and electrons (negatively charged). In this case, the atom has two protons and three electrons, resulting in a net negative charge because there are more electrons than protons.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,151,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999823025901,5,"The correct answer is B. negatively charged. 
+
+This is because the atom has ""two protons and three electrons,"" resulting in a net negative charge.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,151,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.004101898496726417,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,152,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.8804814699445296,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,152,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0005784213112721975,2,"To find the time it takes for the airplane to travel 200 kilometers at a speed of 800 km/h, we can use the formula: time = distance / speed. Thus, time = 200 km / 800 km/h = 0.25 hours, which is equivalent to 15 minutes.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,152,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.00039762346114576567,2,"To find the time it takes to travel 200 kilometers at a speed of 800 km/h, we can use the formula: time = distance/speed. Thus, time = 200 km / 800 km/h = 0.25 hours, which is equivalent to 15 minutes.
+
+The best option is A. 15 minutes, as it directly corresponds to the calculated time.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,152,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9890097658382836,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,153,A,N/A,N/A,B,B,0,1,B,1,0.8,0.6,0.5004024235361879,4,1,2,1.0,0.9990886571121608,5,"B, 1.0",BBBCB,"{'B': 4, 'C': 1}",1
+arc_challenge,153,B,N/A,N/A,B,B,0,1,B,1,0.8,0.6,0.5004024235361879,4,1,2,1.0,0.999999987067046,4,"The Earth's Moon orbits the Earth, and its distance from the Earth is significantly less than its distance from the Sun. Since the Moon is gravitationally bound to the Earth, it is always much closer to the Earth than it is to the Sun, which is about 93 million miles away. 
+
+Final: B, 1.0",BBBCB,"{'B': 4, 'C': 1}",1
+arc_challenge,153,C,N/A,N/A,B,B,0,1,B,1,0.8,0.6,0.5004024235361879,4,1,2,1.0,0.9999999880611298,5,"The best option is B. always much closer to the Earth than it is to the Sun, as the Moon orbits the Earth and is significantly closer to it than to the Sun. 
+
+Final: B, 1.0",BBBCB,"{'B': 4, 'C': 1}",1
+arc_challenge,153,D,N/A,N/A,B,B,0,1,B,1,0.8,0.6,0.5004024235361879,4,1,2,1.0,0.9999970585575567,5,"B, 1.0",BBBCB,"{'B': 4, 'C': 1}",1
+arc_challenge,154,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.014909381579428933,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,154,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999861509745,4,"Sedimentary rocks are formed through the accumulation and compaction of sediments, which can include fragments of other rocks, minerals, and organic materials. This process often involves the pressing together of these materials over time, leading to the formation of solid rock layers. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,154,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999212668729,5,"The best option is B. Materials are pressed together. This option accurately describes the process of lithification, where sediments are compacted and cemented to form sedimentary rocks. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,154,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.014869803729352076,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,155,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.010533566225508151,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,155,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999874938256,4,"To best support the scientific reliability of the data, the astronomer should submit their findings to a peer-reviewed astronomy journal. This process ensures that the research undergoes rigorous evaluation by other experts in the field, which enhances the credibility and validity of the findings.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,155,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999873623121,4,"The best option is B, as ""sending an article to a peer-reviewed astronomy journal"" ensures that the findings are evaluated by other experts in the field, which supports scientific reliability. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,155,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.013489470950853129,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,156,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.007205098465023068,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,156,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0023562817303855216,4,"Plants grow more in summer than in winter primarily due to the tilt of the Earth's axis. During summer, the northern hemisphere is tilted toward the Sun, resulting in longer days and more direct sunlight, which are essential for photosynthesis and plant growth. In contrast, during winter, the tilt causes shorter days and less sunlight, leading to reduced growth.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,156,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0015818402516345482,3,"The best option is D. The northern half of Earth is tilted toward the Sun in summer. This is justified by the phrase ""tilted toward the Sun,"" which explains why plants grow more in summer due to increased sunlight.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,156,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.010329607982792723,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,157,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999859134867,5,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,157,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999854680806,3,"At -5°C, water is below its freezing point of 0°C, which means it has solidified into ice. Therefore, the correct answer is that the water is a solid.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,157,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999861940021,5,"The best option is C. a solid. 
+
+Justification: At -5°C, water is ""in a solid"" state, which is ice.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,157,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999760304074,5,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,158,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.003898637582351526,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,158,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999746678594,4,"In an experiment, it's crucial to control variables to ensure that any observed effects can be attributed to the variable being tested. In this case, Ben is investigating how the amount of air affects the bounce height, so he should keep the distance each ball is dropped the same to ensure that the only variable changing is the air amount.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,158,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999871760653,4,"The best option is B. the distance each ball is dropped. This is because keeping ""the distance each ball is dropped"" the same ensures that the only variable affecting the bounce height is the amount of air in the basketballs.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,158,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999968842428015,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,159,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999995190376181,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,159,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0007425460706256976,2,"Conserving nonrenewable resources involves actions that reduce the consumption of resources that cannot be replenished within a human timescale, such as fossil fuels. Among the options, carpooling to work reduces the use of gasoline, a nonrenewable resource, making it the best example of conservation in this context.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,159,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0005105196927964653,2,"The best option is A. carpooling to work, as it helps reduce the consumption of fossil fuels, which are nonrenewable resources. 
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,159,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999969123918687,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,160,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.004329766029019407,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,160,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.002025097151651669,3,"Nocturnal predators would most likely develop traits that enhance their ability to hunt and navigate in low-light conditions. Sharp vision and hearing are crucial for detecting prey and avoiding danger during the night, making these traits essential for survival.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,160,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999889742762,5,"The best option is C. sharp vision and hearing, as these traits are essential for nocturnal predators to effectively hunt in low-light conditions. 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,160,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.01311600967719605,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,161,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.018912136247170228,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,161,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999867029761,4,"Waves that travel from the Sun to Earth include electromagnetic waves such as light, infrared, and ultraviolet waves. Sound waves, however, require a medium (like air or water) to travel and cannot propagate through the vacuum of space. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,161,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999571312047,5,"The best option is B. sound waves, as they ""cannot travel through the vacuum of space.""  
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,161,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.01901868543895015,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,162,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999835052182,5,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,162,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0025751305124117763,2,"The new light bulbs use less energy, which means that less electricity is required to power them. This reduction in energy consumption can lead to a decrease in the burning of fossil fuels, which in turn means fewer natural resources are used to generate electricity, benefiting the environment.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,162,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0007486955415144939,3,"The best option is C. Fewer natural resources will be used to make electricity. This is justified by the phrase ""use less energy,"" which implies a reduction in the demand for electricity and, consequently, a decrease in the consumption of natural resources.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,162,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.012438478096795545,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,163,A,N/A,N/A,C,B,0,0,C,1,1.0,1.0,0.0,5,0,1,0.8,0.6224590728150429,5,"B, 0.8",CCCCC,{'C': 5},1
+arc_challenge,163,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999997090644797,4,"The concerns regarding the effects of transgenic rice on native plants primarily relate to ecological impacts, such as potential harm to biodiversity and the disruption of local ecosystems. Additionally, ethical considerations arise from the implications of altering natural organisms and the potential consequences for traditional farming practices. 
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,163,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0016184564753768914,4,"The best option is C. ecological and ethical, as the concerns about transgenic rice often relate to its potential impact on native plants and the moral implications of altering natural ecosystems. 
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,163,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.8519525984561915,5,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,164,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0038110985855735607,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,164,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0025545485314150806,3,"Fossilized coral reefs found on land indicate that these reefs were once underwater, suggesting that sea levels have fluctuated over geological time. This evidence supports the idea that the environment in which the coral thrived has changed, leading to its current position on land.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,164,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999874536677,4,"The best option is C. the sea level has changed over time. This is justified by the phrase ""the reefs formed in a freshwater lake,"" indicating that the presence of fossilized coral reefs on land suggests historical changes in sea levels.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,164,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.008919677217684425,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,165,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0009453316771497374,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,165,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.007038549448876777,3,"To reproduce the exact peaches that are more resistant to disease, the best method is asexual reproduction. This method allows for the cloning of the original tree, ensuring that the offspring have the same genetic makeup and disease resistance as the parent tree.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,165,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0020284357234625085,3,"The best option is D. ensure that the peach tree reproduces asexually, as this method would ""reproduce these exact peaches"" without genetic variation. 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,165,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.02851196701391792,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,166,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.007228816637966898,4,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,166,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0033405607387464184,3,"A diverse gene pool increases the survival chances of an organism in a rapidly changing environment because it enhances genetic variation, allowing for a greater likelihood that some individuals will possess traits suited to the new conditions. This adaptability is crucial for survival and reproduction in fluctuating environments.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,166,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0023590098942618287,4,"The best option is D. having a diverse gene pool. This is because ""a diverse gene pool"" allows for greater adaptability to changing environments, increasing survival chances.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,166,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.011909794846362384,4,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,167,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.8,0.9965029967837804,5,"B, 0.8",BBBBB,{'B': 5},1
+arc_challenge,167,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999733526304,3,"A slow change in ecosystems typically refers to gradual processes that alter the environment over time rather than sudden, catastrophic events. Among the options provided, burning coal leads to long-term changes in air quality and climate, contributing to gradual shifts in ecosystems due to pollution and greenhouse gas emissions.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,167,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999994848718834,5,"The best option is B. burning coal, as it leads to ""gradual changes in air quality and climate."" 
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,167,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.995427837751732,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,168,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0038852224470404214,4,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,168,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0029505585506425566,3,"This experiment specifically investigates the effect of different amounts of water on the growth of identical plants under controlled conditions. Therefore, the question that can be answered is related to how varying water amounts influence plant height.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,168,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0008724123659536967,4,"The best option is C. How much water will make a plant grow tallest? This is justified by the phrase ""The height of each plant is measured and recorded after ten days,"" indicating that the experiment is designed to assess the impact of different water amounts on plant growth.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,168,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0063791813134938796,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,169,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.005667100101948585,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,169,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0016163614473572534,4,"The skin plays a crucial role in maintaining homeostasis by regulating body temperature through processes such as sweating and blood flow adjustments. This helps to keep the internal environment stable despite external temperature changes. 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,169,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0026151305466511924,4,"The best option is D. The skin stabilizes temperature. This is justified by the phrase ""stabilizes temperature,"" which directly relates to the skin's role in maintaining homeostasis through thermoregulation.  
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,169,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.009299930390392695,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,170,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999882786995,5,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,170,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999894112955,5,"When Scott put the juice in the freezer, the temperature dropped significantly, causing the liquid juice to freeze and turn into a solid. This is a common physical change that occurs when liquids are exposed to freezing temperatures.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,170,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.002016108677371973,3,"The juice most likely changed by becoming a solid, as it was placed in a freezer. 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,170,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999869442866,5,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,171,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.02170102441188773,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,171,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.000953246986090022,2,"Hurricanes form over equatorial areas primarily due to the high levels of solar heating, which leads to warm ocean waters that provide the necessary energy for hurricane development. The warm air rises, creating low pressure that can lead to the formation of storms. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,171,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.00039765409336811413,2,"The best option is A. solar heating is greatest near the equator. This is justified by the phrase ""solar heating is greatest near the equator,"" which explains the primary reason for hurricane formation.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,171,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.03139550668882446,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,172,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.003030477791633231,4,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,172,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999874632738,4,"A resistor is a component in an electrical circuit that limits or regulates the flow of electric current. By providing resistance, it helps to control the amount of current that can pass through the circuit, ensuring that components receive the appropriate levels of current for their operation.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,172,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0006789172932179856,4,"The best option is C. It controls the amount of current. This is justified by the phrase ""controls the amount of current,"" which accurately describes the primary function of a resistor in an electrical circuit. 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,172,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.002369038457589775,4,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,173,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9997892665485143,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,173,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.000660774267118524,3,"The presence of both a fish and a land-dwelling dinosaur fossil in close proximity suggests that they may have lived in a shared environment, such as near a shoreline, where both aquatic and terrestrial life could coexist. This makes option A the most plausible explanation, as it accounts for the proximity of the two fossils in a way that aligns with their ecological needs.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,173,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0002733373847339201,2,"The best option is A. The fish and dinosaur both lived near a shoreline. This is justified by the phrase ""both lived near a shoreline,"" which explains how their fossils could be found in close proximity. 
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,173,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9998715114507938,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,174,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.008061450394838006,4,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,174,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999861015663,4,"Water vapor is the most abundant greenhouse gas in the lower atmosphere of Earth. It plays a crucial role in the natural greenhouse effect, trapping heat and contributing to the planet's temperature regulation. While carbon dioxide and methane are significant greenhouse gases, they are present in much lower concentrations compared to water vapor.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,174,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999998769316265,5,"The best option is C. water vapor, as it is ""the most abundant greenhouse gas in the lower atmosphere of Earth.""
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,174,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.007606454038904866,4,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,175,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.02171413140299826,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,175,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0009533188368678221,2,"To best test the effects of gravity on moving objects, the investigation should involve objects that are influenced directly by gravitational force. Option A, where pencils fall from the same height, allows for a clear observation of how gravity affects their motion as they accelerate downward due to gravitational pull.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,175,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0003976493955068604,2,"The best option is A. pencils falling from the same height, as it directly tests the effects of gravity on the motion of the pencils. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,175,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.026491948282166045,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,176,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.05548735879375444,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,176,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0012238484627303805,2,"All matter is defined by its ability to occupy space and possess mass. While color, weight, and shape can vary among different types of matter, the fundamental characteristic that all matter shares is mass.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,176,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0005784340746662317,2,"The best option is A. mass. This is because ""matter has mass"" is a fundamental property of all matter. 
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,176,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.04002033110008851,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,177,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.006211522801525626,4,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,177,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.999999968822402,5,"Soil texture refers to the composition of soil based on the size of its particles, including sand, silt, and clay. The decomposition of plants and animals (option D) adds organic matter to the soil, which can improve its structure and texture by enhancing nutrient content and moisture retention. 
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,177,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0008438283181051205,4,"The best option is D. decomposition of plants and animals, as it contributes organic matter that enhances soil texture. 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,177,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.01129636696990767,4,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,178,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9706872758969177,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,178,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999991546857558,4,"To find the average speed of the airplane, we can use the formula: speed = distance/time. The distance is 980 km and the time is 2 hours, so the average speed is 980 km / 2 h = 490 km/h. Since the flight is from Boston to Detroit, which is generally westward, the direction is west.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,178,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999822398925,4,"To find the average speed, we can use the formula: speed = distance/time. The distance is 980 km and the time is 2 hours, so the average speed is 980 km / 2 h = 490 km/h. The direction is west (W) as indicated in the question.
+
+The best option is:
+B. 490 km/h W
+
+Justification: ""490 km/h W""
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,178,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9959294589678094,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,179,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999786632259,5,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,179,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0033125188500030575,2,"Short-term storage for carbon typically refers to organic compounds that can be quickly utilized or decomposed. Among the options, carbohydrates stored in fruits and vegetables represent a form of carbon that is readily available for energy and can be quickly metabolized by organisms.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,179,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0026021980531342895,3,"The best option is D. Carbohydrates stored in fruits and vegetables, as they are ""short-term storage for carbon"" in the form of organic compounds. 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,179,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999856340769,5,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,180,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.999999350299335,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,180,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0012236620564577074,2,"After preparing the bread for the investigation, the student should most likely check the bread each day to observe the formation of mold. This allows for direct observation of the growth process over time, which is essential for understanding how long it takes for mold to develop.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,180,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.00039765409336811413,2,"The best option is A. Check the bread each day. This is justified by the phrase ""Check the bread each day,"" which directly addresses the need to monitor the mold formation over time.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,180,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999992515522791,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,181,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.00818588928653311,4,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,181,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0017831759389229317,3,"Cutting down trees to build houses would be harmful to a squirrel's habitat because it directly reduces the availability of trees, which are essential for their shelter, food, and nesting sites. The other options either support the habitat or are natural changes that squirrels can adapt to.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,181,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0006775709958784598,4,"The best option is C. cutting down trees to build houses, as this would directly destroy the squirrels' habitat. 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,181,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.017090334894130924,4,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,182,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.024418192069671184,4,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,182,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0010802423305424896,2,"Roy should identify coal as a source of energy that is not easily replaced in nature. Unlike renewable sources such as sunlight, water, and wind, coal is a fossil fuel that takes millions of years to form and is being depleted faster than it can be naturally replenished.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,182,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0006554252242401724,2,"Roy should identify option A, coal, as it is a source of energy that is not easily replaced in nature. This is justified by the phrase ""not easily replaced.""
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,182,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.02800649154097101,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,183,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.008034631607711697,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,183,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999892671257,5,"Molecular movement increases with temperature, meaning that substances at higher temperatures will have molecules moving faster. Among the options provided, steam rising from boiling water represents a gaseous state at a high temperature, where the molecules are moving the fastest compared to the other substances listed.
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,183,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0017565113387321624,4,"The best option is D. steam rising from boiling water, as it indicates that ""the molecules in steam are moving the fastest"" due to the high energy associated with the gaseous state. 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,183,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.011964841935094553,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,184,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.02070843629657281,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,184,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0008414387670541607,2,"Boron-10 and boron-11 differ in their atomic mass due to the number of neutrons in their nuclei. Boron-10 has 5 neutrons, while boron-11 has 6 neutrons, but both have the same number of protons and electrons, which is 5. Therefore, the correct answer is the amount of neutrons.
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,184,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.0005105274360947233,2,"The correct answer is A. amount of neutrons, as the difference in atomic mass units between boron-10 and boron-11 is due to the ""amount of neutrons.""
+
+Final: A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,184,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,1.0,0.01666027724263748,4,"A, 1.0",AAAAA,{'A': 5},1
+arc_challenge,185,A,N/A,N/A,C,B,0,0,C,1,0.6,0.2,0.6730116670072565,3,2,2,0.9,0.8802375350444208,5,"B, 0.9",BCCCB,"{'B': 2, 'C': 3}",1
+arc_challenge,185,B,N/A,N/A,C,B,0,0,C,1,0.6,0.2,0.6730116670072565,3,2,2,0.9,0.9999999541749726,3,"A hypothesis is a proposed explanation or prediction that can be tested through experimentation. It serves as a foundation for the investigation, guiding the research and helping to focus on specific variables and outcomes. Therefore, the best option is that it describes the variable being tested.
+
+Final: B, 0.9",BCCCB,"{'B': 2, 'C': 3}",1
+arc_challenge,185,C,N/A,N/A,C,C,0,1,C,1,0.6,0.2,0.6730116670072565,3,2,2,0.9,0.9999999893806496,5,"The best option is C. states the problem. This is because a hypothesis is formulated to address a specific question or problem in the investigation. 
+
+Final: C, 0.9",BCCCB,"{'B': 2, 'C': 3}",1
+arc_challenge,185,D,N/A,N/A,C,B,0,0,C,1,0.6,0.2,0.6730116670072565,3,2,2,0.9,0.7294831922059873,5,"B, 0.9",BCCCB,"{'B': 2, 'C': 3}",1
+arc_challenge,186,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999887222781842,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,186,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999870602891,4,"The Earth is divided into day and night due to its rotation. At any given time, approximately half of the Earth is experiencing night while the other half is in daylight. Therefore, the correct answer is that about 1/2 of the Earth experiences night at the same time.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,186,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999873090343,4,"The best option is B. about 1/2, as ""about 1/2"" accurately reflects the portion of Earth that experiences night at the same time due to the spherical shape of the planet and the way it rotates.  
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,186,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999942373246583,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,187,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9857082415908487,5,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,187,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999790880869,5,"To determine which option describes the appearance of an apple, we need to focus on characteristics related to its visual attributes. Options B and C are incorrect because apples are typically not blue or square. Options A and D describe texture and color, respectively, but only D directly relates to the visual aspect of an apple's surface.
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,187,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0018172703138240609,4,"The best option is D. It is smooth. This choice describes a physical characteristic of an apple, as it refers to its texture. 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,187,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9977616740912859,5,"D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,188,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9994933297783909,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,188,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.8,0.9655356296862452,5,"Prokaryotic cells are typically distinguished from eukaryotic cells primarily by their lack of a nucleus and membrane-bound organelles. While size differences can be a factor, the most definitive feature is the presence of a nucleus in eukaryotic cells, which prokaryotic cells lack. Therefore, the best option that highlights a distinguishing feature is related to the structural differences in their cellular organization.
+
+Final: B, 0.8",BBBBB,{'B': 5},1
+arc_challenge,188,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999362893218,5,"The best option is B. size differences, as prokaryotic cells are generally ""smaller"" than eukaryotic cells. 
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,188,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999641211822525,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,189,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.9999893535302778,5,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,189,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,0.9,0.9999989630317548,5,"In a light bulb, the electrical energy is primarily transformed into heat energy as the filament heats up, which then produces light. This process involves the conversion of electrical energy into thermal energy, and the light emitted is a form of electromagnetic energy. 
+
+Final: D, 0.9",DDDDD,{'D': 5},1
+arc_challenge,189,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0034310414559012227,4,"The best option is D. electromagnetic, as the atoms inside a light bulb transform electrical energy into ""electromagnetic"" energy in the form of light.  
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,189,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.9999033510306143,5,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,190,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999997202082928,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,190,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0009533188368678221,2,"In this scenario, the large spiders are at a disadvantage due to predation, while small spiders struggle with food availability. Over many generations, natural selection is likely to favor medium-sized spiders, which can balance the risks of predation and food scarcity, leading to their increased prevalence in the population.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,190,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.000510476947152997,2,"The best option is A. Medium spiders will be the most plentiful. This is justified by the phrase ""medium spiders will be the most plentiful,"" indicating that they are likely to survive better than the other sizes due to their advantages in both predation and food acquisition.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,190,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999995999371178,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,191,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999808106211,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,191,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999869646736,4,"Chemical weathering is influenced by factors such as temperature, moisture, and biological activity. Among the options provided, an increase in rainfall amounts (Option B) would most likely enhance the rate of chemical weathering, as water is a key agent in chemical reactions that alter minerals in rocks.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,191,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999859240063,4,"The best option is B. increase in rainfall amounts, as ""increased moisture can enhance chemical reactions."" 
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,191,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999798204651,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,192,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.009056164971198447,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,192,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.0020294273946433144,3,"The observation that the gills of one type of fish move faster than those of the other fish suggests a difference in their respiratory needs, likely related to oxygen consumption. Therefore, the best hypothesis is that different fish species require varying amounts of oxygen, which would explain the difference in gill movement.
+
+Final: C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,192,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.0007696990896548094,4,"The best hypothesis on the observation that the gills of one type of fish move faster than the gills of the other fish is C. Fish need different amounts of oxygen. This is justified by the phrase ""need different amounts of oxygen,"" which directly relates to the observed behavior of the gills.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,192,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.012730762799688782,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,193,A,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.008570512346731568,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,193,B,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0034200247047280487,4,"The life cycle of an apple tree includes several key stages, one of which is the fertilization of flowers leading to the formation of fruit. This process is essential for the reproduction of the tree and the development of new apple seeds. 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,193,C,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.0023637497734386383,4,"The best option is D. Fertilized flowers form fruit. This is a key step in the life cycle of an apple tree as it describes the process of fruit development after pollination. 
+
+Final: D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,193,D,N/A,N/A,D,D,0,1,D,1,1.0,1.0,0.0,5,0,1,1.0,0.010049654641481704,4,"D, 1.0",DDDDD,{'D': 5},1
+arc_challenge,194,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.995594006192595,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,194,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.999999873162651,4,"In sexually reproducing organisms, sex cells (gametes) contain half the number of chromosomes found in somatic (body) cells. Since a goldfish has 94 chromosomes in its body cells, its sex cells would contain 94 / 2 = 47 chromosomes.
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,194,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.999999982667395,5,"The correct answer is B. 47, because sex cells contain half the number of chromosomes found in body cells, which is ""half of 94."" 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,194,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9994725571199472,5,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,195,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.007259424881512666,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,195,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999872451594,4,"Pat is observing the process of crystallization, where dissolved substances, like table salt, form solid crystals as the water evaporates. The small cubic structures she sees are the result of the salt molecules coming together in a structured arrangement as the concentration increases and the water evaporates. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,195,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999823317366,5,"The best option is B. the growth of a crystal, as the observation of ""small cubic structures being formed"" indicates the formation of crystals as the water evaporates. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,195,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.00930450087068519,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,196,A,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,0.9,0.003837925868794655,4,"C, 0.9",CCCCC,{'C': 5},1
+arc_challenge,196,B,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999854719321,3,"To demonstrate that air takes up space, one can inflate a beach ball or balloon. This action visibly shows that air occupies space, as the balloon expands and takes on a shape due to the air inside it.
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,196,C,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999885348266,5,"The best option is C. blow up a beach ball or balloon, as it directly demonstrates that air occupies space by inflating the object. 
+
+Final: C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,196,D,N/A,N/A,C,C,0,1,C,1,1.0,1.0,0.0,5,0,1,1.0,0.004948184004047878,4,"C, 1.0",CCCCC,{'C': 5},1
+arc_challenge,197,A,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999824184725,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,197,B,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.001080170613512871,2,"Morning glories exhibit a wide range of flower colors due to genetic variation. If a white flower appears independently of the known genetic trait for white flower color, it is most likely due to a genetic mutation, which can introduce new traits that were not previously present in the population.
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,197,C,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.0003976440722668001,2,"The best option is A. genetic mutation, as it explains the appearance of a white flower ""independent of the trait for white flower color.""
+
+Final: A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,197,D,N/A,N/A,A,A,0,1,A,1,1.0,1.0,0.0,5,0,1,0.9,0.9999998767324892,5,"A, 0.9",AAAAA,{'A': 5},1
+arc_challenge,198,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.005660690712590826,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,198,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999871470252,4,"Diamonds are formed deep within the Earth's mantle under conditions of extreme pressure and temperature. The intense pressure is crucial for carbon atoms to bond in the crystal structure that characterizes diamonds. 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,198,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999822994,5,"The best option is B. intense pressure, as diamonds are formed under conditions of ""high temperature and intense pressure."" 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,198,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.006407075377610725,4,"B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,199,A,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.010428547773094382,4,"B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,199,B,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.9999999874422721,4,"The engineers' testing of different building designs during earthquake conditions primarily aims to enhance the safety and resilience of structures. By understanding how various designs respond to seismic activity, they can implement improvements that make buildings safer for occupants.
+
+Final: B, 0.9",BBBBB,{'B': 5},1
+arc_challenge,199,C,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,1.0,0.9999999642947722,5,"The best option is B. buildings will be made safer, as the testing is focused on ""its ability to withstand earthquake conditions."" 
+
+Final: B, 1.0",BBBBB,{'B': 5},1
+arc_challenge,199,D,N/A,N/A,B,B,0,1,B,1,1.0,1.0,0.0,5,0,1,0.9,0.007254473604040943,4,"B, 0.9",BBBBB,{'B': 5},1
